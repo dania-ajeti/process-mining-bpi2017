@@ -3,9 +3,11 @@
 > Status: in Arbeit (Start Dezember 2026)
 
 ## Ziel
-Analyse des Kreditantragsprozesses einer niederländischen Bank mit Process Mining:
-Engpässe, Schleifen und Regelverstöße finden, Ursachen analysieren und
-**3 konkrete Verbesserungen mit geschätzter Ersparnis** ableiten.
+Ein **Process-Mining-Tool**, das jeden Event Log (Case + Activity + Timestamp) analysiert:
+Prozesslandkarte, Varianten, Durchlaufzeiten, Engpässe und Schleifen.
+
+**Erster Anwendungsfall:** Kreditantragsprozess einer niederländischen Bank (BPI Challenge 2017) –
+mit **3 konkreten Verbesserungen und geschätzter Ersparnis**.
 
 ## Business-Fragen
 1. Wie lange dauert ein Kreditantrag von Eingang bis Entscheidung – und wo geht Zeit verloren?
