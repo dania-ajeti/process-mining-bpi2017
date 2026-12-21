@@ -42,6 +42,8 @@ Daten aus irgendeinem System  ──►  Event Log (Case + Activity + Timestamp)
 - [x] Datensatz heruntergeladen
 - [x] Python-Umgebung (.venv) eingerichtet
 - [x] Daten geladen: 1.202.267 Events, 31.509 Fälle, 19 Spalten
+- [x] Tool Version 1 (app.py + pmtool) – von Claude gebaut, an BPI 2017 getestet
+- [x] Tool 2: Process-Monitor (monitor_app.py, Datenbank-Anbindung, Warnungen, Simulation) – von Claude gebaut
 
 ## Monats-Recap Dezember 2026
 _Am Monatsende ausfüllen: Was erreicht, was nicht, was verschiebt sich?_

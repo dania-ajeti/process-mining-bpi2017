@@ -3,3 +3,8 @@ pm4py
 matplotlib
 pyarrow
 jupyter
+streamlit
+altair
+openpyxl
+pytest
+sqlalchemy

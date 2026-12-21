@@ -15,3 +15,7 @@ venv/
 # macOS / Editor
 .DS_Store
 .vscode/
+
+# Simulierte Datenbank (wird lokal erzeugt)
+data/*.db
+data/*.db-*
