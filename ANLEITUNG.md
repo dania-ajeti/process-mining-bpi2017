@@ -5,8 +5,8 @@
 ## Teil A – Einmalige Einrichtung (neuer Rechner)
 
 ```bash
-git clone https://github.com/dania-ajeti/process-mining-tool.git
-cd process-mining-tool
+git clone https://github.com/dania-ajeti/process-copilot.git
+cd process-copilot
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 ```

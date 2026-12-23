@@ -1,4 +1,4 @@
-# Process-Mining-Tool
+# Process Copilot
 
 Analyse- und Live-Monitor-Tool für beliebige Geschäftsprozesse – mit Fallstudie: Kreditanträge einer Bank (BPI Challenge 2017).
 

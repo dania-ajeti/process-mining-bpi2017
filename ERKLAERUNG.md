@@ -425,8 +425,8 @@ Kein Datenbank-Zugang? Dann reicht ein Excel-Export mit denselben drei Spalten.
 ### Schritt 5 im Detail – Installation auf einem Firmenrechner (Mac)
 
 ```bash
-git clone https://github.com/dania-ajeti/process-mining-tool.git
-cd process-mining-tool
+git clone https://github.com/dania-ajeti/process-copilot.git
+cd process-copilot
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 # KI (optional, kostenlos): Ollama von ollama.com installieren, dann:
 ollama pull qwen2.5:7b
