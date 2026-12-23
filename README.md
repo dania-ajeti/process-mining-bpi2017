@@ -1,8 +1,8 @@
-# Process Copilot
+# Process Mining Copilot
 
 Analyse- und Live-Monitor-Tool für beliebige Geschäftsprozesse – mit Fallstudie: Kreditanträge einer Bank (BPI Challenge 2017).
 
-> Status: in Arbeit (Start Dezember 2026)
+> Status: in Arbeit (Start November 2026)
 
 ## Ziel
 Ein **Process-Mining-Tool**, das jeden Event Log (Case + Activity + Timestamp) analysiert:
