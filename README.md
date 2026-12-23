@@ -1,4 +1,6 @@
-# Process-Mining-Tool – mit Fallstudie Kreditanträge (BPI Challenge 2017)
+# Process-Mining-Tool
+
+Analyse- und Live-Monitor-Tool für beliebige Geschäftsprozesse – mit Fallstudie: Kreditanträge einer Bank (BPI Challenge 2017).
 
 > Status: in Arbeit (Start Dezember 2026)
 
@@ -8,6 +10,31 @@ Prozesslandkarte, Varianten, Durchlaufzeiten, Engpässe und Schleifen.
 
 **Erster Anwendungsfall:** Kreditantragsprozess einer niederländischen Bank (BPI Challenge 2017) –
 mit **3 konkreten Verbesserungen und geschätzter Ersparnis**.
+
+> 📖 **Schritt-für-Schritt-Anleitung: Installation und Benutzung:** [ANLEITUNG.md](ANLEITUNG.md)
+> 🎓 **Vollständige Erklärung mit Beispiel und Einsatz in Firmen:** [ERKLAERUNG.md](ERKLAERUNG.md)
+
+## ⭐ Prozess-Copilot – alles in einer Oberfläche
+
+```bash
+.venv/bin/streamlit run copilot_app.py
+```
+
+| Bereich | Was er macht |
+|---|---|
+| ⚙️ Projekte | Eine Firma = ein Projekt; Daten aus Datei oder Datenbank (nur lesend, per SQL) |
+| 📊 Analyse | Prozesslandkarte, Varianten, Engpässe, **Fristen-Erkennung**, Nacharbeit, Ergebnisse, Merkmale, Mitarbeiter |
+| 🚨 Monitor | Offene Fälle, Warnungen (lernt Grenzen aus der Vergangenheit), Verlauf |
+| 🔮 Prognose | Neue/abgeschlossene Fälle der nächsten Wochen; Methode per Backtest gewählt |
+| 🤖 KI-Beraterteam | 4 Agenten mit Kontrolle; lokal mit Ollama **kostenlos** |
+| 📨 Berichte | Wochenbericht, E-Mail, automatisch jeden Montag |
+
+**Beispielfirma zum Ausprobieren:** „LernWerk Nachhilfe“ (erfunden) mit eigener App-Datenbank – zeigt den echten
+Weg in Firmen: mehrere Tabellen → SQL (`UNION ALL`) → Event Log. Das Tool findet die eingebauten Probleme
+(vergessene Check-outs bei zwei Lehrkräften, Monatsabrechnung, Ausfälle bei kurzfristigen Terminen) selbst.
+
+**Kosten:** 0 € – alles läuft lokal. **Datenschutz:** Daten bleiben auf dem Rechner, Datenbank nur lesend,
+an die KI gehen nur Kennzahlen.
 
 ## Das Tool
 
@@ -50,6 +77,12 @@ python3 -m venv .venv                      # einmalig
 | `pmtool/datenbank.py` | Datenbank-Anbindung (nur Lese-Abfragen) |
 | `monitor_app.py` | Web-Oberfläche des Process-Monitors |
 | `simulation/` | Simulierte Bank-Datenbank zum Testen |
+| `pmtool/erkenntnisse.py` | Ergebnis je Fall, feste Fristen, doppelt protokollierte Schritte, Fall-Merkmale |
+| `agents/` | KI-Beraterteam (Faktenblatt, Modell-Anbindung, Agenten, Prüfung, Bericht) |
+| `berater_app.py` | Web-Oberfläche des KI-Beraterteams |
+| `copilot/` | Prozess-Copilot: Projekte, Prognose, Wochenbericht/E-Mail, Zeitplan, Seiten der Oberfläche |
+| `copilot_app.py` | **Startdatei** des Prozess-Copilots |
+| `simulation/nachhilfe_institut.py` | Beispielfirma „LernWerk“ (App-Datenbank + SQL) |
 | `tests/` | Automatische Tests mit kleinen Beispiel-Logs |
 
 ## Tool 2: Process-Monitor (Live-Überwachung)
@@ -79,6 +112,38 @@ Die Simulation spielt alle 5 Sekunden einen Tag Bankgeschäft ein – der Monito
 - Verbindungs-URL über Umgebungsvariable `PM_DB_URL` setzen (Passwort nicht in den Code schreiben)
 - Einen Datenbank-Nutzer **nur mit Leserechten** verwenden
 - Nur mit Freigabe von IT und Datenschutz einsetzen
+
+## Tool 3: KI-Beraterteam (Multi-Agenten-System)
+
+Vier KI-Agenten werten einen Event Log aus – wie ein Beraterteam. **Alle Zahlen rechnet Python**, die KI interpretiert nur.
+
+```
+Event Log → Faktenblatt (Python, F01 … F23) → Analyse-Agent → Ursachen-Agent → Empfehlungs-Agent
+          → Prüfung durch Code (erfundene Zahlen? falsche Bezüge?) → Kontroll-Agent
+          → bei Fehlern: Überarbeitung (max. 2 Runden) → Bericht + vollständiges Protokoll
+```
+
+| Agent | Aufgabe |
+|---|---|
+| Analyse | 3–5 wichtigste Auffälligkeiten, jede mit Fakten-ID belegt |
+| Ursachen | Wahrscheinlichste Ursache, Sicherheit (hoch/mittel/niedrig), Prüfschritt |
+| Empfehlung | Genau 3 Maßnahmen; schätzt nur die Reduktion in % – die Ersparnis in € rechnet Python |
+| Kontrolle | Qualitätssicherung: prüft Belege, Deutung, Realismus; schickt bei Fehlern zurück |
+
+**Modell frei wählbar:** Ollama (lokal, kostenlos, Daten bleiben auf dem Rechner), Claude (volle Leistung), jeder OpenAI-kompatible Anbieter – oder `attrappe` zum Testen ohne KI.
+
+```bash
+.venv/bin/streamlit run berater_app.py                              # Web-Oberfläche
+.venv/bin/python -m agents --beispiel                               # Kommandozeile, Ollama
+.venv/bin/python -m agents --beispiel --anbieter attrappe           # Test ohne KI
+```
+Bericht und Protokoll landen in `reports/`.
+
+**Designentscheidungen**
+- *Keine erfundenen Zahlen:* Agenten müssen Fakten-IDs zitieren; Code prüft jede Zahl gegen das Faktenblatt.
+- *Fristen erkennen:* Wartezeiten, die fast immer gleich lang sind, werden als Frist/Automatik markiert – damit die KI sie nicht als „langsame Mitarbeiter“ deutet.
+- *Nachvollziehbar:* Jede Eingabe und Antwort jedes Agenten wird im Protokoll gespeichert.
+- *Datenschutz:* An die KI gehen nur Kennzahlen, keine Rohdaten; mit Ollama verlässt nichts den Rechner.
 
 ## Business-Fragen (Fallstudie Bank)
 1. Wie lange dauert ein Kreditantrag von Eingang bis Entscheidung – und wo geht Zeit verloren?
@@ -117,7 +182,8 @@ Python, pandas, PM4Py, SQL/SQLAlchemy, Streamlit, Altair, Jupyter, pytest, Git
 
 ## Erste Ergebnisse (Fallstudie Bank)
 - Ein Kreditantrag dauert im Median **19 Tage**.
-- **Größter Engpass:** Zwischen „Antrag fertig“ (`A_Complete`) und „Abgebrochen“ (`A_Cancelled`) vergehen im Median **31 Tage** (8.034 Fälle) – die Bank wartet lange auf Kunden, die sich nicht mehr melden.
+- **Größter Engpass:** Zwischen „Antrag fertig“ (`A_Complete`) und „Abgebrochen“ (`A_Cancelled`) vergehen im Median **30,7 Tage** (8.034 Fälle). 86 % dieser Fälle werden genau nach ca. 30 Tagen storniert, fast immer durch `User_1` → eine **automatische Frist**: Kunden melden sich nach dem Angebot nicht mehr, und der Antrag verfällt.
+- **Jeder dritte Antrag (33,1 %) endet als abgebrochen** – im Median nach 31,6 Tagen; angenommene Anträge brauchen 14,8 Tage.
 - **37 %** der Anträge werden mehrfach geprüft (`A_Validating`).
 
 _Ausführliche Analyse und Empfehlungen folgen._

@@ -64,3 +64,11 @@ def test_fehlende_zeit_wird_entfernt():
     kaputt.loc[0, "Zeitstempel"] = None
     _, info = vorbereiten(kaputt, SP)
     assert info["unvollstaendig_entfernt"] == 1
+
+
+def test_schritt_je_ressource():
+    d = DATEN.assign(Mitarbeiter=["A", "A", "A", "B", "B", "B", "B", "A", "A"])
+    log, _ = vorbereiten(d, Spalten("Bestellnr", "Aktivität", "Zeitstempel", ressource="Mitarbeiter"))
+    from pmtool import schritt_je_ressource
+    r = schritt_je_ressource(log, "Storniert", min_faelle=1).set_index("ressource")
+    assert r.loc["A", "anteil_prozent"] == 50.0 and r.loc["B", "anteil_prozent"] == 0.0

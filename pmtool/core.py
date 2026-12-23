@@ -72,7 +72,8 @@ def vorschlag_spalten(df: pd.DataFrame) -> dict:
                      "auftrag", "antrag", "bestell", "ticket", "order", "nummer", "nr", "id"),
         "schritt": finde("concept:name", "activity", "aktivität", "aktivitaet", "schritt", "event"),
         "zeit": zeit,
-        "ressource": finde("org:resource", "resource", "ressource", "user", "mitarbeiter"),
+        "ressource": finde("org:resource", "resource", "ressource", "mitarbeiter", "lehrkraft", "lehrer",
+                           "bearbeiter", "sachbearbeiter", "tutor", "employee", "user"),
         "lifecycle": finde("lifecycle:transition", "lifecycle", "status"),
     }
 
@@ -212,6 +213,24 @@ def kosten_schleifen(s: pd.DataFrame, minuten_pro_ausfuehrung: float,
     faktor = 1 / jahre_im_datensatz if jahre_im_datensatz > 0 else 1
     k["kosten_eur_pro_jahr"] = (k["kosten_eur"] * faktor).round(0)
     return k
+
+
+# ---------------------------------------------------------------- Mitarbeiter
+
+def schritt_je_ressource(log: pd.DataFrame, schritt: str, min_faelle: int = 5) -> pd.DataFrame:
+    """Wie oft kommt ein bestimmter Schritt in den Fällen jedes Mitarbeiters vor?
+
+    Ein Fall zählt für jeden Mitarbeiter, der darin vorkommt.
+    """
+    if "ressource" not in log:
+        return pd.DataFrame()
+    mit = set(log.loc[log["schritt"] == schritt, "fall"])  # fälle in denen der schritt vorkommt
+    je = log[["ressource", "fall"]].drop_duplicates()
+    je = je.assign(mit_schritt=je["fall"].isin(mit))
+    r = je.groupby("ressource")["mit_schritt"].agg(faelle="size", mit_schritt="sum").reset_index()
+    r = r[r["faelle"] >= min_faelle]
+    r["anteil_prozent"] = (r["mit_schritt"] / r["faelle"] * 100).round(1)
+    return r.sort_values("anteil_prozent", ascending=False).reset_index(drop=True)
 
 
 # ---------------------------------------------------------------- Prozesslandkarte

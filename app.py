@@ -11,8 +11,9 @@ import streamlit as st
 from pmtool import (
     Spalten, lade_datei, vorschlag_spalten, vorbereiten, steckbrief, fehlende_werte,
     fall_tabelle, varianten, kanten, engpaesse, schleifen, kosten_schleifen,
-    prozesslandkarte_dot,
+    prozesslandkarte_dot, schritt_je_ressource,
 )
+from pmtool.erkenntnisse import gleichzeitige_schritte
 
 BLAU = "#257de0"
 BEISPIEL = Path(__file__).parent / "data" / "raw" / "BPI Challenge 2017.xes.gz"
@@ -59,11 +60,10 @@ st.sidebar.caption("Analysiert jeden Event Log: CSV, Excel, Parquet oder XES.")
 
 datei = st.sidebar.file_uploader("1. Event Log hochladen",
                                  type=["csv", "xlsx", "xls", "parquet", "xes", "gz"])
-beispiel = BEISPIEL.exists() and st.sidebar.toggle("Beispiel: Kreditanträge (BPI 2017)", value=datei is None)
-
-if datei is not None and not beispiel:
+if datei is not None:
     df = lade(datei.getvalue(), datei.name, None)
-elif beispiel:
+elif BEISPIEL.exists() and st.sidebar.toggle("Beispiel: Kreditanträge (BPI 2017)", value=True,
+                                             help="Wird ausgeblendet, sobald du eine eigene Datei hochlädst."):
     df = lade(None, BEISPIEL.name, str(BEISPIEL))
 else:
     st.title("Process-Mining-Tool")
@@ -132,10 +132,11 @@ c[0].metric("Fälle", zahl(sb["faelle"]))
 c[1].metric("Events", zahl(sb["events"]))
 c[2].metric("Verschiedene Schritte", zahl(sb["schritte"]))
 c[3].metric("Durchlaufzeit (Median)", f"{zahl(faelle['dauer_tage'].median(), 1)} Tage")
-c[4].metric("Zeitraum", f"{sb['von']:%m/%y}–{sb['bis']:%m/%y}")
+monate = max(round((sb["bis"] - sb["von"]).days / 30.4), 1)
+c[4].metric("Zeitraum", f"{monate} Monate", help=f"{sb['von']:%d.%m.%Y} bis {sb['bis']:%d.%m.%Y}")
 
 tabs = st.tabs(["📋 Datenqualität", "🗺️ Prozesslandkarte", "🔀 Varianten",
-                "⏱️ Durchlaufzeiten", "🚧 Engpässe", "🔁 Schleifen & Kosten"])
+                "⏱️ Durchlaufzeiten", "🚧 Engpässe", "🔁 Schleifen & Kosten", "👥 Mitarbeiter"])
 
 # --- Datenqualität
 with tabs[0]:
@@ -231,7 +232,13 @@ with tabs[5]:
     st.subheader("Wo wird doppelt gearbeitet?")
     st.caption("Ein Schritt, der im selben Fall mehrfach vorkommt, ist eine Wiederholung. "
                "Prüfe fachlich, ob sie gewollt ist (z. B. mehrere Angebote) oder echte Nacharbeit.")
+    gleich = gleichzeitige_schritte(log)
+    doppelt = set(gleich["nach"])  # zweiter schritt eines paars = selber vorgang
     s = kosten_schleifen(schleifen(log), minuten, stundensatz, jahre)
+    s = s[~s["schritt"].isin(doppelt)]
+    if doppelt:
+        st.caption("Nicht doppelt gezählt (wird immer direkt zusammen mit dem vorigen Schritt protokolliert): "
+                   + ", ".join(f"„{n}“" for n in sorted(doppelt)))
     if s.empty:
         st.success("Keine Wiederholungen gefunden.")
     else:
@@ -250,3 +257,28 @@ with tabs[5]:
             hide_index=True, width="stretch")
         st.caption(f"Annahmen: {zahl(minuten)} Minuten pro Wiederholung, {zahl(stundensatz)} € pro Stunde, "
                    f"hochgerechnet auf ein Jahr (Datensatz umfasst {zahl(jahre, 1)} Jahre).")
+
+# --- Mitarbeiter
+with tabs[6]:
+    st.subheader("Bei wem kommt ein Schritt besonders oft vor?")
+    if "ressource" not in log:
+        st.info("Dafür links unter „Mitarbeiter (optional)“ eine Spalte auswählen.")
+    else:
+        st.caption("Hilft, Ursachen zu finden – z. B. ob ein Problem bei allen auftritt oder nur bei wenigen. "
+                   "Es geht um den Prozess (Schulung, Technik), nicht darum, Personen zu bewerten.")
+        haeufig = log["schritt"].value_counts().index.tolist()
+        wahl = st.selectbox("Schritt auswählen", haeufig, index=len(haeufig) - 1)
+        r = schritt_je_ressource(log, wahl)
+        if r.empty:
+            st.info("Zu wenige Fälle pro Mitarbeiter.")
+        else:
+            schnitt = r["mit_schritt"].sum() / r["faelle"].sum() * 100
+            st.markdown(f"Im Durchschnitt enthalten **{zahl(schnitt, 1)} %** der Fälle den Schritt „{wahl}“.")
+            st.altair_chart(
+                alt.Chart(r.head(25)).mark_bar(color=BLAU, cornerRadiusEnd=4).encode(
+                    x=alt.X("anteil_prozent:Q", title=f"Anteil der Fälle mit „{wahl}“ (%)"),
+                    y=alt.Y("ressource:N", sort="-x", title=None, axis=alt.Axis(labelLimit=320)),
+                    tooltip=[alt.Tooltip("ressource", title="Mitarbeiter"), alt.Tooltip("faelle:Q", title="Fälle"),
+                             alt.Tooltip("mit_schritt:Q", title="davon mit Schritt"),
+                             alt.Tooltip("anteil_prozent:Q", title="Anteil %")]),
+                width="stretch")

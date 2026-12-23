@@ -1,6 +1,8 @@
 """Anbindung an Unternehmensdatenbanken (PostgreSQL, MySQL, SQL Server, SQLite …)."""
 from __future__ import annotations
 
+import re
+
 import pandas as pd
 from sqlalchemy import create_engine, text
 
@@ -30,7 +32,8 @@ def lade_aus_datenbank(url: str, sql: str) -> pd.DataFrame:
 
     Aus Sicherheitsgründen sind nur SELECT-Abfragen (bzw. WITH … SELECT) erlaubt.
     """
-    erster = sql.strip().split(None, 1)[0].lower() if sql.strip() else ""
+    ohne_kommentare = re.sub(r"--[^\n]*|/\*.*?\*/", " ", sql, flags=re.S).strip()  # kommentare zählen nicht
+    erster = ohne_kommentare.split(None, 1)[0].lower() if ohne_kommentare else ""
     if erster not in ("select", "with"):
         raise ValueError("Nur Lese-Abfragen (SELECT) sind erlaubt.")
     with verbindung(url).connect() as v:

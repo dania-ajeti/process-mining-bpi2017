@@ -1,0 +1,2999 @@
+Termin-ID;Schritt;Zeitpunkt;Lehrkraft;Fach
+T1004;Termin gebucht;2026-08-22 14:00;Lehrkraft_4;Deutsch
+T1013;Termin gebucht;2026-08-23 11:30;Lehrkraft_7;Englisch
+T1003;Termin gebucht;2026-08-23 12:30;Lehrkraft_3;Chemie
+T1001;Termin gebucht;2026-08-23 13:00;Lehrkraft_3;Physik
+T1011;Termin gebucht;2026-08-25 11:00;Lehrkraft_7;Physik
+T1014;Termin gebucht;2026-08-25 17:00;Lehrkraft_6;Deutsch
+T1022;Termin gebucht;2026-08-26 06:30;Lehrkraft_2;Chemie
+T1017;Termin gebucht;2026-08-26 11:00;Lehrkraft_2;Englisch
+T1027;Termin gebucht;2026-08-26 15:30;Lehrkraft_1;Physik
+T1021;Termin gebucht;2026-08-26 16:30;Lehrkraft_8;Chemie
+T1018;Termin gebucht;2026-08-27 09:00;Lehrkraft_3;Physik
+T1009;Termin gebucht;2026-08-27 10:30;Lehrkraft_7;Chemie
+T1024;Termin gebucht;2026-08-27 14:00;Lehrkraft_4;Chemie
+T1008;Termin gebucht;2026-08-28 12:00;Lehrkraft_2;Physik
+T1026;Termin gebucht;2026-08-28 14:30;Lehrkraft_7;Chemie
+T1016;Termin gebucht;2026-08-28 18:30;Lehrkraft_4;Englisch
+T1032;Termin gebucht;2026-08-29 07:00;Lehrkraft_1;Mathe
+T1019;Termin gebucht;2026-08-29 16:30;Lehrkraft_8;Englisch
+T1010;Termin gebucht;2026-08-30 10:00;Lehrkraft_3;Deutsch
+T1005;Termin gebucht;2026-08-30 11:00;Lehrkraft_5;Englisch
+T1040;Termin gebucht;2026-08-30 13:00;Lehrkraft_1;Physik
+T1025;Termin gebucht;2026-08-30 14:00;Lehrkraft_2;Englisch
+T1036;Termin gebucht;2026-08-30 15:00;Lehrkraft_5;Chemie
+T1020;Termin gebucht;2026-08-31 10:30;Lehrkraft_4;Englisch
+T1012;Termin gebucht;2026-08-31 12:00;Lehrkraft_2;Englisch
+T1007;Termin gebucht;2026-08-31 13:00;Lehrkraft_2;Deutsch
+T1042;Termin gebucht;2026-08-31 13:00;Lehrkraft_3;Mathe
+T1002;Termin gebucht;2026-08-31 13:30;Lehrkraft_2;Englisch
+T1015;Termin gebucht;2026-08-31 13:30;Lehrkraft_2;Deutsch
+T1001;Erinnerung gesendet;2026-08-31 14:00;Lehrkraft_3;Physik
+T1004;Erinnerung gesendet;2026-08-31 14:00;Lehrkraft_4;Deutsch
+T1002;Erinnerung gesendet;2026-08-31 14:30;Lehrkraft_2;Englisch
+T1003;Erinnerung gesendet;2026-08-31 14:30;Lehrkraft_3;Chemie
+T1005;Erinnerung gesendet;2026-08-31 15:00;Lehrkraft_5;Englisch
+T1006;Termin gebucht;2026-08-31 16:30;Lehrkraft_6;Englisch
+T1007;Erinnerung gesendet;2026-08-31 17:00;Lehrkraft_2;Deutsch
+T1006;Erinnerung gesendet;2026-08-31 17:30;Lehrkraft_6;Englisch
+T1054;Termin gebucht;2026-09-01 07:30;Lehrkraft_8;Mathe
+T1030;Termin gebucht;2026-09-01 09:00;Lehrkraft_5;Mathe
+T1008;Erinnerung gesendet;2026-09-01 14:00;Lehrkraft_2;Physik
+T1004;Eingecheckt;2026-09-01 14:03;Lehrkraft_4;Deutsch
+T1001;Eingecheckt;2026-09-01 14:24;Lehrkraft_3;Physik
+T1002;Eingecheckt;2026-09-01 14:25;Lehrkraft_2;Englisch
+T1003;Nicht erschienen;2026-09-01 15:00;Lehrkraft_3;Chemie
+T1055;Termin gebucht;2026-09-01 15:00;Lehrkraft_1;Mathe
+T1005;Eingecheckt;2026-09-01 15:02;Lehrkraft_5;Englisch
+T1033;Termin gebucht;2026-09-01 15:30;Lehrkraft_6;Englisch
+T1004;Ausgecheckt;2026-09-01 15:37;Lehrkraft_4;Deutsch
+T1002;Ausgecheckt;2026-09-01 15:52;Lehrkraft_2;Englisch
+T1005;Ausgecheckt;2026-09-01 16:00;Lehrkraft_5;Englisch
+T1010;Erinnerung gesendet;2026-09-01 16:00;Lehrkraft_3;Deutsch
+T1009;Erinnerung gesendet;2026-09-01 16:30;Lehrkraft_7;Chemie
+T1013;Erinnerung gesendet;2026-09-01 16:30;Lehrkraft_7;Englisch
+T1011;Erinnerung gesendet;2026-09-01 17:00;Lehrkraft_7;Physik
+T1012;Erinnerung gesendet;2026-09-01 17:00;Lehrkraft_2;Englisch
+T1037;Termin gebucht;2026-09-01 17:00;Lehrkraft_2;Englisch
+T1007;Eingecheckt;2026-09-01 17:02;Lehrkraft_2;Deutsch
+T1006;Eingecheckt;2026-09-01 17:30;Lehrkraft_6;Englisch
+T1007;Ausgecheckt;2026-09-01 18:34;Lehrkraft_2;Deutsch
+T1006;Ausgecheckt;2026-09-01 19:04;Lehrkraft_6;Englisch
+T1007;Stunden bestätigt;2026-09-01 21:34;Lehrkraft_2;Deutsch
+T1002;Stunden bestätigt;2026-09-02 07:52;Lehrkraft_2;Englisch
+T1035;Termin gebucht;2026-09-02 09:00;Lehrkraft_4;Deutsch
+T1023;Termin gebucht;2026-09-02 10:00;Lehrkraft_2;Chemie
+T1031;Termin gebucht;2026-09-02 11:00;Lehrkraft_5;Mathe
+T1045;Termin gebucht;2026-09-02 12:30;Lehrkraft_5;Englisch
+T1017;Erinnerung gesendet;2026-09-02 14:00;Lehrkraft_2;Englisch
+T1008;Eingecheckt;2026-09-02 14:02;Lehrkraft_2;Physik
+T1046;Termin gebucht;2026-09-02 15:30;Lehrkraft_6;Mathe
+T1008;Ausgecheckt;2026-09-02 15:35;Lehrkraft_2;Physik
+T1001;Check-out nachgetragen;2026-09-02 16:00;Lehrkraft_3;Physik
+T1010;Eingecheckt;2026-09-02 16:00;Lehrkraft_3;Deutsch
+T1018;Erinnerung gesendet;2026-09-02 16:00;Lehrkraft_3;Physik
+T1009;Eingecheckt;2026-09-02 16:27;Lehrkraft_7;Chemie
+T1013;Eingecheckt;2026-09-02 16:53;Lehrkraft_7;Englisch
+T1014;Erinnerung gesendet;2026-09-02 17:00;Lehrkraft_6;Deutsch
+T1010;Ausgecheckt;2026-09-02 17:04;Lehrkraft_3;Deutsch
+T1012;Eingecheckt;2026-09-02 17:12;Lehrkraft_2;Englisch
+T1011;Nicht erschienen;2026-09-02 17:30;Lehrkraft_7;Physik
+T1013;Ausgecheckt;2026-09-02 18:27;Lehrkraft_7;Englisch
+T1015;Erinnerung gesendet;2026-09-02 18:30;Lehrkraft_2;Deutsch
+T1016;Erinnerung gesendet;2026-09-02 18:30;Lehrkraft_4;Englisch
+T1012;Ausgecheckt;2026-09-02 18:39;Lehrkraft_2;Englisch
+T1012;Stunden bestätigt;2026-09-03 00:39;Lehrkraft_2;Englisch
+T1005;Stunden bestätigt;2026-09-03 02:00;Lehrkraft_5;Englisch
+T1004;Stunden bestätigt;2026-09-03 06:37;Lehrkraft_4;Deutsch
+T1002;Stunden korrigiert;2026-09-03 07:52;Lehrkraft_2;Englisch
+T1048;Termin gebucht;2026-09-03 09:00;Lehrkraft_4;Deutsch
+T1006;Stunden bestätigt;2026-09-03 10:04;Lehrkraft_6;Englisch
+T1017;Eingecheckt;2026-09-03 13:55;Lehrkraft_2;Englisch
+T1020;Erinnerung gesendet;2026-09-03 14:30;Lehrkraft_4;Englisch
+T1022;Erinnerung gesendet;2026-09-03 14:30;Lehrkraft_2;Chemie
+T1041;Termin gebucht;2026-09-03 14:30;Lehrkraft_8;Physik
+T1017;Ausgecheckt;2026-09-03 15:23;Lehrkraft_2;Englisch
+T1018;Eingecheckt;2026-09-03 15:57;Lehrkraft_3;Physik
+T1024;Erinnerung gesendet;2026-09-03 16:00;Lehrkraft_4;Chemie
+T1025;Erinnerung gesendet;2026-09-03 16:00;Lehrkraft_2;Englisch
+T1027;Erinnerung gesendet;2026-09-03 16:30;Lehrkraft_1;Physik
+T1063;Termin gebucht;2026-09-03 16:30;Lehrkraft_8;Englisch
+T1014;Eingecheckt;2026-09-03 17:00;Lehrkraft_6;Deutsch
+T1023;Erinnerung gesendet;2026-09-03 17:00;Lehrkraft_2;Chemie
+T1026;Erinnerung gesendet;2026-09-03 17:30;Lehrkraft_7;Chemie
+T1014;Ausgecheckt;2026-09-03 18:05;Lehrkraft_6;Deutsch
+T1019;Erinnerung gesendet;2026-09-03 18:30;Lehrkraft_8;Englisch
+T1021;Erinnerung gesendet;2026-09-03 18:30;Lehrkraft_8;Chemie
+T1016;Eingecheckt;2026-09-03 18:32;Lehrkraft_4;Englisch
+T1015;Eingecheckt;2026-09-03 18:33;Lehrkraft_2;Deutsch
+T1015;Ausgecheckt;2026-09-03 19:33;Lehrkraft_2;Deutsch
+T1016;Ausgecheckt;2026-09-03 20:06;Lehrkraft_4;Englisch
+T1013;Stunden bestätigt;2026-09-04 02:27;Lehrkraft_7;Englisch
+T1008;Stunden bestätigt;2026-09-04 04:35;Lehrkraft_2;Physik
+T1015;Stunden bestätigt;2026-09-04 12:33;Lehrkraft_2;Deutsch
+T1062;Termin gebucht;2026-09-04 13:00;Lehrkraft_7;Mathe
+T1060;Termin gebucht;2026-09-04 14:00;Lehrkraft_1;Englisch
+T1010;Stunden bestätigt;2026-09-04 14:04;Lehrkraft_3;Deutsch
+T1022;Eingecheckt;2026-09-04 14:26;Lehrkraft_2;Chemie
+T1020;Eingecheckt;2026-09-04 14:30;Lehrkraft_4;Englisch
+T1014;Stunden bestätigt;2026-09-04 15:05;Lehrkraft_6;Deutsch
+T1022;Ausgecheckt;2026-09-04 15:26;Lehrkraft_2;Chemie
+T1025;Eingecheckt;2026-09-04 15:56;Lehrkraft_2;Englisch
+T1020;Ausgecheckt;2026-09-04 15:59;Lehrkraft_4;Englisch
+T1024;Eingecheckt;2026-09-04 16:00;Lehrkraft_4;Chemie
+T1027;Nicht erschienen;2026-09-04 17:00;Lehrkraft_1;Physik
+T1023;Eingecheckt;2026-09-04 17:03;Lehrkraft_2;Chemie
+T1024;Ausgecheckt;2026-09-04 17:03;Lehrkraft_4;Chemie
+T1025;Ausgecheckt;2026-09-04 17:25;Lehrkraft_2;Englisch
+T1026;Eingecheckt;2026-09-04 17:49;Lehrkraft_7;Chemie
+T1021;Eingecheckt;2026-09-04 18:25;Lehrkraft_8;Chemie
+T1009;Check-out nachgetragen;2026-09-04 18:30;Lehrkraft_7;Chemie
+T1023;Ausgecheckt;2026-09-04 18:37;Lehrkraft_2;Chemie
+T1019;Eingecheckt;2026-09-04 18:38;Lehrkraft_8;Englisch
+T1021;Ausgecheckt;2026-09-04 19:22;Lehrkraft_8;Chemie
+T1019;Ausgecheckt;2026-09-04 19:43;Lehrkraft_8;Englisch
+T1020;Stunden bestätigt;2026-09-04 20:59;Lehrkraft_4;Englisch
+T1024;Stunden bestätigt;2026-09-04 23:03;Lehrkraft_4;Chemie
+T1022;Stunden bestätigt;2026-09-05 05:26;Lehrkraft_2;Chemie
+T1019;Stunden bestätigt;2026-09-05 05:43;Lehrkraft_8;Englisch
+T1021;Stunden bestätigt;2026-09-05 06:22;Lehrkraft_8;Chemie
+T1039;Termin gebucht;2026-09-05 09:00;Lehrkraft_4;Mathe
+T1017;Stunden bestätigt;2026-09-05 11:23;Lehrkraft_2;Englisch
+T1071;Termin gebucht;2026-09-05 11:30;Lehrkraft_6;Chemie
+T1072;Termin gebucht;2026-09-05 13:00;Lehrkraft_1;Englisch
+T1018;Check-out nachgetragen;2026-09-05 18:00;Lehrkraft_3;Physik
+T1016;Stunden bestätigt;2026-09-05 20:06;Lehrkraft_4;Englisch
+T1023;Stunden bestätigt;2026-09-06 04:37;Lehrkraft_2;Chemie
+T1029;Termin gebucht;2026-09-06 12:30;Lehrkraft_8;Deutsch
+T1082;Termin gebucht;2026-09-06 13:00;Lehrkraft_7;Englisch
+T1025;Stunden bestätigt;2026-09-06 13:25;Lehrkraft_2;Englisch
+T1032;Erinnerung gesendet;2026-09-06 14:00;Lehrkraft_1;Mathe
+T1028;Termin gebucht;2026-09-06 14:30;Lehrkraft_2;Mathe
+T1029;Erinnerung gesendet;2026-09-06 14:30;Lehrkraft_8;Deutsch
+T1059;Termin gebucht;2026-09-06 14:30;Lehrkraft_4;Physik
+T1031;Erinnerung gesendet;2026-09-06 15:00;Lehrkraft_5;Mathe
+T1033;Erinnerung gesendet;2026-09-06 15:30;Lehrkraft_6;Englisch
+T1009;Stunden bestätigt;2026-09-06 16:30;Lehrkraft_7;Chemie
+T1028;Erinnerung gesendet;2026-09-06 16:30;Lehrkraft_2;Mathe
+T1030;Erinnerung gesendet;2026-09-06 17:00;Lehrkraft_5;Mathe
+T1049;Termin gebucht;2026-09-07 07:00;Lehrkraft_5;Physik
+T1002;Stunden bestätigt;2026-09-07 07:52;Lehrkraft_2;Englisch
+T1068;Termin gebucht;2026-09-07 08:00;Lehrkraft_8;Englisch
+T1034;Termin gebucht;2026-09-07 08:30;Lehrkraft_5;Chemie
+T1038;Termin gebucht;2026-09-07 10:00;Lehrkraft_3;Deutsch
+T1044;Termin gebucht;2026-09-07 10:30;Lehrkraft_5;Deutsch
+T1017;Stunden korrigiert;2026-09-07 11:23;Lehrkraft_2;Englisch
+T1065;Termin gebucht;2026-09-07 13:30;Lehrkraft_4;Mathe
+T1039;Erinnerung gesendet;2026-09-07 14:00;Lehrkraft_4;Mathe
+T1040;Erinnerung gesendet;2026-09-07 14:00;Lehrkraft_1;Physik
+T1032;Eingecheckt;2026-09-07 14:01;Lehrkraft_1;Mathe
+T1041;Erinnerung gesendet;2026-09-07 14:30;Lehrkraft_8;Physik
+T1047;Termin gebucht;2026-09-07 14:30;Lehrkraft_7;Deutsch
+T1029;Eingecheckt;2026-09-07 14:38;Lehrkraft_8;Deutsch
+T1035;Erinnerung gesendet;2026-09-07 15:00;Lehrkraft_4;Deutsch
+T1036;Erinnerung gesendet;2026-09-07 15:00;Lehrkraft_5;Chemie
+T1031;Eingecheckt;2026-09-07 15:02;Lehrkraft_5;Mathe
+T1034;Erinnerung gesendet;2026-09-07 15:30;Lehrkraft_5;Chemie
+T1032;Ausgecheckt;2026-09-07 15:36;Lehrkraft_1;Mathe
+T1033;Eingecheckt;2026-09-07 15:46;Lehrkraft_6;Englisch
+T1018;Stunden bestätigt;2026-09-07 16:00;Lehrkraft_3;Physik
+T1031;Ausgecheckt;2026-09-07 16:03;Lehrkraft_5;Mathe
+T1029;Ausgecheckt;2026-09-07 16:06;Lehrkraft_8;Deutsch
+T1058;Termin gebucht;2026-09-07 16:30;Lehrkraft_6;Physik
+T1033;Ausgecheckt;2026-09-07 16:44;Lehrkraft_6;Englisch
+T1028;Eingecheckt;2026-09-07 16:51;Lehrkraft_2;Mathe
+T1030;Eingecheckt;2026-09-07 16:57;Lehrkraft_5;Mathe
+T1037;Erinnerung gesendet;2026-09-07 17:00;Lehrkraft_2;Englisch
+T1042;Erinnerung gesendet;2026-09-07 17:00;Lehrkraft_3;Mathe
+T1038;Erinnerung gesendet;2026-09-07 18:00;Lehrkraft_3;Deutsch
+T1028;Ausgecheckt;2026-09-07 18:24;Lehrkraft_2;Mathe
+T1028;Stunden bestätigt;2026-09-08 05:24;Lehrkraft_2;Mathe
+T1066;Termin gebucht;2026-09-08 08:30;Lehrkraft_3;Chemie
+T1075;Termin gebucht;2026-09-08 09:00;Lehrkraft_3;Physik
+T1043;Termin gebucht;2026-09-08 10:30;Lehrkraft_4;Deutsch
+T1064;Termin gebucht;2026-09-08 10:30;Lehrkraft_5;Englisch
+T1080;Termin gebucht;2026-09-08 11:00;Lehrkraft_8;Chemie
+T1050;Termin gebucht;2026-09-08 12:00;Lehrkraft_7;Mathe
+T1032;Stunden bestätigt;2026-09-08 12:36;Lehrkraft_1;Mathe
+T1051;Termin gebucht;2026-09-08 13:00;Lehrkraft_3;Chemie
+T1040;Eingecheckt;2026-09-08 13:56;Lehrkraft_1;Physik
+T1001;Stunden bestätigt;2026-09-08 14:00;Lehrkraft_3;Physik
+T1039;Eingecheckt;2026-09-08 14:02;Lehrkraft_4;Mathe
+T1041;Eingecheckt;2026-09-08 14:26;Lehrkraft_8;Physik
+T1043;Erinnerung gesendet;2026-09-08 14:30;Lehrkraft_4;Deutsch
+T1047;Erinnerung gesendet;2026-09-08 14:30;Lehrkraft_7;Deutsch
+T1083;Termin gebucht;2026-09-08 14:30;Lehrkraft_5;Englisch
+T1040;Ausgecheckt;2026-09-08 14:56;Lehrkraft_1;Physik
+T1039;Ausgecheckt;2026-09-08 15:07;Lehrkraft_4;Mathe
+T1034;Eingecheckt;2026-09-08 15:25;Lehrkraft_5;Chemie
+T1035;Nicht erschienen;2026-09-08 15:30;Lehrkraft_4;Deutsch
+T1036;Nicht erschienen;2026-09-08 15:30;Lehrkraft_5;Chemie
+T1044;Erinnerung gesendet;2026-09-08 15:30;Lehrkraft_5;Deutsch
+T1088;Termin gebucht;2026-09-08 15:30;Lehrkraft_5;Mathe
+T1041;Ausgecheckt;2026-09-08 15:57;Lehrkraft_8;Physik
+T1073;Termin gebucht;2026-09-08 16:00;Lehrkraft_8;Chemie
+T1031;Stunden bestätigt;2026-09-08 16:03;Lehrkraft_5;Mathe
+T1046;Erinnerung gesendet;2026-09-08 16:30;Lehrkraft_6;Mathe
+T1091;Termin gebucht;2026-09-08 16:30;Lehrkraft_4;Chemie
+T1037;Eingecheckt;2026-09-08 16:56;Lehrkraft_2;Englisch
+T1034;Ausgecheckt;2026-09-08 17:00;Lehrkraft_5;Chemie
+T1042;Eingecheckt;2026-09-08 17:14;Lehrkraft_3;Mathe
+T1045;Erinnerung gesendet;2026-09-08 17:30;Lehrkraft_5;Englisch
+T1037;Ausgecheckt;2026-09-08 17:59;Lehrkraft_2;Englisch
+T1038;Eingecheckt;2026-09-08 18:03;Lehrkraft_3;Deutsch
+T1042;Ausgecheckt;2026-09-08 18:49;Lehrkraft_3;Mathe
+T1026;Check-out nachgetragen;2026-09-08 19:30;Lehrkraft_7;Chemie
+T1040;Stunden bestätigt;2026-09-09 06:56;Lehrkraft_1;Physik
+T1029;Stunden bestätigt;2026-09-09 08:06;Lehrkraft_8;Deutsch
+T1094;Termin gebucht;2026-09-09 08:30;Lehrkraft_6;Chemie
+T1052;Termin gebucht;2026-09-09 09:30;Lehrkraft_4;Physik
+T1017;Stunden bestätigt;2026-09-09 11:23;Lehrkraft_2;Englisch
+T1033;Stunden bestätigt;2026-09-09 12:44;Lehrkraft_6;Englisch
+T1079;Termin gebucht;2026-09-09 13:30;Lehrkraft_7;Chemie
+T1049;Erinnerung gesendet;2026-09-09 14:00;Lehrkraft_5;Physik
+T1047;Eingecheckt;2026-09-09 14:27;Lehrkraft_7;Deutsch
+T1054;Erinnerung gesendet;2026-09-09 14:30;Lehrkraft_8;Mathe
+T1043;Eingecheckt;2026-09-09 14:32;Lehrkraft_4;Deutsch
+T1042;Stunden bestätigt;2026-09-09 14:49;Lehrkraft_3;Mathe
+T1034;Stunden bestätigt;2026-09-09 15:00;Lehrkraft_5;Chemie
+T1050;Erinnerung gesendet;2026-09-09 15:00;Lehrkraft_7;Mathe
+T1051;Erinnerung gesendet;2026-09-09 15:00;Lehrkraft_3;Chemie
+T1053;Termin gebucht;2026-09-09 15:30;Lehrkraft_7;Physik
+T1044;Eingecheckt;2026-09-09 15:32;Lehrkraft_5;Deutsch
+T1037;Stunden bestätigt;2026-09-09 15:59;Lehrkraft_2;Englisch
+T1043;Ausgecheckt;2026-09-09 16:02;Lehrkraft_4;Deutsch
+T1046;Eingecheckt;2026-09-09 16:25;Lehrkraft_6;Mathe
+T1044;Ausgecheckt;2026-09-09 16:29;Lehrkraft_5;Deutsch
+T1052;Erinnerung gesendet;2026-09-09 16:30;Lehrkraft_4;Physik
+T1048;Erinnerung gesendet;2026-09-09 17:00;Lehrkraft_4;Deutsch
+T1046;Ausgecheckt;2026-09-09 17:56;Lehrkraft_6;Mathe
+T1045;Nicht erschienen;2026-09-09 18:00;Lehrkraft_5;Englisch
+T1030;Check-out nachgetragen;2026-09-09 19:00;Lehrkraft_5;Mathe
+T1038;Check-out nachgetragen;2026-09-09 20:00;Lehrkraft_3;Deutsch
+T1043;Stunden bestätigt;2026-09-10 07:02;Lehrkraft_4;Deutsch
+T1056;Termin gebucht;2026-09-10 10:00;Lehrkraft_5;Englisch
+T1041;Stunden bestätigt;2026-09-10 10:57;Lehrkraft_8;Physik
+T1076;Termin gebucht;2026-09-10 11:00;Lehrkraft_6;Chemie
+T1089;Termin gebucht;2026-09-10 11:30;Lehrkraft_2;Mathe
+T1074;Termin gebucht;2026-09-10 12:00;Lehrkraft_5;Deutsch
+T1039;Stunden bestätigt;2026-09-10 12:07;Lehrkraft_4;Mathe
+T1057;Termin gebucht;2026-09-10 13:00;Lehrkraft_1;Physik
+T1049;Eingecheckt;2026-09-10 13:59;Lehrkraft_5;Physik
+T1060;Erinnerung gesendet;2026-09-10 14:00;Lehrkraft_1;Englisch
+T1054;Eingecheckt;2026-09-10 14:26;Lehrkraft_8;Mathe
+T1061;Termin gebucht;2026-09-10 14:30;Lehrkraft_4;Englisch
+T1078;Termin gebucht;2026-09-10 14:30;Lehrkraft_7;Chemie
+T1055;Erinnerung gesendet;2026-09-10 15:00;Lehrkraft_1;Mathe
+T1050;Eingecheckt;2026-09-10 15:03;Lehrkraft_7;Mathe
+T1051;Eingecheckt;2026-09-10 15:15;Lehrkraft_3;Chemie
+T1059;Erinnerung gesendet;2026-09-10 15:30;Lehrkraft_4;Physik
+T1054;Ausgecheckt;2026-09-10 15:31;Lehrkraft_8;Mathe
+T1049;Ausgecheckt;2026-09-10 15:32;Lehrkraft_5;Physik
+T1057;Erinnerung gesendet;2026-09-10 16:00;Lehrkraft_1;Physik
+T1051;Ausgecheckt;2026-09-10 16:12;Lehrkraft_3;Chemie
+T1052;Eingecheckt;2026-09-10 16:27;Lehrkraft_4;Physik
+T1058;Erinnerung gesendet;2026-09-10 16:30;Lehrkraft_6;Physik
+T1063;Erinnerung gesendet;2026-09-10 16:30;Lehrkraft_8;Englisch
+T1048;Eingecheckt;2026-09-10 16:55;Lehrkraft_4;Deutsch
+T1052;Ausgecheckt;2026-09-10 17:25;Lehrkraft_4;Physik
+T1056;Erinnerung gesendet;2026-09-10 18:00;Lehrkraft_5;Englisch
+T1062;Erinnerung gesendet;2026-09-10 18:00;Lehrkraft_7;Mathe
+T1048;Ausgecheckt;2026-09-10 18:29;Lehrkraft_4;Deutsch
+T1061;Erinnerung gesendet;2026-09-10 18:30;Lehrkraft_4;Englisch
+T1046;Stunden bestätigt;2026-09-10 18:56;Lehrkraft_6;Mathe
+T1044;Stunden bestätigt;2026-09-11 01:29;Lehrkraft_5;Deutsch
+T1043;Stunden korrigiert;2026-09-11 07:02;Lehrkraft_4;Deutsch
+T1084;Termin gebucht;2026-09-11 12:00;Lehrkraft_4;Englisch
+T1052;Stunden bestätigt;2026-09-11 12:25;Lehrkraft_4;Physik
+T1067;Termin gebucht;2026-09-11 12:30;Lehrkraft_1;Physik
+T1069;Termin gebucht;2026-09-11 13:30;Lehrkraft_5;Deutsch
+T1060;Eingecheckt;2026-09-11 14:02;Lehrkraft_1;Englisch
+T1055;Eingecheckt;2026-09-11 14:57;Lehrkraft_1;Mathe
+T1059;Eingecheckt;2026-09-11 15:27;Lehrkraft_4;Physik
+T1060;Ausgecheckt;2026-09-11 15:30;Lehrkraft_1;Englisch
+T1090;Termin gebucht;2026-09-11 16:00;Lehrkraft_1;Mathe
+T1095;Termin gebucht;2026-09-11 16:00;Lehrkraft_7;Chemie
+T1057;Eingecheckt;2026-09-11 16:01;Lehrkraft_1;Physik
+T1055;Ausgecheckt;2026-09-11 16:25;Lehrkraft_1;Mathe
+T1063;Eingecheckt;2026-09-11 16:31;Lehrkraft_8;Englisch
+T1058;Eingecheckt;2026-09-11 16:33;Lehrkraft_6;Physik
+T1030;Stunden bestätigt;2026-09-11 17:00;Lehrkraft_5;Mathe
+T1059;Ausgecheckt;2026-09-11 17:00;Lehrkraft_4;Physik
+T1057;Ausgecheckt;2026-09-11 17:04;Lehrkraft_1;Physik
+T1026;Stunden bestätigt;2026-09-11 17:30;Lehrkraft_7;Chemie
+T1056;Eingecheckt;2026-09-11 18:00;Lehrkraft_5;Englisch
+T1062;Eingecheckt;2026-09-11 18:01;Lehrkraft_7;Mathe
+T1058;Ausgecheckt;2026-09-11 18:03;Lehrkraft_6;Physik
+T1061;Eingecheckt;2026-09-11 18:30;Lehrkraft_4;Englisch
+T1056;Ausgecheckt;2026-09-11 19:04;Lehrkraft_5;Englisch
+T1061;Ausgecheckt;2026-09-11 19:59;Lehrkraft_4;Englisch
+T1051;Stunden bestätigt;2026-09-11 20:12;Lehrkraft_3;Chemie
+T1060;Stunden bestätigt;2026-09-11 22:30;Lehrkraft_1;Englisch
+T1055;Stunden bestätigt;2026-09-12 00:25;Lehrkraft_1;Mathe
+T1061;Stunden bestätigt;2026-09-12 03:59;Lehrkraft_4;Englisch
+T1049;Stunden bestätigt;2026-09-12 10:32;Lehrkraft_5;Physik
+T1048;Stunden bestätigt;2026-09-12 11:29;Lehrkraft_4;Deutsch
+T1085;Termin gebucht;2026-09-12 11:30;Lehrkraft_5;Chemie
+T1054;Stunden bestätigt;2026-09-12 12:31;Lehrkraft_8;Mathe
+T1086;Termin gebucht;2026-09-12 13:30;Lehrkraft_1;Deutsch
+T1101;Termin gebucht;2026-09-12 14:30;Lehrkraft_8;Chemie
+T1058;Stunden bestätigt;2026-09-12 15:03;Lehrkraft_6;Physik
+T1047;Check-out nachgetragen;2026-09-12 16:30;Lehrkraft_7;Deutsch
+T1057;Stunden bestätigt;2026-09-12 18:04;Lehrkraft_1;Physik
+T1053;Termin abgesagt;2026-09-12 18:30;Lehrkraft_7;Physik
+T1063;Check-out nachgetragen;2026-09-12 18:30;Lehrkraft_8;Englisch
+T1046;Stunden korrigiert;2026-09-12 18:56;Lehrkraft_6;Mathe
+T1056;Stunden bestätigt;2026-09-13 06:04;Lehrkraft_5;Englisch
+T1059;Stunden bestätigt;2026-09-13 13:00;Lehrkraft_4;Physik
+T1064;Erinnerung gesendet;2026-09-13 14:30;Lehrkraft_5;Englisch
+T1068;Erinnerung gesendet;2026-09-13 15:00;Lehrkraft_8;Englisch
+T1066;Erinnerung gesendet;2026-09-13 15:30;Lehrkraft_3;Chemie
+T1050;Check-out nachgetragen;2026-09-13 17:00;Lehrkraft_7;Mathe
+T1065;Erinnerung gesendet;2026-09-13 17:30;Lehrkraft_4;Mathe
+T1067;Erinnerung gesendet;2026-09-13 18:30;Lehrkraft_1;Physik
+T1046;Stunden bestätigt;2026-09-13 18:56;Lehrkraft_6;Mathe
+T1061;Stunden korrigiert;2026-09-14 03:59;Lehrkraft_4;Englisch
+T1070;Termin gebucht;2026-09-14 07:00;Lehrkraft_2;Physik
+T1043;Stunden bestätigt;2026-09-14 07:02;Lehrkraft_4;Deutsch
+T1081;Termin gebucht;2026-09-14 10:30;Lehrkraft_3;Deutsch
+T1077;Termin gebucht;2026-09-14 12:30;Lehrkraft_8;Deutsch
+T1070;Erinnerung gesendet;2026-09-14 14:00;Lehrkraft_2;Physik
+T1075;Erinnerung gesendet;2026-09-14 14:00;Lehrkraft_3;Physik
+T1064;Eingecheckt;2026-09-14 14:25;Lehrkraft_5;Englisch
+T1068;Eingecheckt;2026-09-14 15:03;Lehrkraft_8;Englisch
+T1066;Eingecheckt;2026-09-14 15:26;Lehrkraft_3;Chemie
+T1069;Erinnerung gesendet;2026-09-14 15:30;Lehrkraft_5;Deutsch
+T1071;Erinnerung gesendet;2026-09-14 15:30;Lehrkraft_6;Chemie
+T1093;Termin gebucht;2026-09-14 15:30;Lehrkraft_7;Chemie
+T1064;Ausgecheckt;2026-09-14 15:56;Lehrkraft_5;Englisch
+T1072;Erinnerung gesendet;2026-09-14 16:00;Lehrkraft_1;Englisch
+T1092;Termin gebucht;2026-09-14 16:00;Lehrkraft_8;Mathe
+T1100;Termin gebucht;2026-09-14 16:00;Lehrkraft_2;Chemie
+T1068;Ausgecheckt;2026-09-14 16:04;Lehrkraft_8;Englisch
+T1066;Ausgecheckt;2026-09-14 16:55;Lehrkraft_3;Chemie
+T1073;Erinnerung gesendet;2026-09-14 17:00;Lehrkraft_8;Chemie
+T1074;Erinnerung gesendet;2026-09-14 17:00;Lehrkraft_5;Deutsch
+T1065;Eingecheckt;2026-09-14 17:27;Lehrkraft_4;Mathe
+T1099;Termin gebucht;2026-09-14 18:00;Lehrkraft_8;Deutsch
+T1065;Ausgecheckt;2026-09-14 18:24;Lehrkraft_4;Mathe
+T1067;Eingecheckt;2026-09-14 18:29;Lehrkraft_1;Physik
+T1067;Ausgecheckt;2026-09-14 19:27;Lehrkraft_1;Physik
+T1055;Stunden korrigiert;2026-09-15 00:25;Lehrkraft_1;Mathe
+T1061;Stunden bestätigt;2026-09-15 03:59;Lehrkraft_4;Englisch
+T1066;Stunden bestätigt;2026-09-15 09:55;Lehrkraft_3;Chemie
+T1102;Termin gebucht;2026-09-15 10:00;Lehrkraft_2;Deutsch
+T1098;Termin gebucht;2026-09-15 10:30;Lehrkraft_2;Englisch
+T1068;Stunden bestätigt;2026-09-15 12:04;Lehrkraft_8;Englisch
+T1054;Stunden korrigiert;2026-09-15 12:31;Lehrkraft_8;Mathe
+T1064;Stunden bestätigt;2026-09-15 12:56;Lehrkraft_5;Englisch
+T1112;Termin gebucht;2026-09-15 13:30;Lehrkraft_6;Chemie
+T1075;Eingecheckt;2026-09-15 13:55;Lehrkraft_3;Physik
+T1082;Erinnerung gesendet;2026-09-15 14:00;Lehrkraft_7;Englisch
+T1070;Eingecheckt;2026-09-15 14:02;Lehrkraft_2;Physik
+T1077;Erinnerung gesendet;2026-09-15 14:30;Lehrkraft_8;Deutsch
+T1076;Erinnerung gesendet;2026-09-15 15:00;Lehrkraft_6;Chemie
+T1070;Ausgecheckt;2026-09-15 15:03;Lehrkraft_2;Physik
+T1065;Stunden bestätigt;2026-09-15 15:24;Lehrkraft_4;Mathe
+T1071;Eingecheckt;2026-09-15 15:25;Lehrkraft_6;Chemie
+T1069;Eingecheckt;2026-09-15 15:28;Lehrkraft_5;Deutsch
+T1078;Erinnerung gesendet;2026-09-15 15:30;Lehrkraft_7;Chemie
+T1072;Eingecheckt;2026-09-15 16:01;Lehrkraft_1;Englisch
+T1083;Erinnerung gesendet;2026-09-15 16:30;Lehrkraft_5;Englisch
+T1071;Ausgecheckt;2026-09-15 16:55;Lehrkraft_6;Chemie
+T1073;Eingecheckt;2026-09-15 16:57;Lehrkraft_8;Chemie
+T1069;Ausgecheckt;2026-09-15 16:59;Lehrkraft_5;Deutsch
+T1080;Erinnerung gesendet;2026-09-15 17:00;Lehrkraft_8;Chemie
+T1084;Erinnerung gesendet;2026-09-15 17:00;Lehrkraft_4;Englisch
+T1072;Ausgecheckt;2026-09-15 17:02;Lehrkraft_1;Englisch
+T1074;Eingecheckt;2026-09-15 17:19;Lehrkraft_5;Deutsch
+T1079;Erinnerung gesendet;2026-09-15 17:30;Lehrkraft_7;Chemie
+T1081;Erinnerung gesendet;2026-09-15 17:30;Lehrkraft_3;Deutsch
+T1073;Ausgecheckt;2026-09-15 17:56;Lehrkraft_8;Chemie
+T1108;Termin gebucht;2026-09-15 18:30;Lehrkraft_7;Englisch
+T1074;Ausgecheckt;2026-09-15 18:52;Lehrkraft_5;Deutsch
+T1062;Check-out nachgetragen;2026-09-15 20:00;Lehrkraft_7;Mathe
+T1071;Stunden bestätigt;2026-09-15 20:55;Lehrkraft_6;Chemie
+T1072;Stunden bestätigt;2026-09-15 23:02;Lehrkraft_1;Englisch
+T1067;Stunden bestätigt;2026-09-15 23:27;Lehrkraft_1;Physik
+T1055;Stunden bestätigt;2026-09-16 00:25;Lehrkraft_1;Mathe
+T1097;Termin gebucht;2026-09-16 07:00;Lehrkraft_2;Mathe
+T1070;Stunden bestätigt;2026-09-16 07:03;Lehrkraft_2;Physik
+T1107;Termin gebucht;2026-09-16 09:00;Lehrkraft_2;Mathe
+T1074;Stunden bestätigt;2026-09-16 09:52;Lehrkraft_5;Deutsch
+T1069;Stunden bestätigt;2026-09-16 09:59;Lehrkraft_5;Deutsch
+T1059;Stunden korrigiert;2026-09-16 13:00;Lehrkraft_4;Physik
+T1082;Eingecheckt;2026-09-16 14:02;Lehrkraft_7;Englisch
+T1047;Stunden bestätigt;2026-09-16 14:30;Lehrkraft_7;Deutsch
+T1077;Eingecheckt;2026-09-16 14:31;Lehrkraft_8;Deutsch
+T1076;Eingecheckt;2026-09-16 14:56;Lehrkraft_6;Chemie
+T1087;Termin gebucht;2026-09-16 15:00;Lehrkraft_3;Physik
+T1082;Ausgecheckt;2026-09-16 15:02;Lehrkraft_7;Englisch
+T1078;Eingecheckt;2026-09-16 15:28;Lehrkraft_7;Chemie
+T1089;Erinnerung gesendet;2026-09-16 15:30;Lehrkraft_2;Mathe
+T1077;Ausgecheckt;2026-09-16 15:35;Lehrkraft_8;Deutsch
+T1119;Termin gebucht;2026-09-16 16:00;Lehrkraft_5;Englisch
+T1076;Ausgecheckt;2026-09-16 16:26;Lehrkraft_6;Chemie
+T1083;Eingecheckt;2026-09-16 16:32;Lehrkraft_5;Englisch
+T1084;Eingecheckt;2026-09-16 16:59;Lehrkraft_4;Englisch
+T1081;Eingecheckt;2026-09-16 17:25;Lehrkraft_3;Deutsch
+T1079;Eingecheckt;2026-09-16 17:30;Lehrkraft_7;Chemie
+T1080;Nicht erschienen;2026-09-16 17:30;Lehrkraft_8;Chemie
+T1085;Erinnerung gesendet;2026-09-16 17:30;Lehrkraft_5;Chemie
+T1038;Stunden bestätigt;2026-09-16 18:00;Lehrkraft_3;Deutsch
+T1062;Stunden bestätigt;2026-09-16 18:00;Lehrkraft_7;Mathe
+T1084;Ausgecheckt;2026-09-16 18:01;Lehrkraft_4;Englisch
+T1083;Ausgecheckt;2026-09-16 18:07;Lehrkraft_5;Englisch
+T1081;Ausgecheckt;2026-09-16 18:27;Lehrkraft_3;Deutsch
+T1086;Erinnerung gesendet;2026-09-16 18:30;Lehrkraft_1;Deutsch
+T1088;Erinnerung gesendet;2026-09-16 18:30;Lehrkraft_5;Mathe
+T1079;Ausgecheckt;2026-09-16 18:59;Lehrkraft_7;Chemie
+T1073;Stunden bestätigt;2026-09-16 20:56;Lehrkraft_8;Chemie
+T1082;Stunden bestätigt;2026-09-16 21:02;Lehrkraft_7;Englisch
+T1079;Stunden bestätigt;2026-09-16 21:59;Lehrkraft_7;Chemie
+T1077;Stunden bestätigt;2026-09-17 04:35;Lehrkraft_8;Deutsch
+T1070;Stunden korrigiert;2026-09-17 07:03;Lehrkraft_2;Physik
+T1114;Termin gebucht;2026-09-17 11:00;Lehrkraft_5;Physik
+T1083;Stunden bestätigt;2026-09-17 11:07;Lehrkraft_5;Englisch
+T1120;Termin gebucht;2026-09-17 12:30;Lehrkraft_8;Chemie
+T1059;Stunden bestätigt;2026-09-17 13:00;Lehrkraft_4;Physik
+T1076;Stunden bestätigt;2026-09-17 13:26;Lehrkraft_6;Chemie
+T1105;Termin gebucht;2026-09-17 14:00;Lehrkraft_8;Englisch
+T1104;Termin gebucht;2026-09-17 14:30;Lehrkraft_6;Englisch
+T1050;Stunden bestätigt;2026-09-17 15:00;Lehrkraft_7;Mathe
+T1094;Erinnerung gesendet;2026-09-17 15:30;Lehrkraft_6;Chemie
+T1089;Eingecheckt;2026-09-17 15:55;Lehrkraft_2;Mathe
+T1075;Check-out nachgetragen;2026-09-17 16:00;Lehrkraft_3;Physik
+T1093;Erinnerung gesendet;2026-09-17 16:30;Lehrkraft_7;Chemie
+T1092;Erinnerung gesendet;2026-09-17 17:00;Lehrkraft_8;Mathe
+T1078;Check-out nachgetragen;2026-09-17 17:30;Lehrkraft_7;Chemie
+T1085;Eingecheckt;2026-09-17 17:30;Lehrkraft_5;Chemie
+T1089;Ausgecheckt;2026-09-17 17:30;Lehrkraft_2;Mathe
+T1090;Erinnerung gesendet;2026-09-17 18:00;Lehrkraft_1;Mathe
+T1088;Eingecheckt;2026-09-17 18:27;Lehrkraft_5;Mathe
+T1086;Eingecheckt;2026-09-17 18:28;Lehrkraft_1;Deutsch
+T1091;Erinnerung gesendet;2026-09-17 18:30;Lehrkraft_4;Chemie
+T1085;Ausgecheckt;2026-09-17 18:34;Lehrkraft_5;Chemie
+T1088;Ausgecheckt;2026-09-17 19:56;Lehrkraft_5;Mathe
+T1086;Ausgecheckt;2026-09-17 20:01;Lehrkraft_1;Deutsch
+T1084;Stunden bestätigt;2026-09-18 00:01;Lehrkraft_4;Englisch
+T1088;Stunden bestätigt;2026-09-18 05:56;Lehrkraft_5;Mathe
+T1085;Stunden bestätigt;2026-09-18 10:34;Lehrkraft_5;Chemie
+T1121;Termin gebucht;2026-09-18 11:30;Lehrkraft_8;Deutsch
+T1054;Stunden bestätigt;2026-09-18 12:31;Lehrkraft_8;Mathe
+T1064;Stunden korrigiert;2026-09-18 12:56;Lehrkraft_5;Englisch
+T1064;Stunden bestätigt;2026-09-18 12:56;Lehrkraft_5;Englisch
+T1113;Termin gebucht;2026-09-18 13:30;Lehrkraft_1;Mathe
+T1094;Eingecheckt;2026-09-18 15:25;Lehrkraft_6;Chemie
+T1063;Stunden bestätigt;2026-09-18 16:30;Lehrkraft_8;Englisch
+T1126;Termin gebucht;2026-09-18 16:30;Lehrkraft_1;Chemie
+T1093;Eingecheckt;2026-09-18 16:46;Lehrkraft_7;Chemie
+T1094;Ausgecheckt;2026-09-18 16:55;Lehrkraft_6;Chemie
+T1092;Eingecheckt;2026-09-18 16:56;Lehrkraft_8;Mathe
+T1093;Ausgecheckt;2026-09-18 17:45;Lehrkraft_7;Chemie
+T1087;Termin abgesagt;2026-09-18 18:00;Lehrkraft_3;Physik
+T1090;Eingecheckt;2026-09-18 18:11;Lehrkraft_1;Mathe
+T1092;Ausgecheckt;2026-09-18 18:23;Lehrkraft_8;Mathe
+T1081;Stunden bestätigt;2026-09-18 18:27;Lehrkraft_3;Deutsch
+T1091;Eingecheckt;2026-09-18 18:39;Lehrkraft_4;Chemie
+T1091;Ausgecheckt;2026-09-18 20:14;Lehrkraft_4;Chemie
+T1079;Stunden korrigiert;2026-09-18 21:59;Lehrkraft_7;Chemie
+T1091;Stunden bestätigt;2026-09-18 22:14;Lehrkraft_4;Chemie
+T1088;Stunden korrigiert;2026-09-19 05:56;Lehrkraft_5;Mathe
+T1086;Stunden bestätigt;2026-09-19 06:01;Lehrkraft_1;Deutsch
+T1103;Termin gebucht;2026-09-19 07:30;Lehrkraft_3;Physik
+T1115;Termin gebucht;2026-09-19 09:30;Lehrkraft_3;Deutsch
+T1107;Termin abgesagt;2026-09-19 12:00;Lehrkraft_2;Mathe
+T1116;Termin gebucht;2026-09-19 12:00;Lehrkraft_7;Englisch
+T1092;Stunden bestätigt;2026-09-19 13:23;Lehrkraft_8;Mathe
+T1118;Termin gebucht;2026-09-19 13:30;Lehrkraft_3;Englisch
+T1093;Stunden bestätigt;2026-09-19 15:45;Lehrkraft_7;Chemie
+T1089;Stunden bestätigt;2026-09-19 17:30;Lehrkraft_2;Mathe
+T1094;Stunden bestätigt;2026-09-20 06:55;Lehrkraft_6;Chemie
+T1070;Stunden bestätigt;2026-09-20 07:03;Lehrkraft_2;Physik
+T1096;Termin gebucht;2026-09-20 13:00;Lehrkraft_1;Englisch
+T1106;Termin gebucht;2026-09-20 13:30;Lehrkraft_4;Deutsch
+T1096;Erinnerung gesendet;2026-09-20 14:00;Lehrkraft_1;Englisch
+T1097;Erinnerung gesendet;2026-09-20 14:00;Lehrkraft_2;Mathe
+T1111;Termin gebucht;2026-09-20 15:00;Lehrkraft_1;Deutsch
+T1100;Erinnerung gesendet;2026-09-20 16:00;Lehrkraft_2;Chemie
+T1098;Erinnerung gesendet;2026-09-20 16:30;Lehrkraft_2;Englisch
+T1109;Termin gebucht;2026-09-20 17:00;Lehrkraft_7;Englisch
+T1095;Erinnerung gesendet;2026-09-20 18:00;Lehrkraft_7;Chemie
+T1099;Erinnerung gesendet;2026-09-20 18:00;Lehrkraft_8;Deutsch
+T1090;Check-out nachgetragen;2026-09-20 20:00;Lehrkraft_1;Mathe
+T1117;Termin gebucht;2026-09-21 06:30;Lehrkraft_7;Mathe
+T1131;Termin gebucht;2026-09-21 12:30;Lehrkraft_3;Mathe
+T1137;Termin gebucht;2026-09-21 12:30;Lehrkraft_2;Englisch
+T1133;Termin gebucht;2026-09-21 13:30;Lehrkraft_3;Physik
+T1096;Eingecheckt;2026-09-21 13:58;Lehrkraft_1;Englisch
+T1130;Termin gebucht;2026-09-21 14:00;Lehrkraft_2;Englisch
+T1097;Nicht erschienen;2026-09-21 14:30;Lehrkraft_2;Mathe
+T1096;Ausgecheckt;2026-09-21 15:01;Lehrkraft_1;Englisch
+T1103;Erinnerung gesendet;2026-09-21 15:30;Lehrkraft_3;Physik
+T1106;Erinnerung gesendet;2026-09-21 15:30;Lehrkraft_4;Deutsch
+T1100;Eingecheckt;2026-09-21 15:55;Lehrkraft_2;Chemie
+T1102;Erinnerung gesendet;2026-09-21 16:00;Lehrkraft_2;Deutsch
+T1132;Termin gebucht;2026-09-21 16:00;Lehrkraft_7;Deutsch
+T1098;Eingecheckt;2026-09-21 16:29;Lehrkraft_2;Englisch
+T1101;Erinnerung gesendet;2026-09-21 16:30;Lehrkraft_8;Chemie
+T1104;Erinnerung gesendet;2026-09-21 17:30;Lehrkraft_6;Englisch
+T1099;Eingecheckt;2026-09-21 18:00;Lehrkraft_8;Deutsch
+T1105;Erinnerung gesendet;2026-09-21 18:00;Lehrkraft_8;Englisch
+T1095;Eingecheckt;2026-09-21 18:11;Lehrkraft_7;Chemie
+T1099;Ausgecheckt;2026-09-21 19:05;Lehrkraft_8;Deutsch
+T1095;Ausgecheckt;2026-09-21 19:13;Lehrkraft_7;Chemie
+T1096;Stunden bestätigt;2026-09-21 23:01;Lehrkraft_1;Englisch
+T1088;Stunden bestätigt;2026-09-22 05:56;Lehrkraft_5;Mathe
+T1095;Stunden bestätigt;2026-09-22 06:13;Lehrkraft_7;Chemie
+T1124;Termin gebucht;2026-09-22 09:30;Lehrkraft_5;Deutsch
+T1110;Termin gebucht;2026-09-22 11:30;Lehrkraft_5;Physik
+T1127;Termin gebucht;2026-09-22 12:00;Lehrkraft_1;Physik
+T1075;Stunden bestätigt;2026-09-22 14:00;Lehrkraft_3;Physik
+T1103;Eingecheckt;2026-09-22 15:25;Lehrkraft_3;Physik
+T1078;Stunden bestätigt;2026-09-22 15:30;Lehrkraft_7;Chemie
+T1106;Eingecheckt;2026-09-22 15:50;Lehrkraft_4;Deutsch
+T1102;Eingecheckt;2026-09-22 16:01;Lehrkraft_2;Deutsch
+T1101;Eingecheckt;2026-09-22 16:28;Lehrkraft_8;Chemie
+T1112;Erinnerung gesendet;2026-09-22 16:30;Lehrkraft_6;Chemie
+T1106;Ausgecheckt;2026-09-22 16:51;Lehrkraft_4;Deutsch
+T1103;Ausgecheckt;2026-09-22 17:00;Lehrkraft_3;Physik
+T1102;Ausgecheckt;2026-09-22 17:03;Lehrkraft_2;Deutsch
+T1101;Ausgecheckt;2026-09-22 17:26;Lehrkraft_8;Chemie
+T1110;Erinnerung gesendet;2026-09-22 17:30;Lehrkraft_5;Physik
+T1122;Termin gebucht;2026-09-22 17:30;Lehrkraft_2;Chemie
+T1105;Eingecheckt;2026-09-22 17:57;Lehrkraft_8;Englisch
+T1104;Nicht erschienen;2026-09-22 18:00;Lehrkraft_6;Englisch
+T1109;Erinnerung gesendet;2026-09-22 18:00;Lehrkraft_7;Englisch
+T1111;Erinnerung gesendet;2026-09-22 18:00;Lehrkraft_1;Deutsch
+T1108;Erinnerung gesendet;2026-09-22 18:30;Lehrkraft_7;Englisch
+T1105;Ausgecheckt;2026-09-22 18:59;Lehrkraft_8;Englisch
+T1079;Stunden bestätigt;2026-09-22 21:59;Lehrkraft_7;Chemie
+T1103;Stunden bestätigt;2026-09-23 04:00;Lehrkraft_3;Physik
+T1146;Termin gebucht;2026-09-23 06:00;Lehrkraft_6;Englisch
+T1102;Stunden bestätigt;2026-09-23 08:03;Lehrkraft_2;Deutsch
+T1123;Termin gebucht;2026-09-23 08:30;Lehrkraft_5;Physik
+T1099;Stunden bestätigt;2026-09-23 09:05;Lehrkraft_8;Deutsch
+T1136;Termin gebucht;2026-09-23 11:00;Lehrkraft_4;Deutsch
+T1117;Erinnerung gesendet;2026-09-23 14:30;Lehrkraft_7;Mathe
+T1134;Termin gebucht;2026-09-23 14:30;Lehrkraft_7;Englisch
+T1149;Termin gebucht;2026-09-23 15:30;Lehrkraft_3;Mathe
+T1112;Eingecheckt;2026-09-23 16:33;Lehrkraft_6;Chemie
+T1116;Erinnerung gesendet;2026-09-23 17:00;Lehrkraft_7;Englisch
+T1110;Eingecheckt;2026-09-23 17:27;Lehrkraft_5;Physik
+T1113;Erinnerung gesendet;2026-09-23 17:30;Lehrkraft_1;Mathe
+T1115;Erinnerung gesendet;2026-09-23 17:30;Lehrkraft_3;Deutsch
+T1153;Termin gebucht;2026-09-23 17:30;Lehrkraft_1;Deutsch
+T1112;Ausgecheckt;2026-09-23 17:35;Lehrkraft_6;Chemie
+T1109;Eingecheckt;2026-09-23 17:56;Lehrkraft_7;Englisch
+T1090;Stunden bestätigt;2026-09-23 18:00;Lehrkraft_1;Mathe
+T1114;Erinnerung gesendet;2026-09-23 18:00;Lehrkraft_5;Physik
+T1111;Eingecheckt;2026-09-23 18:22;Lehrkraft_1;Deutsch
+T1108;Eingecheckt;2026-09-23 18:31;Lehrkraft_7;Englisch
+T1110;Ausgecheckt;2026-09-23 18:54;Lehrkraft_5;Physik
+T1109;Ausgecheckt;2026-09-23 18:59;Lehrkraft_7;Englisch
+T1111;Ausgecheckt;2026-09-23 19:57;Lehrkraft_1;Deutsch
+T1111;Stunden bestätigt;2026-09-23 22:57;Lehrkraft_1;Deutsch
+T1101;Stunden bestätigt;2026-09-24 02:26;Lehrkraft_8;Chemie
+T1105;Stunden bestätigt;2026-09-24 10:59;Lehrkraft_8;Englisch
+T1141;Termin gebucht;2026-09-24 11:30;Lehrkraft_7;Mathe
+T1152;Termin gebucht;2026-09-24 12:30;Lehrkraft_8;Mathe
+T1117;Eingecheckt;2026-09-24 14:25;Lehrkraft_7;Mathe
+T1120;Erinnerung gesendet;2026-09-24 14:30;Lehrkraft_8;Chemie
+T1142;Termin gebucht;2026-09-24 14:30;Lehrkraft_4;Englisch
+T1117;Ausgecheckt;2026-09-24 15:23;Lehrkraft_7;Mathe
+T1118;Erinnerung gesendet;2026-09-24 15:30;Lehrkraft_3;Englisch
+T1106;Stunden bestätigt;2026-09-24 16:51;Lehrkraft_4;Deutsch
+T1119;Erinnerung gesendet;2026-09-24 17:00;Lehrkraft_5;Englisch
+T1145;Termin gebucht;2026-09-24 17:00;Lehrkraft_6;Englisch
+T1116;Eingecheckt;2026-09-24 17:02;Lehrkraft_7;Englisch
+T1121;Erinnerung gesendet;2026-09-24 17:30;Lehrkraft_8;Deutsch
+T1122;Erinnerung gesendet;2026-09-24 17:30;Lehrkraft_2;Chemie
+T1115;Eingecheckt;2026-09-24 17:32;Lehrkraft_3;Deutsch
+T1113;Nicht erschienen;2026-09-24 18:00;Lehrkraft_1;Mathe
+T1116;Ausgecheckt;2026-09-24 18:04;Lehrkraft_7;Englisch
+T1114;Eingecheckt;2026-09-24 18:10;Lehrkraft_5;Physik
+T1098;Check-out nachgetragen;2026-09-24 18:30;Lehrkraft_2;Englisch
+T1115;Ausgecheckt;2026-09-24 18:33;Lehrkraft_3;Deutsch
+T1114;Ausgecheckt;2026-09-24 19:14;Lehrkraft_5;Physik
+T1110;Stunden bestätigt;2026-09-24 20:54;Lehrkraft_5;Physik
+T1116;Stunden bestätigt;2026-09-25 05:04;Lehrkraft_7;Englisch
+T1135;Termin gebucht;2026-09-25 07:00;Lehrkraft_1;Deutsch
+T1147;Termin gebucht;2026-09-25 10:00;Lehrkraft_3;Deutsch
+T1123;Termin abgesagt;2026-09-25 11:30;Lehrkraft_5;Physik
+T1148;Termin gebucht;2026-09-25 11:30;Lehrkraft_2;Deutsch
+T1112;Stunden bestätigt;2026-09-25 11:35;Lehrkraft_6;Chemie
+T1120;Eingecheckt;2026-09-25 14:27;Lehrkraft_8;Chemie
+T1120;Ausgecheckt;2026-09-25 15:26;Lehrkraft_8;Chemie
+T1118;Eingecheckt;2026-09-25 15:33;Lehrkraft_3;Englisch
+T1100;Stunden bestätigt;2026-09-25 16:00;Lehrkraft_2;Chemie
+T1119;Eingecheckt;2026-09-25 16:56;Lehrkraft_5;Englisch
+T1121;Eingecheckt;2026-09-25 17:27;Lehrkraft_8;Deutsch
+T1122;Eingecheckt;2026-09-25 17:27;Lehrkraft_2;Chemie
+T1109;Stunden bestätigt;2026-09-25 17:59;Lehrkraft_7;Englisch
+T1100;Check-out nachgetragen;2026-09-25 18:00;Lehrkraft_2;Chemie
+T1121;Ausgecheckt;2026-09-25 18:24;Lehrkraft_8;Deutsch
+T1119;Ausgecheckt;2026-09-25 18:29;Lehrkraft_5;Englisch
+T1122;Ausgecheckt;2026-09-25 18:59;Lehrkraft_2;Chemie
+T1108;Check-out nachgetragen;2026-09-25 20:30;Lehrkraft_7;Englisch
+T1117;Stunden bestätigt;2026-09-26 10:23;Lehrkraft_7;Mathe
+T1119;Stunden bestätigt;2026-09-26 10:29;Lehrkraft_5;Englisch
+T1128;Termin gebucht;2026-09-26 12:00;Lehrkraft_1;Physik
+T1140;Termin gebucht;2026-09-26 12:30;Lehrkraft_3;Deutsch
+T1120;Stunden bestätigt;2026-09-26 13:26;Lehrkraft_8;Chemie
+T1114;Stunden bestätigt;2026-09-26 14:14;Lehrkraft_5;Physik
+T1118;Check-out nachgetragen;2026-09-26 17:30;Lehrkraft_3;Englisch
+T1115;Stunden bestätigt;2026-09-26 17:33;Lehrkraft_3;Deutsch
+T1138;Termin gebucht;2026-09-26 18:00;Lehrkraft_6;Physik
+T1122;Stunden bestätigt;2026-09-27 02:59;Lehrkraft_2;Chemie
+T1172;Termin gebucht;2026-09-27 11:00;Lehrkraft_7;Physik
+T1121;Stunden bestätigt;2026-09-27 11:24;Lehrkraft_8;Deutsch
+T1112;Stunden korrigiert;2026-09-27 11:35;Lehrkraft_6;Chemie
+T1125;Termin gebucht;2026-09-27 12:00;Lehrkraft_5;Englisch
+T1166;Termin gebucht;2026-09-27 13:00;Lehrkraft_1;Englisch
+T1127;Erinnerung gesendet;2026-09-27 14:00;Lehrkraft_1;Physik
+T1154;Termin gebucht;2026-09-27 16:00;Lehrkraft_4;Deutsch
+T1098;Stunden bestätigt;2026-09-27 16:30;Lehrkraft_2;Englisch
+T1124;Erinnerung gesendet;2026-09-27 17:30;Lehrkraft_5;Deutsch
+T1125;Erinnerung gesendet;2026-09-27 18:00;Lehrkraft_5;Englisch
+T1128;Erinnerung gesendet;2026-09-27 18:00;Lehrkraft_1;Physik
+T1126;Erinnerung gesendet;2026-09-27 18:30;Lehrkraft_1;Chemie
+T1129;Termin gebucht;2026-09-28 09:00;Lehrkraft_2;Physik
+T1179;Termin gebucht;2026-09-28 09:30;Lehrkraft_2;Deutsch
+T1129;Termin abgesagt;2026-09-28 12:00;Lehrkraft_2;Physik
+T1144;Termin gebucht;2026-09-28 12:00;Lehrkraft_1;Physik
+T1127;Eingecheckt;2026-09-28 13:59;Lehrkraft_1;Physik
+T1130;Erinnerung gesendet;2026-09-28 14:00;Lehrkraft_2;Englisch
+T1127;Ausgecheckt;2026-09-28 15:02;Lehrkraft_1;Physik
+T1132;Erinnerung gesendet;2026-09-28 16:00;Lehrkraft_7;Deutsch
+T1163;Termin gebucht;2026-09-28 16:00;Lehrkraft_5;Mathe
+T1131;Erinnerung gesendet;2026-09-28 16:30;Lehrkraft_3;Mathe
+T1124;Eingecheckt;2026-09-28 17:30;Lehrkraft_5;Deutsch
+T1133;Erinnerung gesendet;2026-09-28 17:30;Lehrkraft_3;Physik
+T1160;Termin gebucht;2026-09-28 17:30;Lehrkraft_4;Englisch
+T1139;Termin gebucht;2026-09-28 18:00;Lehrkraft_6;Deutsch
+T1158;Termin gebucht;2026-09-28 18:00;Lehrkraft_7;Physik
+T1128;Eingecheckt;2026-09-28 18:02;Lehrkraft_1;Physik
+T1125;Eingecheckt;2026-09-28 18:03;Lehrkraft_5;Englisch
+T1126;Eingecheckt;2026-09-28 18:26;Lehrkraft_1;Chemie
+T1124;Ausgecheckt;2026-09-28 18:58;Lehrkraft_5;Deutsch
+T1127;Stunden bestätigt;2026-09-28 19:02;Lehrkraft_1;Physik
+T1128;Ausgecheckt;2026-09-28 19:31;Lehrkraft_1;Physik
+T1125;Ausgecheckt;2026-09-28 19:34;Lehrkraft_5;Englisch
+T1126;Ausgecheckt;2026-09-28 19:55;Lehrkraft_1;Chemie
+T1125;Stunden bestätigt;2026-09-29 03:34;Lehrkraft_5;Englisch
+T1126;Stunden bestätigt;2026-09-29 03:55;Lehrkraft_1;Chemie
+T1150;Termin gebucht;2026-09-29 07:00;Lehrkraft_5;Chemie
+T1174;Termin gebucht;2026-09-29 10:30;Lehrkraft_3;Mathe
+T1143;Termin gebucht;2026-09-29 11:30;Lehrkraft_4;Deutsch
+T1179;Termin abgesagt;2026-09-29 12:30;Lehrkraft_2;Deutsch
+T1130;Eingecheckt;2026-09-29 14:02;Lehrkraft_2;Englisch
+T1140;Erinnerung gesendet;2026-09-29 14:30;Lehrkraft_3;Deutsch
+T1141;Erinnerung gesendet;2026-09-29 14:30;Lehrkraft_7;Mathe
+T1142;Erinnerung gesendet;2026-09-29 14:30;Lehrkraft_4;Englisch
+T1130;Ausgecheckt;2026-09-29 14:59;Lehrkraft_2;Englisch
+T1135;Erinnerung gesendet;2026-09-29 15:00;Lehrkraft_1;Deutsch
+T1164;Termin gebucht;2026-09-29 15:00;Lehrkraft_8;Chemie
+T1132;Eingecheckt;2026-09-29 16:02;Lehrkraft_7;Deutsch
+T1131;Eingecheckt;2026-09-29 16:39;Lehrkraft_3;Mathe
+T1132;Ausgecheckt;2026-09-29 17:01;Lehrkraft_7;Deutsch
+T1133;Eingecheckt;2026-09-29 17:29;Lehrkraft_3;Physik
+T1134;Erinnerung gesendet;2026-09-29 17:30;Lehrkraft_7;Englisch
+T1137;Erinnerung gesendet;2026-09-29 17:30;Lehrkraft_2;Englisch
+T1124;Stunden bestätigt;2026-09-29 17:58;Lehrkraft_5;Deutsch
+T1136;Erinnerung gesendet;2026-09-29 18:00;Lehrkraft_4;Deutsch
+T1138;Erinnerung gesendet;2026-09-29 18:00;Lehrkraft_6;Physik
+T1139;Erinnerung gesendet;2026-09-29 18:00;Lehrkraft_6;Deutsch
+T1133;Ausgecheckt;2026-09-29 18:56;Lehrkraft_3;Physik
+T1132;Stunden bestätigt;2026-09-30 02:01;Lehrkraft_7;Deutsch
+T1128;Stunden bestätigt;2026-09-30 03:31;Lehrkraft_1;Physik
+T1125;Stunden korrigiert;2026-09-30 03:34;Lehrkraft_5;Englisch
+T1133;Stunden bestätigt;2026-09-30 05:56;Lehrkraft_3;Physik
+T1168;Termin gebucht;2026-09-30 06:00;Lehrkraft_3;Physik
+T1176;Termin gebucht;2026-09-30 07:00;Lehrkraft_1;Mathe
+T1173;Termin gebucht;2026-09-30 10:30;Lehrkraft_3;Englisch
+T1121;Stunden korrigiert;2026-09-30 11:24;Lehrkraft_8;Deutsch
+T1182;Termin gebucht;2026-09-30 11:30;Lehrkraft_3;Mathe
+T1162;Termin gebucht;2026-09-30 12:30;Lehrkraft_1;Deutsch
+T1146;Erinnerung gesendet;2026-09-30 14:00;Lehrkraft_6;Englisch
+T1142;Eingecheckt;2026-09-30 14:25;Lehrkraft_4;Englisch
+T1141;Eingecheckt;2026-09-30 14:33;Lehrkraft_7;Mathe
+T1140;Eingecheckt;2026-09-30 14:39;Lehrkraft_3;Deutsch
+T1135;Eingecheckt;2026-09-30 15:00;Lehrkraft_1;Deutsch
+T1144;Erinnerung gesendet;2026-09-30 15:00;Lehrkraft_1;Physik
+T1142;Ausgecheckt;2026-09-30 15:52;Lehrkraft_4;Englisch
+T1130;Stunden bestätigt;2026-09-30 15:59;Lehrkraft_2;Englisch
+T1141;Ausgecheckt;2026-09-30 16:02;Lehrkraft_7;Mathe
+T1140;Ausgecheckt;2026-09-30 16:13;Lehrkraft_3;Deutsch
+T1135;Ausgecheckt;2026-09-30 16:33;Lehrkraft_1;Deutsch
+T1145;Erinnerung gesendet;2026-09-30 17:00;Lehrkraft_6;Englisch
+T1147;Erinnerung gesendet;2026-09-30 17:00;Lehrkraft_3;Deutsch
+T1134;Eingecheckt;2026-09-30 17:25;Lehrkraft_7;Englisch
+T1137;Eingecheckt;2026-09-30 17:28;Lehrkraft_2;Englisch
+T1136;Eingecheckt;2026-09-30 17:55;Lehrkraft_4;Deutsch
+T1138;Eingecheckt;2026-09-30 17:56;Lehrkraft_6;Physik
+T1139;Eingecheckt;2026-09-30 18:02;Lehrkraft_6;Deutsch
+T1137;Ausgecheckt;2026-09-30 18:27;Lehrkraft_2;Englisch
+T1108;Stunden bestätigt;2026-09-30 18:30;Lehrkraft_7;Englisch
+T1131;Check-out nachgetragen;2026-09-30 18:30;Lehrkraft_3;Mathe
+T1143;Erinnerung gesendet;2026-09-30 18:30;Lehrkraft_4;Deutsch
+T1134;Ausgecheckt;2026-09-30 18:58;Lehrkraft_7;Englisch
+T1139;Ausgecheckt;2026-09-30 19:03;Lehrkraft_6;Deutsch
+T1138;Ausgecheckt;2026-09-30 19:24;Lehrkraft_6;Physik
+T1136;Ausgecheckt;2026-09-30 19:30;Lehrkraft_4;Deutsch
+T1140;Stunden bestätigt;2026-09-30 22:13;Lehrkraft_3;Deutsch
+T1142;Stunden bestätigt;2026-09-30 23:52;Lehrkraft_4;Englisch
+T1136;Stunden bestätigt;2026-10-01 02:30;Lehrkraft_4;Deutsch
+T1138;Stunden bestätigt;2026-10-01 06:24;Lehrkraft_6;Physik
+T1135;Stunden bestätigt;2026-10-01 06:33;Lehrkraft_1;Deutsch
+T1134;Stunden bestätigt;2026-10-01 06:58;Lehrkraft_7;Englisch
+T1075;Abgerechnet;2026-10-01 09:00;Lehrkraft_3;Physik
+T1086;Abgerechnet;2026-10-01 09:01;Lehrkraft_1;Deutsch
+T1070;Abgerechnet;2026-10-01 09:03;Lehrkraft_2;Physik
+T1006;Abgerechnet;2026-10-01 09:04;Lehrkraft_6;Englisch
+T1057;Abgerechnet;2026-10-01 09:04;Lehrkraft_1;Physik
+T1029;Abgerechnet;2026-10-01 09:06;Lehrkraft_8;Deutsch
+T1083;Abgerechnet;2026-10-01 09:07;Lehrkraft_5;Englisch
+T1095;Abgerechnet;2026-10-01 09:13;Lehrkraft_7;Chemie
+T1076;Abgerechnet;2026-10-01 09:26;Lehrkraft_6;Chemie
+T1081;Abgerechnet;2026-10-01 09:27;Lehrkraft_3;Deutsch
+T1063;Abgerechnet;2026-10-01 09:30;Lehrkraft_8;Englisch
+T1078;Abgerechnet;2026-10-01 09:30;Lehrkraft_7;Chemie
+T1159;Termin gebucht;2026-10-01 09:30;Lehrkraft_6;Chemie
+T1054;Abgerechnet;2026-10-01 09:31;Lehrkraft_8;Mathe
+T1077;Abgerechnet;2026-10-01 09:35;Lehrkraft_8;Deutsch
+T1110;Abgerechnet;2026-10-01 09:54;Lehrkraft_5;Physik
+T1064;Abgerechnet;2026-10-01 09:56;Lehrkraft_5;Englisch
+T1018;Abgerechnet;2026-10-01 10:00;Lehrkraft_3;Physik
+T1030;Abgerechnet;2026-10-01 10:00;Lehrkraft_5;Mathe
+T1096;Abgerechnet;2026-10-01 10:01;Lehrkraft_1;Englisch
+T1058;Abgerechnet;2026-10-01 10:03;Lehrkraft_6;Physik
+T1056;Abgerechnet;2026-10-01 10:04;Lehrkraft_5;Englisch
+T1114;Abgerechnet;2026-10-01 10:14;Lehrkraft_5;Physik
+T1025;Abgerechnet;2026-10-01 10:25;Lehrkraft_2;Englisch
+T1013;Abgerechnet;2026-10-01 10:27;Lehrkraft_7;Englisch
+T1089;Abgerechnet;2026-10-01 10:30;Lehrkraft_2;Mathe
+T1169;Termin gebucht;2026-10-01 10:30;Lehrkraft_8;Deutsch
+T1008;Abgerechnet;2026-10-01 10:35;Lehrkraft_2;Physik
+T1032;Abgerechnet;2026-10-01 10:36;Lehrkraft_1;Mathe
+T1071;Abgerechnet;2026-10-01 10:55;Lehrkraft_6;Chemie
+T1069;Abgerechnet;2026-10-01 10:59;Lehrkraft_5;Deutsch
+T1079;Abgerechnet;2026-10-01 10:59;Lehrkraft_7;Chemie
+T1105;Abgerechnet;2026-10-01 10:59;Lehrkraft_8;Englisch
+T1109;Abgerechnet;2026-10-01 10:59;Lehrkraft_7;Englisch
+T1034;Abgerechnet;2026-10-01 11:00;Lehrkraft_5;Chemie
+T1062;Abgerechnet;2026-10-01 11:00;Lehrkraft_7;Mathe
+T1024;Abgerechnet;2026-10-01 11:03;Lehrkraft_4;Chemie
+T1031;Abgerechnet;2026-10-01 11:03;Lehrkraft_5;Mathe
+T1068;Abgerechnet;2026-10-01 11:04;Lehrkraft_8;Englisch
+T1016;Abgerechnet;2026-10-01 11:06;Lehrkraft_4;Englisch
+T1039;Abgerechnet;2026-10-01 11:07;Lehrkraft_4;Mathe
+T1060;Abgerechnet;2026-10-01 11:30;Lehrkraft_1;Englisch
+T1115;Abgerechnet;2026-10-01 11:33;Lehrkraft_3;Deutsch
+T1007;Abgerechnet;2026-10-01 11:34;Lehrkraft_2;Deutsch
+T1112;Stunden bestätigt;2026-10-01 11:35;Lehrkraft_6;Chemie
+T1004;Abgerechnet;2026-10-01 11:37;Lehrkraft_4;Deutsch
+T1106;Abgerechnet;2026-10-01 11:51;Lehrkraft_4;Deutsch
+T1046;Abgerechnet;2026-10-01 11:56;Lehrkraft_6;Mathe
+T1133;Abgerechnet;2026-10-01 11:56;Lehrkraft_3;Physik
+T1041;Abgerechnet;2026-10-01 11:57;Lehrkraft_8;Physik
+T1020;Abgerechnet;2026-10-01 11:59;Lehrkraft_4;Englisch
+T1061;Abgerechnet;2026-10-01 11:59;Lehrkraft_4;Englisch
+T1001;Abgerechnet;2026-10-01 12:00;Lehrkraft_3;Physik
+T1050;Abgerechnet;2026-10-01 12:00;Lehrkraft_7;Mathe
+T1059;Abgerechnet;2026-10-01 12:00;Lehrkraft_4;Physik
+T1090;Abgerechnet;2026-10-01 12:00;Lehrkraft_1;Mathe
+T1100;Abgerechnet;2026-10-01 12:00;Lehrkraft_2;Chemie
+T1103;Abgerechnet;2026-10-01 12:00;Lehrkraft_3;Physik
+T1127;Abgerechnet;2026-10-01 12:02;Lehrkraft_1;Physik
+T1102;Abgerechnet;2026-10-01 12:03;Lehrkraft_2;Deutsch
+T1010;Abgerechnet;2026-10-01 12:04;Lehrkraft_3;Deutsch
+T1091;Abgerechnet;2026-10-01 12:14;Lehrkraft_4;Chemie
+T1021;Abgerechnet;2026-10-01 12:22;Lehrkraft_8;Chemie
+T1017;Abgerechnet;2026-10-01 12:23;Lehrkraft_2;Englisch
+T1052;Abgerechnet;2026-10-01 12:25;Lehrkraft_4;Physik
+T1055;Abgerechnet;2026-10-01 12:25;Lehrkraft_1;Mathe
+T1044;Abgerechnet;2026-10-01 12:29;Lehrkraft_5;Deutsch
+T1119;Abgerechnet;2026-10-01 12:29;Lehrkraft_5;Englisch
+T1009;Abgerechnet;2026-10-01 12:30;Lehrkraft_7;Chemie
+T1185;Termin gebucht;2026-10-01 12:30;Lehrkraft_5;Chemie
+T1049;Abgerechnet;2026-10-01 12:32;Lehrkraft_5;Physik
+T1023;Abgerechnet;2026-10-01 12:37;Lehrkraft_2;Chemie
+T1093;Abgerechnet;2026-10-01 12:45;Lehrkraft_7;Chemie
+T1042;Abgerechnet;2026-10-01 12:49;Lehrkraft_3;Mathe
+T1002;Abgerechnet;2026-10-01 12:52;Lehrkraft_2;Englisch
+T1074;Abgerechnet;2026-10-01 12:52;Lehrkraft_5;Deutsch
+T1040;Abgerechnet;2026-10-01 12:56;Lehrkraft_1;Physik
+T1073;Abgerechnet;2026-10-01 12:56;Lehrkraft_8;Chemie
+T1088;Abgerechnet;2026-10-01 12:56;Lehrkraft_5;Mathe
+T1037;Abgerechnet;2026-10-01 12:59;Lehrkraft_2;Englisch
+T1084;Abgerechnet;2026-10-01 13:01;Lehrkraft_4;Englisch
+T1082;Abgerechnet;2026-10-01 13:02;Lehrkraft_7;Englisch
+T1117;Abgerechnet;2026-10-01 13:23;Lehrkraft_7;Mathe
+T1028;Abgerechnet;2026-10-01 13:24;Lehrkraft_2;Mathe
+T1120;Abgerechnet;2026-10-01 13:26;Lehrkraft_8;Chemie
+T1047;Abgerechnet;2026-10-01 13:30;Lehrkraft_7;Deutsch
+T1128;Abgerechnet;2026-10-01 13:31;Lehrkraft_1;Physik
+T1012;Abgerechnet;2026-10-01 13:39;Lehrkraft_2;Englisch
+T1146;Eingecheckt;2026-10-01 13:57;Lehrkraft_6;Englisch
+T1122;Abgerechnet;2026-10-01 13:59;Lehrkraft_2;Chemie
+T1132;Abgerechnet;2026-10-01 14:01;Lehrkraft_7;Deutsch
+T1043;Abgerechnet;2026-10-01 14:02;Lehrkraft_4;Deutsch
+T1139;Stunden bestätigt;2026-10-01 14:03;Lehrkraft_6;Deutsch
+T1051;Abgerechnet;2026-10-01 14:12;Lehrkraft_3;Chemie
+T1140;Abgerechnet;2026-10-01 14:13;Lehrkraft_3;Deutsch
+T1092;Abgerechnet;2026-10-01 14:23;Lehrkraft_8;Mathe
+T1101;Abgerechnet;2026-10-01 14:26;Lehrkraft_8;Chemie
+T1067;Abgerechnet;2026-10-01 14:27;Lehrkraft_1;Physik
+T1048;Abgerechnet;2026-10-01 14:29;Lehrkraft_4;Deutsch
+T1026;Abgerechnet;2026-10-01 14:30;Lehrkraft_7;Chemie
+T1108;Abgerechnet;2026-10-01 14:30;Lehrkraft_7;Englisch
+T1152;Erinnerung gesendet;2026-10-01 14:30;Lehrkraft_8;Mathe
+T1015;Abgerechnet;2026-10-01 14:33;Lehrkraft_2;Deutsch
+T1085;Abgerechnet;2026-10-01 14:34;Lehrkraft_5;Chemie
+T1066;Abgerechnet;2026-10-01 14:55;Lehrkraft_3;Chemie
+T1124;Abgerechnet;2026-10-01 14:58;Lehrkraft_5;Deutsch
+T1130;Abgerechnet;2026-10-01 14:59;Lehrkraft_2;Englisch
+T1005;Abgerechnet;2026-10-01 15:00;Lehrkraft_5;Englisch
+T1038;Abgerechnet;2026-10-01 15:00;Lehrkraft_3;Deutsch
+T1150;Erinnerung gesendet;2026-10-01 15:00;Lehrkraft_5;Chemie
+T1151;Termin gebucht;2026-10-01 15:00;Lehrkraft_4;Chemie
+T1165;Termin gebucht;2026-10-01 15:00;Lehrkraft_7;Chemie
+T1072;Abgerechnet;2026-10-01 15:02;Lehrkraft_1;Englisch
+T1116;Abgerechnet;2026-10-01 15:04;Lehrkraft_7;Englisch
+T1014;Abgerechnet;2026-10-01 15:05;Lehrkraft_6;Deutsch
+T1099;Abgerechnet;2026-10-01 15:05;Lehrkraft_8;Deutsch
+T1065;Abgerechnet;2026-10-01 15:24;Lehrkraft_4;Mathe
+T1022;Abgerechnet;2026-10-01 15:26;Lehrkraft_2;Chemie
+T1146;Ausgecheckt;2026-10-01 15:27;Lehrkraft_6;Englisch
+T1098;Abgerechnet;2026-10-01 15:30;Lehrkraft_2;Englisch
+T1144;Nicht erschienen;2026-10-01 15:30;Lehrkraft_1;Physik
+T1148;Erinnerung gesendet;2026-10-01 15:30;Lehrkraft_2;Deutsch
+T1019;Abgerechnet;2026-10-01 15:43;Lehrkraft_8;Englisch
+T1033;Abgerechnet;2026-10-01 15:44;Lehrkraft_6;Englisch
+T1142;Abgerechnet;2026-10-01 15:52;Lehrkraft_4;Englisch
+T1094;Abgerechnet;2026-10-01 15:55;Lehrkraft_6;Chemie
+T1126;Abgerechnet;2026-10-01 15:55;Lehrkraft_1;Chemie
+T1111;Abgerechnet;2026-10-01 15:57;Lehrkraft_1;Deutsch
+T1151;Erinnerung gesendet;2026-10-01 16:00;Lehrkraft_4;Chemie
+T1145;Eingecheckt;2026-10-01 17:00;Lehrkraft_6;Englisch
+T1154;Erinnerung gesendet;2026-10-01 17:00;Lehrkraft_4;Deutsch
+T1141;Stunden bestätigt;2026-10-01 17:02;Lehrkraft_7;Mathe
+T1147;Eingecheckt;2026-10-01 17:24;Lehrkraft_3;Deutsch
+T1149;Erinnerung gesendet;2026-10-01 17:30;Lehrkraft_3;Mathe
+T1145;Ausgecheckt;2026-10-01 18:04;Lehrkraft_6;Englisch
+T1143;Eingecheckt;2026-10-01 18:26;Lehrkraft_4;Deutsch
+T1153;Erinnerung gesendet;2026-10-01 18:30;Lehrkraft_1;Deutsch
+T1143;Ausgecheckt;2026-10-01 19:55;Lehrkraft_4;Deutsch
+T1146;Stunden bestätigt;2026-10-02 02:27;Lehrkraft_6;Englisch
+T1145;Stunden bestätigt;2026-10-02 03:04;Lehrkraft_6;Englisch
+T1157;Termin gebucht;2026-10-02 06:30;Lehrkraft_2;Mathe
+T1121;Stunden bestätigt;2026-10-02 11:24;Lehrkraft_8;Deutsch
+T1191;Termin gebucht;2026-10-02 13:00;Lehrkraft_1;Chemie
+T1186;Termin gebucht;2026-10-02 13:30;Lehrkraft_3;Deutsch
+T1181;Termin gebucht;2026-10-02 14:00;Lehrkraft_4;Physik
+T1152;Eingecheckt;2026-10-02 14:27;Lehrkraft_8;Mathe
+T1150;Eingecheckt;2026-10-02 14:58;Lehrkraft_5;Chemie
+T1148;Eingecheckt;2026-10-02 15:26;Lehrkraft_2;Deutsch
+T1152;Ausgecheckt;2026-10-02 15:54;Lehrkraft_8;Mathe
+T1151;Eingecheckt;2026-10-02 15:55;Lehrkraft_4;Chemie
+T1150;Ausgecheckt;2026-10-02 16:02;Lehrkraft_5;Chemie
+T1137;Stunden bestätigt;2026-10-02 16:27;Lehrkraft_2;Englisch
+T1148;Ausgecheckt;2026-10-02 16:55;Lehrkraft_2;Deutsch
+T1154;Eingecheckt;2026-10-02 17:03;Lehrkraft_4;Deutsch
+T1151;Ausgecheckt;2026-10-02 17:27;Lehrkraft_4;Chemie
+T1149;Eingecheckt;2026-10-02 17:33;Lehrkraft_3;Mathe
+T1175;Termin gebucht;2026-10-02 18:00;Lehrkraft_1;Chemie
+T1153;Nicht erschienen;2026-10-02 19:00;Lehrkraft_1;Deutsch
+T1149;Ausgecheckt;2026-10-02 19:06;Lehrkraft_3;Mathe
+T1148;Stunden bestätigt;2026-10-02 21:55;Lehrkraft_2;Deutsch
+T1149;Stunden bestätigt;2026-10-02 23:06;Lehrkraft_3;Mathe
+T1143;Stunden bestätigt;2026-10-03 01:55;Lehrkraft_4;Deutsch
+T1152;Stunden bestätigt;2026-10-03 03:54;Lehrkraft_8;Mathe
+T1156;Termin gebucht;2026-10-03 10:30;Lehrkraft_8;Chemie
+T1155;Termin gebucht;2026-10-03 11:00;Lehrkraft_4;Chemie
+T1150;Stunden bestätigt;2026-10-03 11:02;Lehrkraft_5;Chemie
+T1151;Stunden bestätigt;2026-10-03 13:27;Lehrkraft_4;Chemie
+T1118;Stunden bestätigt;2026-10-03 15:30;Lehrkraft_3;Englisch
+T1147;Check-out nachgetragen;2026-10-03 19:00;Lehrkraft_3;Deutsch
+T1161;Termin gebucht;2026-10-04 06:30;Lehrkraft_1;Chemie
+T1195;Termin gebucht;2026-10-04 11:00;Lehrkraft_3;Chemie
+T1200;Termin gebucht;2026-10-04 12:00;Lehrkraft_8;Physik
+T1170;Termin gebucht;2026-10-04 12:30;Lehrkraft_5;Englisch
+T1167;Termin gebucht;2026-10-04 13:30;Lehrkraft_3;Physik
+T1157;Erinnerung gesendet;2026-10-04 14:30;Lehrkraft_2;Mathe
+T1206;Termin gebucht;2026-10-04 14:30;Lehrkraft_7;Chemie
+T1155;Erinnerung gesendet;2026-10-04 15:00;Lehrkraft_4;Chemie
+T1200;Termin abgesagt;2026-10-04 15:00;Lehrkraft_8;Physik
+T1156;Erinnerung gesendet;2026-10-04 15:30;Lehrkraft_8;Chemie
+T1159;Erinnerung gesendet;2026-10-04 15:30;Lehrkraft_6;Chemie
+T1158;Erinnerung gesendet;2026-10-04 18:00;Lehrkraft_7;Physik
+T1154;Check-out nachgetragen;2026-10-04 19:00;Lehrkraft_4;Deutsch
+T1146;Stunden korrigiert;2026-10-05 02:27;Lehrkraft_6;Englisch
+T1125;Stunden bestätigt;2026-10-05 03:34;Lehrkraft_5;Englisch
+T1211;Termin gebucht;2026-10-05 08:00;Lehrkraft_7;Chemie
+T1161;Termin abgesagt;2026-10-05 09:30;Lehrkraft_1;Chemie
+T1193;Termin gebucht;2026-10-05 11:30;Lehrkraft_4;Deutsch
+T1184;Termin gebucht;2026-10-05 14:00;Lehrkraft_5;Mathe
+T1194;Termin gebucht;2026-10-05 14:00;Lehrkraft_1;Englisch
+T1157;Eingecheckt;2026-10-05 14:27;Lehrkraft_2;Mathe
+T1162;Erinnerung gesendet;2026-10-05 14:30;Lehrkraft_1;Deutsch
+T1155;Eingecheckt;2026-10-05 14:55;Lehrkraft_4;Chemie
+T1156;Eingecheckt;2026-10-05 15:25;Lehrkraft_8;Chemie
+T1159;Eingecheckt;2026-10-05 15:41;Lehrkraft_6;Chemie
+T1157;Ausgecheckt;2026-10-05 16:00;Lehrkraft_2;Mathe
+T1159;Ausgecheckt;2026-10-05 16:43;Lehrkraft_6;Chemie
+T1156;Ausgecheckt;2026-10-05 16:59;Lehrkraft_8;Chemie
+T1163;Erinnerung gesendet;2026-10-05 17:00;Lehrkraft_5;Mathe
+T1160;Erinnerung gesendet;2026-10-05 17:30;Lehrkraft_4;Englisch
+T1158;Eingecheckt;2026-10-05 17:58;Lehrkraft_7;Physik
+T1164;Erinnerung gesendet;2026-10-05 18:00;Lehrkraft_8;Chemie
+T1158;Ausgecheckt;2026-10-05 19:30;Lehrkraft_7;Physik
+T1157;Stunden bestätigt;2026-10-06 04:00;Lehrkraft_2;Mathe
+T1171;Termin gebucht;2026-10-06 10:00;Lehrkraft_4;Physik
+T1189;Termin gebucht;2026-10-06 10:00;Lehrkraft_3;Deutsch
+T1222;Termin gebucht;2026-10-06 13:00;Lehrkraft_6;Mathe
+T1168;Erinnerung gesendet;2026-10-06 14:00;Lehrkraft_3;Physik
+T1171;Erinnerung gesendet;2026-10-06 14:00;Lehrkraft_4;Physik
+T1162;Nicht erschienen;2026-10-06 15:00;Lehrkraft_1;Deutsch
+T1172;Erinnerung gesendet;2026-10-06 16:00;Lehrkraft_7;Physik
+T1167;Erinnerung gesendet;2026-10-06 16:30;Lehrkraft_3;Physik
+T1169;Erinnerung gesendet;2026-10-06 16:30;Lehrkraft_8;Deutsch
+T1154;Stunden bestätigt;2026-10-06 17:00;Lehrkraft_4;Deutsch
+T1165;Erinnerung gesendet;2026-10-06 17:00;Lehrkraft_7;Chemie
+T1163;Eingecheckt;2026-10-06 17:01;Lehrkraft_5;Mathe
+T1160;Eingecheckt;2026-10-06 17:25;Lehrkraft_4;Englisch
+T1173;Erinnerung gesendet;2026-10-06 17:30;Lehrkraft_3;Englisch
+T1166;Erinnerung gesendet;2026-10-06 18:00;Lehrkraft_1;Englisch
+T1164;Eingecheckt;2026-10-06 18:03;Lehrkraft_8;Chemie
+T1170;Erinnerung gesendet;2026-10-06 18:30;Lehrkraft_5;Englisch
+T1163;Ausgecheckt;2026-10-06 18:31;Lehrkraft_5;Mathe
+T1164;Ausgecheckt;2026-10-06 19:37;Lehrkraft_8;Chemie
+T1159;Stunden bestätigt;2026-10-06 21:43;Lehrkraft_6;Chemie
+T1158;Stunden bestätigt;2026-10-06 22:30;Lehrkraft_7;Physik
+T1163;Stunden bestätigt;2026-10-07 01:31;Lehrkraft_5;Mathe
+T1146;Stunden bestätigt;2026-10-07 02:27;Lehrkraft_6;Englisch
+T1156;Stunden bestätigt;2026-10-07 07:59;Lehrkraft_8;Chemie
+T1183;Termin gebucht;2026-10-07 11:00;Lehrkraft_7;Deutsch
+T1180;Termin gebucht;2026-10-07 11:30;Lehrkraft_7;Chemie
+T1190;Termin gebucht;2026-10-07 13:00;Lehrkraft_2;Englisch
+T1199;Termin gebucht;2026-10-07 13:00;Lehrkraft_1;Physik
+T1168;Eingecheckt;2026-10-07 13:57;Lehrkraft_3;Physik
+T1187;Termin gebucht;2026-10-07 14:00;Lehrkraft_5;Physik
+T1171;Eingecheckt;2026-10-07 14:03;Lehrkraft_4;Physik
+T1180;Erinnerung gesendet;2026-10-07 14:30;Lehrkraft_7;Chemie
+T1176;Erinnerung gesendet;2026-10-07 15:00;Lehrkraft_1;Mathe
+T1168;Ausgecheckt;2026-10-07 15:25;Lehrkraft_3;Physik
+T1171;Ausgecheckt;2026-10-07 15:38;Lehrkraft_4;Physik
+T1172;Eingecheckt;2026-10-07 16:10;Lehrkraft_7;Physik
+T1131;Stunden bestätigt;2026-10-07 16:30;Lehrkraft_3;Mathe
+T1169;Eingecheckt;2026-10-07 16:30;Lehrkraft_8;Deutsch
+T1174;Erinnerung gesendet;2026-10-07 16:30;Lehrkraft_3;Mathe
+T1202;Termin gebucht;2026-10-07 16:30;Lehrkraft_2;Deutsch
+T1167;Eingecheckt;2026-10-07 16:33;Lehrkraft_3;Physik
+T1164;Stunden bestätigt;2026-10-07 16:37;Lehrkraft_8;Chemie
+T1155;Check-out nachgetragen;2026-10-07 17:00;Lehrkraft_4;Chemie
+T1177;Termin gebucht;2026-10-07 17:00;Lehrkraft_3;Chemie
+T1194;Termin abgesagt;2026-10-07 17:00;Lehrkraft_1;Englisch
+T1165;Eingecheckt;2026-10-07 17:03;Lehrkraft_7;Chemie
+T1172;Ausgecheckt;2026-10-07 17:13;Lehrkraft_7;Physik
+T1173;Eingecheckt;2026-10-07 17:30;Lehrkraft_3;Englisch
+T1175;Erinnerung gesendet;2026-10-07 18:00;Lehrkraft_1;Chemie
+T1177;Erinnerung gesendet;2026-10-07 18:00;Lehrkraft_3;Chemie
+T1166;Eingecheckt;2026-10-07 18:20;Lehrkraft_1;Englisch
+T1170;Eingecheckt;2026-10-07 18:26;Lehrkraft_5;Englisch
+T1173;Ausgecheckt;2026-10-07 18:29;Lehrkraft_3;Englisch
+T1178;Termin gebucht;2026-10-07 18:30;Lehrkraft_8;Physik
+T1178;Erinnerung gesendet;2026-10-07 18:30;Lehrkraft_8;Physik
+T1165;Ausgecheckt;2026-10-07 18:34;Lehrkraft_7;Chemie
+T1166;Ausgecheckt;2026-10-07 19:48;Lehrkraft_1;Englisch
+T1170;Ausgecheckt;2026-10-07 19:58;Lehrkraft_5;Englisch
+T1165;Stunden bestätigt;2026-10-08 09:34;Lehrkraft_7;Chemie
+T1208;Termin gebucht;2026-10-08 11:30;Lehrkraft_6;Chemie
+T1180;Eingecheckt;2026-10-08 14:43;Lehrkraft_7;Chemie
+T1176;Eingecheckt;2026-10-08 15:03;Lehrkraft_1;Mathe
+T1185;Erinnerung gesendet;2026-10-08 15:30;Lehrkraft_5;Chemie
+T1188;Termin gebucht;2026-10-08 15:30;Lehrkraft_2;Chemie
+T1184;Erinnerung gesendet;2026-10-08 16:00;Lehrkraft_5;Mathe
+T1176;Ausgecheckt;2026-10-08 16:03;Lehrkraft_1;Mathe
+T1180;Ausgecheckt;2026-10-08 16:14;Lehrkraft_7;Chemie
+T1182;Erinnerung gesendet;2026-10-08 16:30;Lehrkraft_3;Mathe
+T1174;Eingecheckt;2026-10-08 16:33;Lehrkraft_3;Mathe
+T1183;Erinnerung gesendet;2026-10-08 17:00;Lehrkraft_7;Deutsch
+T1192;Termin gebucht;2026-10-08 17:00;Lehrkraft_5;Mathe
+T1210;Termin gebucht;2026-10-08 17:00;Lehrkraft_2;Chemie
+T1168;Stunden bestätigt;2026-10-08 17:25;Lehrkraft_3;Physik
+T1181;Erinnerung gesendet;2026-10-08 18:00;Lehrkraft_4;Physik
+T1175;Eingecheckt;2026-10-08 18:08;Lehrkraft_1;Chemie
+T1172;Stunden bestätigt;2026-10-08 18:13;Lehrkraft_7;Physik
+T1178;Eingecheckt;2026-10-08 18:27;Lehrkraft_8;Physik
+T1177;Nicht erschienen;2026-10-08 18:30;Lehrkraft_3;Chemie
+T1175;Ausgecheckt;2026-10-08 19:09;Lehrkraft_1;Chemie
+T1173;Stunden bestätigt;2026-10-08 19:29;Lehrkraft_3;Englisch
+T1178;Ausgecheckt;2026-10-08 19:58;Lehrkraft_8;Physik
+T1171;Stunden bestätigt;2026-10-09 02:38;Lehrkraft_4;Physik
+T1166;Stunden bestätigt;2026-10-09 06:48;Lehrkraft_1;Englisch
+T1178;Stunden bestätigt;2026-10-09 07:58;Lehrkraft_8;Physik
+T1170;Stunden bestätigt;2026-10-09 11:58;Lehrkraft_5;Englisch
+T1215;Termin gebucht;2026-10-09 12:00;Lehrkraft_5;Physik
+T1216;Termin gebucht;2026-10-09 12:30;Lehrkraft_7;Physik
+T1221;Termin gebucht;2026-10-09 13:30;Lehrkraft_1;Physik
+T1185;Eingecheckt;2026-10-09 15:31;Lehrkraft_5;Chemie
+T1184;Nicht erschienen;2026-10-09 16:30;Lehrkraft_5;Mathe
+T1185;Ausgecheckt;2026-10-09 16:32;Lehrkraft_5;Chemie
+T1164;Stunden korrigiert;2026-10-09 16:37;Lehrkraft_8;Chemie
+T1183;Eingecheckt;2026-10-09 16:58;Lehrkraft_7;Deutsch
+T1147;Stunden bestätigt;2026-10-09 17:00;Lehrkraft_3;Deutsch
+T1182;Nicht erschienen;2026-10-09 17:00;Lehrkraft_3;Mathe
+T1181;Eingecheckt;2026-10-09 17:55;Lehrkraft_4;Physik
+T1183;Ausgecheckt;2026-10-09 18:29;Lehrkraft_7;Deutsch
+T1181;Ausgecheckt;2026-10-09 18:53;Lehrkraft_4;Physik
+T1160;Check-out nachgetragen;2026-10-09 19:30;Lehrkraft_4;Englisch
+T1176;Stunden bestätigt;2026-10-09 20:03;Lehrkraft_1;Mathe
+T1180;Stunden bestätigt;2026-10-09 20:14;Lehrkraft_7;Chemie
+T1175;Stunden bestätigt;2026-10-09 22:09;Lehrkraft_1;Chemie
+T1229;Termin gebucht;2026-10-10 07:30;Lehrkraft_5;Physik
+T1181;Stunden bestätigt;2026-10-10 07:53;Lehrkraft_4;Physik
+T1217;Termin gebucht;2026-10-10 09:30;Lehrkraft_4;Englisch
+T1197;Termin gebucht;2026-10-10 10:00;Lehrkraft_2;Chemie
+T1207;Termin gebucht;2026-10-10 13:00;Lehrkraft_3;Deutsch
+T1219;Termin gebucht;2026-10-10 14:00;Lehrkraft_4;Physik
+T1204;Termin gebucht;2026-10-10 14:30;Lehrkraft_2;Mathe
+T1183;Stunden bestätigt;2026-10-10 18:29;Lehrkraft_7;Deutsch
+T1174;Check-out nachgetragen;2026-10-10 18:30;Lehrkraft_3;Mathe
+T1220;Termin gebucht;2026-10-10 18:30;Lehrkraft_4;Deutsch
+T1192;Termin abgesagt;2026-10-10 20:00;Lehrkraft_5;Mathe
+T1185;Stunden bestätigt;2026-10-11 00:32;Lehrkraft_5;Chemie
+T1205;Termin gebucht;2026-10-11 08:00;Lehrkraft_2;Physik
+T1198;Termin gebucht;2026-10-11 12:00;Lehrkraft_1;Deutsch
+T1237;Termin gebucht;2026-10-11 12:00;Lehrkraft_1;Englisch
+T1203;Termin gebucht;2026-10-11 13:30;Lehrkraft_4;Physik
+T1187;Erinnerung gesendet;2026-10-11 14:00;Lehrkraft_5;Physik
+T1201;Termin gebucht;2026-10-11 14:00;Lehrkraft_5;Chemie
+T1209;Termin gebucht;2026-10-11 14:00;Lehrkraft_3;Englisch
+T1193;Erinnerung gesendet;2026-10-11 14:30;Lehrkraft_4;Deutsch
+T1155;Stunden bestätigt;2026-10-11 15:00;Lehrkraft_4;Chemie
+T1189;Erinnerung gesendet;2026-10-11 15:00;Lehrkraft_3;Deutsch
+T1218;Termin gebucht;2026-10-11 15:30;Lehrkraft_3;Englisch
+T1190;Erinnerung gesendet;2026-10-11 16:00;Lehrkraft_2;Englisch
+T1191;Erinnerung gesendet;2026-10-11 16:00;Lehrkraft_1;Chemie
+T1188;Erinnerung gesendet;2026-10-11 16:30;Lehrkraft_2;Chemie
+T1164;Stunden bestätigt;2026-10-11 16:37;Lehrkraft_8;Chemie
+T1226;Termin gebucht;2026-10-11 17:30;Lehrkraft_8;Chemie
+T1167;Check-out nachgetragen;2026-10-11 18:30;Lehrkraft_3;Physik
+T1169;Check-out nachgetragen;2026-10-11 18:30;Lehrkraft_8;Deutsch
+T1186;Erinnerung gesendet;2026-10-11 18:30;Lehrkraft_3;Deutsch
+T1196;Termin gebucht;2026-10-12 07:00;Lehrkraft_8;Physik
+T1178;Stunden korrigiert;2026-10-12 07:58;Lehrkraft_8;Physik
+T1178;Stunden bestätigt;2026-10-12 07:58;Lehrkraft_8;Physik
+T1243;Termin gebucht;2026-10-12 09:30;Lehrkraft_1;Physik
+T1244;Termin gebucht;2026-10-12 14:00;Lehrkraft_6;Mathe
+T1187;Eingecheckt;2026-10-12 14:13;Lehrkraft_5;Physik
+T1193;Eingecheckt;2026-10-12 14:51;Lehrkraft_4;Deutsch
+T1195;Erinnerung gesendet;2026-10-12 15:00;Lehrkraft_3;Chemie
+T1196;Erinnerung gesendet;2026-10-12 15:00;Lehrkraft_8;Physik
+T1187;Ausgecheckt;2026-10-12 15:15;Lehrkraft_5;Physik
+T1189;Eingecheckt;2026-10-12 15:22;Lehrkraft_3;Deutsch
+T1191;Eingecheckt;2026-10-12 15:59;Lehrkraft_1;Chemie
+T1198;Erinnerung gesendet;2026-10-12 16:00;Lehrkraft_1;Deutsch
+T1201;Erinnerung gesendet;2026-10-12 16:00;Lehrkraft_5;Chemie
+T1190;Eingecheckt;2026-10-12 16:09;Lehrkraft_2;Englisch
+T1193;Ausgecheckt;2026-10-12 16:26;Lehrkraft_4;Deutsch
+T1188;Eingecheckt;2026-10-12 16:47;Lehrkraft_2;Chemie
+T1197;Erinnerung gesendet;2026-10-12 17:00;Lehrkraft_2;Chemie
+T1199;Erinnerung gesendet;2026-10-12 17:00;Lehrkraft_1;Physik
+T1191;Ausgecheckt;2026-10-12 17:26;Lehrkraft_1;Chemie
+T1190;Ausgecheckt;2026-10-12 17:39;Lehrkraft_2;Englisch
+T1188;Ausgecheckt;2026-10-12 18:18;Lehrkraft_2;Chemie
+T1186;Eingecheckt;2026-10-12 18:33;Lehrkraft_3;Deutsch
+T1191;Stunden bestätigt;2026-10-13 02:26;Lehrkraft_1;Chemie
+T1187;Stunden bestätigt;2026-10-13 05:15;Lehrkraft_5;Physik
+T1252;Termin gebucht;2026-10-13 07:00;Lehrkraft_7;Physik
+T1228;Termin gebucht;2026-10-13 08:30;Lehrkraft_3;Chemie
+T1213;Termin gebucht;2026-10-13 09:30;Lehrkraft_6;Physik
+T1233;Termin gebucht;2026-10-13 11:30;Lehrkraft_4;Deutsch
+T1236;Termin gebucht;2026-10-13 12:00;Lehrkraft_3;Physik
+T1212;Termin gebucht;2026-10-13 12:30;Lehrkraft_5;Mathe
+T1205;Erinnerung gesendet;2026-10-13 14:00;Lehrkraft_2;Physik
+T1223;Termin gebucht;2026-10-13 14:00;Lehrkraft_5;Deutsch
+T1251;Termin gebucht;2026-10-13 14:00;Lehrkraft_6;Englisch
+T1214;Termin gebucht;2026-10-13 14:30;Lehrkraft_4;Physik
+T1190;Stunden bestätigt;2026-10-13 14:39;Lehrkraft_2;Englisch
+T1231;Termin gebucht;2026-10-13 15:00;Lehrkraft_3;Englisch
+T1195;Eingecheckt;2026-10-13 15:19;Lehrkraft_3;Chemie
+T1196;Eingecheckt;2026-10-13 15:19;Lehrkraft_8;Physik
+T1206;Erinnerung gesendet;2026-10-13 15:30;Lehrkraft_7;Chemie
+T1207;Erinnerung gesendet;2026-10-13 16:00;Lehrkraft_3;Deutsch
+T1196;Ausgecheckt;2026-10-13 16:18;Lehrkraft_8;Physik
+T1198;Eingecheckt;2026-10-13 16:18;Lehrkraft_1;Deutsch
+T1195;Ausgecheckt;2026-10-13 16:19;Lehrkraft_3;Chemie
+T1201;Eingecheckt;2026-10-13 16:20;Lehrkraft_5;Chemie
+T1167;Stunden bestätigt;2026-10-13 16:30;Lehrkraft_3;Physik
+T1197;Eingecheckt;2026-10-13 16:58;Lehrkraft_2;Chemie
+T1199;Nicht erschienen;2026-10-13 17:30;Lehrkraft_1;Physik
+T1203;Erinnerung gesendet;2026-10-13 17:30;Lehrkraft_4;Physik
+T1204;Erinnerung gesendet;2026-10-13 17:30;Lehrkraft_2;Mathe
+T1198;Ausgecheckt;2026-10-13 17:49;Lehrkraft_1;Deutsch
+T1201;Ausgecheckt;2026-10-13 17:52;Lehrkraft_5;Chemie
+T1188;Stunden bestätigt;2026-10-13 18:18;Lehrkraft_2;Chemie
+T1197;Ausgecheckt;2026-10-13 18:25;Lehrkraft_2;Chemie
+T1202;Erinnerung gesendet;2026-10-13 18:30;Lehrkraft_2;Deutsch
+T1186;Check-out nachgetragen;2026-10-13 20:30;Lehrkraft_3;Deutsch
+T1226;Termin abgesagt;2026-10-13 20:30;Lehrkraft_8;Chemie
+T1198;Stunden bestätigt;2026-10-14 05:49;Lehrkraft_1;Deutsch
+T1201;Stunden bestätigt;2026-10-14 06:52;Lehrkraft_5;Chemie
+T1240;Termin gebucht;2026-10-14 07:00;Lehrkraft_2;Mathe
+T1248;Termin gebucht;2026-10-14 07:30;Lehrkraft_3;Mathe
+T1205;Eingecheckt;2026-10-14 14:00;Lehrkraft_2;Physik
+T1215;Erinnerung gesendet;2026-10-14 14:00;Lehrkraft_5;Physik
+T1224;Termin gebucht;2026-10-14 14:00;Lehrkraft_4;Mathe
+T1193;Stunden bestätigt;2026-10-14 14:26;Lehrkraft_4;Deutsch
+T1213;Erinnerung gesendet;2026-10-14 14:30;Lehrkraft_6;Physik
+T1214;Erinnerung gesendet;2026-10-14 14:30;Lehrkraft_4;Physik
+T1232;Termin gebucht;2026-10-14 14:30;Lehrkraft_2;Mathe
+T1211;Erinnerung gesendet;2026-10-14 15:00;Lehrkraft_7;Chemie
+T1205;Ausgecheckt;2026-10-14 15:28;Lehrkraft_2;Physik
+T1208;Erinnerung gesendet;2026-10-14 15:30;Lehrkraft_6;Chemie
+T1212;Erinnerung gesendet;2026-10-14 15:30;Lehrkraft_5;Mathe
+T1206;Eingecheckt;2026-10-14 15:48;Lehrkraft_7;Chemie
+T1207;Eingecheckt;2026-10-14 15:56;Lehrkraft_3;Deutsch
+T1255;Termin gebucht;2026-10-14 16:00;Lehrkraft_3;Deutsch
+T1169;Stunden bestätigt;2026-10-14 16:30;Lehrkraft_8;Deutsch
+T1206;Ausgecheckt;2026-10-14 17:21;Lehrkraft_7;Chemie
+T1203;Eingecheckt;2026-10-14 17:27;Lehrkraft_4;Physik
+T1160;Stunden bestätigt;2026-10-14 17:30;Lehrkraft_4;Englisch
+T1247;Termin gebucht;2026-10-14 17:30;Lehrkraft_6;Chemie
+T1204;Eingecheckt;2026-10-14 17:54;Lehrkraft_2;Mathe
+T1209;Erinnerung gesendet;2026-10-14 18:00;Lehrkraft_3;Englisch
+T1210;Erinnerung gesendet;2026-10-14 18:00;Lehrkraft_2;Chemie
+T1203;Ausgecheckt;2026-10-14 18:26;Lehrkraft_4;Physik
+T1202;Eingecheckt;2026-10-14 18:28;Lehrkraft_2;Deutsch
+T1204;Ausgecheckt;2026-10-14 19:22;Lehrkraft_2;Mathe
+T1197;Stunden bestätigt;2026-10-14 19:25;Lehrkraft_2;Chemie
+T1202;Ausgecheckt;2026-10-14 19:59;Lehrkraft_2;Deutsch
+T1196;Stunden bestätigt;2026-10-15 07:18;Lehrkraft_8;Physik
+T1241;Termin gebucht;2026-10-15 09:30;Lehrkraft_7;Deutsch
+T1195;Stunden bestätigt;2026-10-15 10:19;Lehrkraft_3;Chemie
+T1202;Stunden bestätigt;2026-10-15 12:59;Lehrkraft_2;Deutsch
+T1215;Eingecheckt;2026-10-15 13:55;Lehrkraft_5;Physik
+T1213;Eingecheckt;2026-10-15 14:26;Lehrkraft_6;Physik
+T1214;Eingecheckt;2026-10-15 14:46;Lehrkraft_4;Physik
+T1215;Ausgecheckt;2026-10-15 14:53;Lehrkraft_5;Physik
+T1222;Erinnerung gesendet;2026-10-15 15:00;Lehrkraft_6;Mathe
+T1224;Erinnerung gesendet;2026-10-15 15:00;Lehrkraft_4;Mathe
+T1211;Eingecheckt;2026-10-15 15:09;Lehrkraft_7;Chemie
+T1212;Eingecheckt;2026-10-15 15:30;Lehrkraft_5;Mathe
+T1216;Erinnerung gesendet;2026-10-15 15:30;Lehrkraft_7;Physik
+T1208;Nicht erschienen;2026-10-15 16:00;Lehrkraft_6;Chemie
+T1211;Ausgecheckt;2026-10-15 16:11;Lehrkraft_7;Chemie
+T1214;Ausgecheckt;2026-10-15 16:19;Lehrkraft_4;Physik
+T1174;Stunden bestätigt;2026-10-15 16:30;Lehrkraft_3;Mathe
+T1217;Erinnerung gesendet;2026-10-15 16:30;Lehrkraft_4;Englisch
+T1218;Erinnerung gesendet;2026-10-15 16:30;Lehrkraft_3;Englisch
+T1212;Ausgecheckt;2026-10-15 16:57;Lehrkraft_5;Mathe
+T1235;Termin gebucht;2026-10-15 17:00;Lehrkraft_8;Englisch
+T1221;Erinnerung gesendet;2026-10-15 17:30;Lehrkraft_1;Physik
+T1209;Eingecheckt;2026-10-15 17:59;Lehrkraft_3;Englisch
+T1219;Erinnerung gesendet;2026-10-15 18:00;Lehrkraft_4;Physik
+T1223;Erinnerung gesendet;2026-10-15 18:00;Lehrkraft_5;Deutsch
+T1206;Stunden bestätigt;2026-10-15 18:21;Lehrkraft_7;Chemie
+T1210;Eingecheckt;2026-10-15 18:24;Lehrkraft_2;Chemie
+T1220;Erinnerung gesendet;2026-10-15 18:30;Lehrkraft_4;Deutsch
+T1209;Ausgecheckt;2026-10-15 19:04;Lehrkraft_3;Englisch
+T1210;Ausgecheckt;2026-10-15 19:29;Lehrkraft_2;Chemie
+T1211;Stunden bestätigt;2026-10-15 20:11;Lehrkraft_7;Chemie
+T1203;Stunden bestätigt;2026-10-16 00:26;Lehrkraft_4;Physik
+T1214;Stunden bestätigt;2026-10-16 03:19;Lehrkraft_4;Physik
+T1205;Stunden bestätigt;2026-10-16 03:28;Lehrkraft_2;Physik
+T1210;Stunden bestätigt;2026-10-16 03:29;Lehrkraft_2;Chemie
+T1215;Stunden bestätigt;2026-10-16 03:53;Lehrkraft_5;Physik
+T1212;Stunden bestätigt;2026-10-16 10:57;Lehrkraft_5;Mathe
+T1202;Stunden korrigiert;2026-10-16 12:59;Lehrkraft_2;Deutsch
+T1239;Termin gebucht;2026-10-16 13:00;Lehrkraft_6;Englisch
+T1224;Eingecheckt;2026-10-16 15:00;Lehrkraft_4;Mathe
+T1222;Eingecheckt;2026-10-16 15:02;Lehrkraft_6;Mathe
+T1204;Stunden bestätigt;2026-10-16 15:22;Lehrkraft_2;Mathe
+T1216;Eingecheckt;2026-10-16 15:26;Lehrkraft_7;Physik
+T1224;Ausgecheckt;2026-10-16 16:00;Lehrkraft_4;Mathe
+T1217;Eingecheckt;2026-10-16 16:25;Lehrkraft_4;Englisch
+T1216;Ausgecheckt;2026-10-16 16:27;Lehrkraft_7;Physik
+T1222;Ausgecheckt;2026-10-16 16:30;Lehrkraft_6;Mathe
+T1227;Termin gebucht;2026-10-16 16:30;Lehrkraft_6;Mathe
+T1218;Eingecheckt;2026-10-16 16:33;Lehrkraft_3;Englisch
+T1189;Check-out nachgetragen;2026-10-16 17:00;Lehrkraft_3;Deutsch
+T1221;Eingecheckt;2026-10-16 17:27;Lehrkraft_1;Physik
+T1218;Ausgecheckt;2026-10-16 17:30;Lehrkraft_3;Englisch
+T1217;Ausgecheckt;2026-10-16 17:57;Lehrkraft_4;Englisch
+T1219;Eingecheckt;2026-10-16 17:57;Lehrkraft_4;Physik
+T1223;Eingecheckt;2026-10-16 18:09;Lehrkraft_5;Deutsch
+T1220;Eingecheckt;2026-10-16 18:32;Lehrkraft_4;Deutsch
+T1221;Ausgecheckt;2026-10-16 18:58;Lehrkraft_1;Physik
+T1223;Ausgecheckt;2026-10-16 19:10;Lehrkraft_5;Deutsch
+T1219;Ausgecheckt;2026-10-16 19:29;Lehrkraft_4;Physik
+T1220;Ausgecheckt;2026-10-16 19:32;Lehrkraft_4;Deutsch
+T1209;Stunden bestätigt;2026-10-17 02:04;Lehrkraft_3;Englisch
+T1216;Stunden bestätigt;2026-10-17 02:27;Lehrkraft_7;Physik
+T1217;Stunden bestätigt;2026-10-17 09:57;Lehrkraft_4;Englisch
+T1249;Termin gebucht;2026-10-17 10:00;Lehrkraft_5;Mathe
+T1250;Termin gebucht;2026-10-17 10:30;Lehrkraft_2;Englisch
+T1224;Stunden bestätigt;2026-10-17 11:00;Lehrkraft_4;Mathe
+T1246;Termin gebucht;2026-10-17 11:00;Lehrkraft_7;Mathe
+T1257;Termin gebucht;2026-10-17 12:00;Lehrkraft_6;Physik
+T1230;Termin gebucht;2026-10-17 15:30;Lehrkraft_6;Englisch
+T1213;Check-out nachgetragen;2026-10-17 16:30;Lehrkraft_6;Physik
+T1207;Check-out nachgetragen;2026-10-17 18:00;Lehrkraft_3;Deutsch
+T1227;Termin abgesagt;2026-10-17 19:30;Lehrkraft_6;Mathe
+T1220;Stunden bestätigt;2026-10-17 19:32;Lehrkraft_4;Deutsch
+T1219;Stunden bestätigt;2026-10-17 20:29;Lehrkraft_4;Physik
+T1222;Stunden bestätigt;2026-10-18 01:30;Lehrkraft_6;Mathe
+T1223;Stunden bestätigt;2026-10-18 05:10;Lehrkraft_5;Deutsch
+T1218;Stunden bestätigt;2026-10-18 06:30;Lehrkraft_3;Englisch
+T1225;Termin gebucht;2026-10-18 09:30;Lehrkraft_1;Englisch
+T1261;Termin gebucht;2026-10-18 10:00;Lehrkraft_1;Englisch
+T1256;Termin gebucht;2026-10-18 13:00;Lehrkraft_7;Chemie
+T1245;Termin gebucht;2026-10-18 13:30;Lehrkraft_4;Chemie
+T1238;Termin gebucht;2026-10-18 14:00;Lehrkraft_3;Chemie
+T1228;Erinnerung gesendet;2026-10-18 14:30;Lehrkraft_3;Chemie
+T1229;Erinnerung gesendet;2026-10-18 14:30;Lehrkraft_5;Physik
+T1189;Stunden bestätigt;2026-10-18 15:00;Lehrkraft_3;Deutsch
+T1230;Erinnerung gesendet;2026-10-18 15:30;Lehrkraft_6;Englisch
+T1239;Termin abgesagt;2026-10-18 16:00;Lehrkraft_6;Englisch
+T1225;Erinnerung gesendet;2026-10-18 16:30;Lehrkraft_1;Englisch
+T1231;Erinnerung gesendet;2026-10-18 18:00;Lehrkraft_3;Englisch
+T1221;Stunden bestätigt;2026-10-18 18:58;Lehrkraft_1;Physik
+T1211;Stunden korrigiert;2026-10-18 20:11;Lehrkraft_7;Chemie
+T1287;Termin gebucht;2026-10-19 07:00;Lehrkraft_8;Deutsch
+T1234;Termin gebucht;2026-10-19 07:30;Lehrkraft_5;Deutsch
+T1253;Termin gebucht;2026-10-19 08:00;Lehrkraft_3;Chemie
+T1217;Stunden korrigiert;2026-10-19 09:57;Lehrkraft_4;Englisch
+T1266;Termin gebucht;2026-10-19 13:30;Lehrkraft_3;Deutsch
+T1232;Erinnerung gesendet;2026-10-19 14:30;Lehrkraft_2;Mathe
+T1234;Erinnerung gesendet;2026-10-19 14:30;Lehrkraft_5;Deutsch
+T1280;Termin gebucht;2026-10-19 14:30;Lehrkraft_7;Deutsch
+T1228;Eingecheckt;2026-10-19 14:33;Lehrkraft_3;Chemie
+T1229;Eingecheckt;2026-10-19 14:33;Lehrkraft_5;Physik
+T1204;Stunden korrigiert;2026-10-19 15:22;Lehrkraft_2;Mathe
+T1233;Erinnerung gesendet;2026-10-19 15:30;Lehrkraft_4;Deutsch
+T1229;Ausgecheckt;2026-10-19 15:34;Lehrkraft_5;Physik
+T1230;Eingecheckt;2026-10-19 15:55;Lehrkraft_6;Englisch
+T1225;Eingecheckt;2026-10-19 16:30;Lehrkraft_1;Englisch
+T1230;Ausgecheckt;2026-10-19 16:56;Lehrkraft_6;Englisch
+T1235;Erinnerung gesendet;2026-10-19 17:00;Lehrkraft_8;Englisch
+T1236;Erinnerung gesendet;2026-10-19 17:00;Lehrkraft_3;Physik
+T1229;Stunden bestätigt;2026-10-19 17:34;Lehrkraft_5;Physik
+T1225;Ausgecheckt;2026-10-19 17:57;Lehrkraft_1;Englisch
+T1231;Eingecheckt;2026-10-19 17:58;Lehrkraft_3;Englisch
+T1267;Termin gebucht;2026-10-19 18:30;Lehrkraft_2;Englisch
+T1231;Ausgecheckt;2026-10-19 19:31;Lehrkraft_3;Englisch
+T1211;Stunden bestätigt;2026-10-19 20:11;Lehrkraft_7;Chemie
+T1267;Termin abgesagt;2026-10-19 21:30;Lehrkraft_2;Englisch
+T1225;Stunden bestätigt;2026-10-20 00:57;Lehrkraft_1;Englisch
+T1274;Termin gebucht;2026-10-20 09:00;Lehrkraft_2;Mathe
+T1217;Stunden bestätigt;2026-10-20 09:57;Lehrkraft_4;Englisch
+T1234;Eingecheckt;2026-10-20 14:30;Lehrkraft_5;Deutsch
+T1232;Eingecheckt;2026-10-20 14:31;Lehrkraft_2;Mathe
+T1240;Erinnerung gesendet;2026-10-20 15:00;Lehrkraft_2;Mathe
+T1242;Termin gebucht;2026-10-20 15:00;Lehrkraft_7;Englisch
+T1232;Ausgecheckt;2026-10-20 15:28;Lehrkraft_2;Mathe
+T1233;Eingecheckt;2026-10-20 15:28;Lehrkraft_4;Deutsch
+T1293;Termin gebucht;2026-10-20 15:30;Lehrkraft_2;Chemie
+T1234;Ausgecheckt;2026-10-20 16:00;Lehrkraft_5;Deutsch
+T1233;Ausgecheckt;2026-10-20 16:32;Lehrkraft_4;Deutsch
+T1235;Eingecheckt;2026-10-20 16:55;Lehrkraft_8;Englisch
+T1238;Erinnerung gesendet;2026-10-20 17:00;Lehrkraft_3;Chemie
+T1236;Eingecheckt;2026-10-20 17:01;Lehrkraft_3;Physik
+T1241;Erinnerung gesendet;2026-10-20 17:30;Lehrkraft_7;Deutsch
+T1237;Erinnerung gesendet;2026-10-20 18:00;Lehrkraft_1;Englisch
+T1236;Ausgecheckt;2026-10-20 18:01;Lehrkraft_3;Physik
+T1235;Ausgecheckt;2026-10-20 18:24;Lehrkraft_8;Englisch
+T1186;Stunden bestätigt;2026-10-20 18:30;Lehrkraft_3;Deutsch
+T1231;Stunden bestätigt;2026-10-21 02:31;Lehrkraft_3;Englisch
+T1236;Stunden bestätigt;2026-10-21 08:01;Lehrkraft_3;Physik
+T1230;Stunden bestätigt;2026-10-21 08:56;Lehrkraft_6;Englisch
+T1232;Stunden bestätigt;2026-10-21 09:28;Lehrkraft_2;Mathe
+T1282;Termin gebucht;2026-10-21 09:30;Lehrkraft_7;Chemie
+T1264;Termin gebucht;2026-10-21 11:00;Lehrkraft_4;Chemie
+T1233;Stunden bestätigt;2026-10-21 11:32;Lehrkraft_4;Deutsch
+T1202;Stunden bestätigt;2026-10-21 12:59;Lehrkraft_2;Deutsch
+T1286;Termin gebucht;2026-10-21 13:30;Lehrkraft_6;Englisch
+T1292;Termin gebucht;2026-10-21 14:00;Lehrkraft_3;Englisch
+T1213;Stunden bestätigt;2026-10-21 14:30;Lehrkraft_6;Physik
+T1240;Eingecheckt;2026-10-21 15:00;Lehrkraft_2;Mathe
+T1242;Erinnerung gesendet;2026-10-21 15:00;Lehrkraft_7;Englisch
+T1245;Erinnerung gesendet;2026-10-21 15:30;Lehrkraft_4;Chemie
+T1248;Erinnerung gesendet;2026-10-21 15:30;Lehrkraft_3;Mathe
+T1250;Erinnerung gesendet;2026-10-21 15:30;Lehrkraft_2;Englisch
+T1240;Ausgecheckt;2026-10-21 16:35;Lehrkraft_2;Mathe
+T1246;Erinnerung gesendet;2026-10-21 17:00;Lehrkraft_7;Mathe
+T1238;Eingecheckt;2026-10-21 17:25;Lehrkraft_3;Chemie
+T1243;Erinnerung gesendet;2026-10-21 17:30;Lehrkraft_1;Physik
+T1241;Eingecheckt;2026-10-21 17:31;Lehrkraft_7;Deutsch
+T1237;Eingecheckt;2026-10-21 17:55;Lehrkraft_1;Englisch
+T1244;Erinnerung gesendet;2026-10-21 18:00;Lehrkraft_6;Mathe
+T1249;Erinnerung gesendet;2026-10-21 18:00;Lehrkraft_5;Mathe
+T1238;Ausgecheckt;2026-10-21 18:30;Lehrkraft_3;Chemie
+T1247;Erinnerung gesendet;2026-10-21 18:30;Lehrkraft_6;Chemie
+T1241;Ausgecheckt;2026-10-21 19:00;Lehrkraft_7;Deutsch
+T1237;Ausgecheckt;2026-10-21 19:23;Lehrkraft_1;Englisch
+T1237;Stunden bestätigt;2026-10-22 04:23;Lehrkraft_1;Englisch
+T1235;Stunden bestätigt;2026-10-22 04:24;Lehrkraft_8;Englisch
+T1234;Stunden bestätigt;2026-10-22 07:00;Lehrkraft_5;Deutsch
+T1284;Termin gebucht;2026-10-22 08:00;Lehrkraft_5;Englisch
+T1258;Termin gebucht;2026-10-22 09:00;Lehrkraft_4;Physik
+T1254;Termin gebucht;2026-10-22 12:30;Lehrkraft_8;Mathe
+T1265;Termin gebucht;2026-10-22 12:30;Lehrkraft_2;Englisch
+T1240;Stunden bestätigt;2026-10-22 12:35;Lehrkraft_2;Mathe
+T1294;Termin gebucht;2026-10-22 13:00;Lehrkraft_2;Deutsch
+T1252;Erinnerung gesendet;2026-10-22 14:00;Lehrkraft_7;Physik
+T1253;Erinnerung gesendet;2026-10-22 14:00;Lehrkraft_3;Chemie
+T1204;Stunden bestätigt;2026-10-22 15:22;Lehrkraft_2;Mathe
+T1242;Eingecheckt;2026-10-22 15:25;Lehrkraft_7;Englisch
+T1245;Eingecheckt;2026-10-22 15:27;Lehrkraft_4;Chemie
+T1254;Erinnerung gesendet;2026-10-22 15:30;Lehrkraft_8;Mathe
+T1250;Eingecheckt;2026-10-22 15:31;Lehrkraft_2;Englisch
+T1248;Eingecheckt;2026-10-22 15:33;Lehrkraft_3;Mathe
+T1207;Stunden bestätigt;2026-10-22 16:00;Lehrkraft_3;Deutsch
+T1255;Erinnerung gesendet;2026-10-22 16:00;Lehrkraft_3;Deutsch
+T1245;Ausgecheckt;2026-10-22 16:29;Lehrkraft_4;Chemie
+T1228;Check-out nachgetragen;2026-10-22 16:30;Lehrkraft_3;Chemie
+T1242;Ausgecheckt;2026-10-22 17:00;Lehrkraft_7;Englisch
+T1251;Erinnerung gesendet;2026-10-22 17:00;Lehrkraft_6;Englisch
+T1256;Erinnerung gesendet;2026-10-22 17:00;Lehrkraft_7;Chemie
+T1257;Erinnerung gesendet;2026-10-22 17:00;Lehrkraft_6;Physik
+T1248;Ausgecheckt;2026-10-22 17:04;Lehrkraft_3;Mathe
+T1250;Ausgecheckt;2026-10-22 17:04;Lehrkraft_2;Englisch
+T1246;Nicht erschienen;2026-10-22 17:30;Lehrkraft_7;Mathe
+T1243;Eingecheckt;2026-10-22 17:31;Lehrkraft_1;Physik
+T1249;Eingecheckt;2026-10-22 17:58;Lehrkraft_5;Mathe
+T1244;Eingecheckt;2026-10-22 18:00;Lehrkraft_6;Mathe
+T1238;Stunden bestätigt;2026-10-22 18:30;Lehrkraft_3;Chemie
+T1247;Eingecheckt;2026-10-22 18:32;Lehrkraft_6;Chemie
+T1243;Ausgecheckt;2026-10-22 18:34;Lehrkraft_1;Physik
+T1249;Ausgecheckt;2026-10-22 19:26;Lehrkraft_5;Mathe
+T1244;Ausgecheckt;2026-10-22 19:30;Lehrkraft_6;Mathe
+T1248;Stunden bestätigt;2026-10-22 20:04;Lehrkraft_3;Mathe
+T1247;Ausgecheckt;2026-10-22 20:06;Lehrkraft_6;Chemie
+T1244;Stunden bestätigt;2026-10-23 06:30;Lehrkraft_6;Mathe
+T1234;Stunden korrigiert;2026-10-23 07:00;Lehrkraft_5;Deutsch
+T1290;Termin gebucht;2026-10-23 09:30;Lehrkraft_7;Physik
+T1270;Termin gebucht;2026-10-23 12:30;Lehrkraft_1;Chemie
+T1241;Stunden bestätigt;2026-10-23 13:00;Lehrkraft_7;Deutsch
+T1275;Termin gebucht;2026-10-23 13:00;Lehrkraft_3;Physik
+T1253;Eingecheckt;2026-10-23 13:59;Lehrkraft_3;Chemie
+T1252;Eingecheckt;2026-10-23 14:01;Lehrkraft_7;Physik
+T1259;Termin gebucht;2026-10-23 14:30;Lehrkraft_1;Englisch
+T1291;Termin gebucht;2026-10-23 15:00;Lehrkraft_3;Englisch
+T1296;Termin gebucht;2026-10-23 15:00;Lehrkraft_6;Mathe
+T1254;Eingecheckt;2026-10-23 15:25;Lehrkraft_8;Mathe
+T1252;Ausgecheckt;2026-10-23 15:30;Lehrkraft_7;Physik
+T1253;Ausgecheckt;2026-10-23 15:33;Lehrkraft_3;Chemie
+T1255;Eingecheckt;2026-10-23 16:03;Lehrkraft_3;Deutsch
+T1254;Ausgecheckt;2026-10-23 16:54;Lehrkraft_8;Mathe
+T1251;Eingecheckt;2026-10-23 17:00;Lehrkraft_6;Englisch
+T1272;Termin gebucht;2026-10-23 17:00;Lehrkraft_4;Chemie
+T1256;Eingecheckt;2026-10-23 17:01;Lehrkraft_7;Chemie
+T1257;Eingecheckt;2026-10-23 17:03;Lehrkraft_6;Physik
+T1255;Ausgecheckt;2026-10-23 17:36;Lehrkraft_3;Deutsch
+T1251;Ausgecheckt;2026-10-23 18:02;Lehrkraft_6;Englisch
+T1245;Stunden bestätigt;2026-10-23 18:29;Lehrkraft_4;Chemie
+T1257;Ausgecheckt;2026-10-23 18:30;Lehrkraft_6;Physik
+T1277;Termin gebucht;2026-10-23 18:30;Lehrkraft_4;Deutsch
+T1256;Ausgecheckt;2026-10-23 18:32;Lehrkraft_7;Chemie
+T1252;Stunden bestätigt;2026-10-23 21:30;Lehrkraft_7;Physik
+T1250;Stunden bestätigt;2026-10-23 22:04;Lehrkraft_2;Englisch
+T1251;Stunden bestätigt;2026-10-24 00:02;Lehrkraft_6;Englisch
+T1253;Stunden bestätigt;2026-10-24 00:33;Lehrkraft_3;Chemie
+T1243;Stunden bestätigt;2026-10-24 05:34;Lehrkraft_1;Physik
+T1249;Stunden bestätigt;2026-10-24 06:26;Lehrkraft_5;Mathe
+T1276;Termin gebucht;2026-10-24 08:00;Lehrkraft_2;Deutsch
+T1256;Stunden bestätigt;2026-10-24 08:32;Lehrkraft_7;Chemie
+T1232;Stunden korrigiert;2026-10-24 09:28;Lehrkraft_2;Mathe
+T1271;Termin gebucht;2026-10-24 10:00;Lehrkraft_4;Englisch
+T1288;Termin gebucht;2026-10-24 11:00;Lehrkraft_8;Chemie
+T1260;Termin gebucht;2026-10-24 11:30;Lehrkraft_4;Chemie
+T1255;Stunden bestätigt;2026-10-24 11:36;Lehrkraft_3;Deutsch
+T1242;Stunden bestätigt;2026-10-24 13:00;Lehrkraft_7;Englisch
+T1295;Termin gebucht;2026-10-24 13:30;Lehrkraft_4;Deutsch
+T1228;Stunden bestätigt;2026-10-24 14:30;Lehrkraft_3;Chemie
+T1279;Termin gebucht;2026-10-24 15:00;Lehrkraft_7;Chemie
+T1289;Termin gebucht;2026-10-24 15:30;Lehrkraft_5;Deutsch
+T1247;Stunden bestätigt;2026-10-24 20:06;Lehrkraft_6;Chemie
+T1254;Stunden bestätigt;2026-10-24 20:54;Lehrkraft_8;Mathe
+T1253;Stunden korrigiert;2026-10-25 00:33;Lehrkraft_3;Chemie
+T1257;Stunden bestätigt;2026-10-25 06:30;Lehrkraft_6;Physik
+T1262;Termin gebucht;2026-10-25 10:30;Lehrkraft_4;Englisch
+T1263;Termin gebucht;2026-10-25 12:00;Lehrkraft_7;Deutsch
+T1268;Termin gebucht;2026-10-25 12:30;Lehrkraft_7;Englisch
+T1261;Erinnerung gesendet;2026-10-25 14:00;Lehrkraft_1;Englisch
+T1273;Termin gebucht;2026-10-25 14:00;Lehrkraft_6;Physik
+T1259;Erinnerung gesendet;2026-10-25 14:30;Lehrkraft_1;Englisch
+T1260;Erinnerung gesendet;2026-10-25 14:30;Lehrkraft_4;Chemie
+T1269;Termin gebucht;2026-10-25 14:30;Lehrkraft_8;Deutsch
+T1298;Termin gebucht;2026-10-25 15:00;Lehrkraft_4;Mathe
+T1262;Erinnerung gesendet;2026-10-25 15:30;Lehrkraft_4;Englisch
+T1258;Erinnerung gesendet;2026-10-25 16:00;Lehrkraft_4;Physik
+T1263;Erinnerung gesendet;2026-10-25 17:00;Lehrkraft_7;Deutsch
+T1264;Erinnerung gesendet;2026-10-25 18:00;Lehrkraft_4;Chemie
+T1251;Stunden korrigiert;2026-10-26 00:02;Lehrkraft_6;Englisch
+T1244;Stunden korrigiert;2026-10-26 06:30;Lehrkraft_6;Mathe
+T1316;Termin gebucht;2026-10-26 07:00;Lehrkraft_5;Physik
+T1305;Termin gebucht;2026-10-26 10:00;Lehrkraft_8;Englisch
+T1281;Termin gebucht;2026-10-26 10:30;Lehrkraft_5;Deutsch
+T1313;Termin gebucht;2026-10-26 10:30;Lehrkraft_3;Physik
+T1297;Termin gebucht;2026-10-26 11:00;Lehrkraft_2;Physik
+T1241;Stunden korrigiert;2026-10-26 13:00;Lehrkraft_7;Deutsch
+T1278;Termin gebucht;2026-10-26 13:00;Lehrkraft_3;Deutsch
+T1261;Eingecheckt;2026-10-26 14:00;Lehrkraft_1;Englisch
+T1271;Erinnerung gesendet;2026-10-26 14:00;Lehrkraft_4;Englisch
+T1259;Eingecheckt;2026-10-26 14:27;Lehrkraft_1;Englisch
+T1302;Termin gebucht;2026-10-26 14:30;Lehrkraft_1;Englisch
+T1260;Eingecheckt;2026-10-26 14:31;Lehrkraft_4;Chemie
+T1261;Ausgecheckt;2026-10-26 15:01;Lehrkraft_1;Englisch
+T1262;Eingecheckt;2026-10-26 15:28;Lehrkraft_4;Englisch
+T1265;Erinnerung gesendet;2026-10-26 15:30;Lehrkraft_2;Englisch
+T1269;Erinnerung gesendet;2026-10-26 15:30;Lehrkraft_8;Deutsch
+T1285;Termin gebucht;2026-10-26 15:30;Lehrkraft_8;Mathe
+T1259;Ausgecheckt;2026-10-26 15:57;Lehrkraft_1;Englisch
+T1258;Eingecheckt;2026-10-26 15:58;Lehrkraft_4;Physik
+T1260;Ausgecheckt;2026-10-26 16:05;Lehrkraft_4;Chemie
+T1262;Ausgecheckt;2026-10-26 16:28;Lehrkraft_4;Englisch
+T1266;Erinnerung gesendet;2026-10-26 16:30;Lehrkraft_3;Deutsch
+T1270;Erinnerung gesendet;2026-10-26 16:30;Lehrkraft_1;Chemie
+T1283;Termin gebucht;2026-10-26 16:30;Lehrkraft_8;Mathe
+T1258;Ausgecheckt;2026-10-26 16:57;Lehrkraft_4;Physik
+T1273;Erinnerung gesendet;2026-10-26 17:00;Lehrkraft_6;Physik
+T1263;Nicht erschienen;2026-10-26 17:30;Lehrkraft_7;Deutsch
+T1268;Erinnerung gesendet;2026-10-26 17:30;Lehrkraft_7;Englisch
+T1272;Erinnerung gesendet;2026-10-26 18:00;Lehrkraft_4;Chemie
+T1264;Eingecheckt;2026-10-26 18:02;Lehrkraft_4;Chemie
+T1264;Ausgecheckt;2026-10-26 19:02;Lehrkraft_4;Chemie
+T1253;Stunden bestätigt;2026-10-27 00:33;Lehrkraft_3;Chemie
+T1234;Stunden bestätigt;2026-10-27 07:00;Lehrkraft_5;Deutsch
+T1261;Stunden bestätigt;2026-10-27 09:01;Lehrkraft_1;Englisch
+T1232;Stunden bestätigt;2026-10-27 09:28;Lehrkraft_2;Mathe
+T1321;Termin gebucht;2026-10-27 13:00;Lehrkraft_1;Physik
+T1271;Eingecheckt;2026-10-27 14:03;Lehrkraft_4;Englisch
+T1276;Erinnerung gesendet;2026-10-27 15:00;Lehrkraft_2;Deutsch
+T1279;Erinnerung gesendet;2026-10-27 15:00;Lehrkraft_7;Chemie
+T1315;Termin gebucht;2026-10-27 15:00;Lehrkraft_3;Englisch
+T1271;Ausgecheckt;2026-10-27 15:01;Lehrkraft_4;Englisch
+T1265;Eingecheckt;2026-10-27 15:26;Lehrkraft_2;Englisch
+T1269;Eingecheckt;2026-10-27 15:53;Lehrkraft_8;Deutsch
+T1266;Eingecheckt;2026-10-27 16:26;Lehrkraft_3;Deutsch
+T1270;Eingecheckt;2026-10-27 16:27;Lehrkraft_1;Chemie
+T1269;Ausgecheckt;2026-10-27 16:55;Lehrkraft_8;Deutsch
+T1265;Ausgecheckt;2026-10-27 16:56;Lehrkraft_2;Englisch
+T1273;Eingecheckt;2026-10-27 16:57;Lehrkraft_6;Physik
+T1274;Erinnerung gesendet;2026-10-27 17:00;Lehrkraft_2;Mathe
+T1275;Erinnerung gesendet;2026-10-27 17:00;Lehrkraft_3;Physik
+T1270;Ausgecheckt;2026-10-27 17:25;Lehrkraft_1;Chemie
+T1268;Eingecheckt;2026-10-27 17:30;Lehrkraft_7;Englisch
+T1280;Erinnerung gesendet;2026-10-27 17:30;Lehrkraft_7;Deutsch
+T1266;Ausgecheckt;2026-10-27 17:54;Lehrkraft_3;Deutsch
+T1272;Eingecheckt;2026-10-27 17:55;Lehrkraft_4;Chemie
+T1278;Erinnerung gesendet;2026-10-27 18:00;Lehrkraft_3;Deutsch
+T1273;Ausgecheckt;2026-10-27 18:26;Lehrkraft_6;Physik
+T1277;Erinnerung gesendet;2026-10-27 18:30;Lehrkraft_4;Deutsch
+T1272;Ausgecheckt;2026-10-27 18:56;Lehrkraft_4;Chemie
+T1270;Stunden bestätigt;2026-10-27 19:25;Lehrkraft_1;Chemie
+T1258;Stunden bestätigt;2026-10-27 21:57;Lehrkraft_4;Physik
+T1262;Stunden bestätigt;2026-10-27 23:28;Lehrkraft_4;Englisch
+T1265;Stunden bestätigt;2026-10-28 03:56;Lehrkraft_2;Englisch
+T1259;Stunden bestätigt;2026-10-28 03:57;Lehrkraft_1;Englisch
+T1264;Stunden bestätigt;2026-10-28 04:02;Lehrkraft_4;Chemie
+T1244;Stunden bestätigt;2026-10-28 06:30;Lehrkraft_6;Mathe
+T1257;Stunden korrigiert;2026-10-28 06:30;Lehrkraft_6;Physik
+T1273;Stunden bestätigt;2026-10-28 09:26;Lehrkraft_6;Physik
+T1241;Stunden bestätigt;2026-10-28 13:00;Lehrkraft_7;Deutsch
+T1309;Termin gebucht;2026-10-28 13:00;Lehrkraft_8;Englisch
+T1260;Stunden bestätigt;2026-10-28 13:05;Lehrkraft_4;Chemie
+T1287;Erinnerung gesendet;2026-10-28 14:00;Lehrkraft_8;Deutsch
+T1281;Erinnerung gesendet;2026-10-28 14:30;Lehrkraft_5;Deutsch
+T1282;Erinnerung gesendet;2026-10-28 14:30;Lehrkraft_7;Chemie
+T1276;Eingecheckt;2026-10-28 14:55;Lehrkraft_2;Deutsch
+T1279;Eingecheckt;2026-10-28 15:01;Lehrkraft_7;Chemie
+T1284;Erinnerung gesendet;2026-10-28 16:00;Lehrkraft_5;Englisch
+T1279;Ausgecheckt;2026-10-28 16:03;Lehrkraft_7;Chemie
+T1276;Ausgecheckt;2026-10-28 16:27;Lehrkraft_2;Deutsch
+T1283;Erinnerung gesendet;2026-10-28 16:30;Lehrkraft_8;Mathe
+T1286;Erinnerung gesendet;2026-10-28 16:30;Lehrkraft_6;Englisch
+T1274;Eingecheckt;2026-10-28 16:56;Lehrkraft_2;Mathe
+T1275;Eingecheckt;2026-10-28 16:57;Lehrkraft_3;Physik
+T1288;Erinnerung gesendet;2026-10-28 17:00;Lehrkraft_8;Chemie
+T1280;Eingecheckt;2026-10-28 17:31;Lehrkraft_7;Deutsch
+T1278;Eingecheckt;2026-10-28 17:55;Lehrkraft_3;Deutsch
+T1272;Stunden bestätigt;2026-10-28 17:56;Lehrkraft_4;Chemie
+T1274;Ausgecheckt;2026-10-28 17:58;Lehrkraft_2;Mathe
+T1277;Eingecheckt;2026-10-28 18:26;Lehrkraft_4;Deutsch
+T1280;Ausgecheckt;2026-10-28 18:30;Lehrkraft_7;Deutsch
+T1285;Erinnerung gesendet;2026-10-28 18:30;Lehrkraft_8;Mathe
+T1289;Erinnerung gesendet;2026-10-28 18:30;Lehrkraft_5;Deutsch
+T1275;Ausgecheckt;2026-10-28 18:32;Lehrkraft_3;Physik
+T1278;Ausgecheckt;2026-10-28 18:56;Lehrkraft_3;Deutsch
+T1270;Stunden korrigiert;2026-10-28 19:25;Lehrkraft_1;Chemie
+T1268;Check-out nachgetragen;2026-10-28 19:30;Lehrkraft_7;Englisch
+T1277;Ausgecheckt;2026-10-28 19:59;Lehrkraft_4;Deutsch
+T1269;Stunden bestätigt;2026-10-28 23:55;Lehrkraft_8;Deutsch
+T1280;Stunden bestätigt;2026-10-29 02:30;Lehrkraft_7;Deutsch
+T1279;Stunden bestätigt;2026-10-29 04:03;Lehrkraft_7;Chemie
+T1278;Stunden bestätigt;2026-10-29 07:56;Lehrkraft_3;Deutsch
+T1271;Stunden bestätigt;2026-10-29 11:01;Lehrkraft_4;Englisch
+T1287;Eingecheckt;2026-10-29 13:57;Lehrkraft_8;Deutsch
+T1282;Eingecheckt;2026-10-29 14:41;Lehrkraft_7;Chemie
+T1281;Eingecheckt;2026-10-29 14:48;Lehrkraft_5;Deutsch
+T1292;Erinnerung gesendet;2026-10-29 15:00;Lehrkraft_3;Englisch
+T1294;Erinnerung gesendet;2026-10-29 15:00;Lehrkraft_2;Deutsch
+T1287;Ausgecheckt;2026-10-29 15:24;Lehrkraft_8;Deutsch
+T1291;Erinnerung gesendet;2026-10-29 16:00;Lehrkraft_3;Englisch
+T1284;Eingecheckt;2026-10-29 16:01;Lehrkraft_5;Englisch
+T1282;Ausgecheckt;2026-10-29 16:12;Lehrkraft_7;Chemie
+T1281;Ausgecheckt;2026-10-29 16:20;Lehrkraft_5;Deutsch
+T1283;Eingecheckt;2026-10-29 16:27;Lehrkraft_8;Mathe
+T1290;Erinnerung gesendet;2026-10-29 16:30;Lehrkraft_7;Physik
+T1286;Eingecheckt;2026-10-29 16:31;Lehrkraft_6;Englisch
+T1288;Eingecheckt;2026-10-29 17:03;Lehrkraft_8;Chemie
+T1283;Ausgecheckt;2026-10-29 17:30;Lehrkraft_8;Mathe
+T1284;Ausgecheckt;2026-10-29 17:32;Lehrkraft_5;Englisch
+T1266;Stunden bestätigt;2026-10-29 17:54;Lehrkraft_3;Deutsch
+T1286;Ausgecheckt;2026-10-29 18:03;Lehrkraft_6;Englisch
+T1288;Ausgecheckt;2026-10-29 18:04;Lehrkraft_8;Chemie
+T1289;Eingecheckt;2026-10-29 18:26;Lehrkraft_5;Deutsch
+T1276;Stunden bestätigt;2026-10-29 18:27;Lehrkraft_2;Deutsch
+T1285;Eingecheckt;2026-10-29 18:27;Lehrkraft_8;Mathe
+T1293;Erinnerung gesendet;2026-10-29 18:30;Lehrkraft_2;Chemie
+T1285;Ausgecheckt;2026-10-29 19:28;Lehrkraft_8;Mathe
+T1289;Ausgecheckt;2026-10-29 19:54;Lehrkraft_5;Deutsch
+T1274;Stunden bestätigt;2026-10-29 21:58;Lehrkraft_2;Mathe
+T1277;Stunden bestätigt;2026-10-29 23:59;Lehrkraft_4;Deutsch
+T1251;Stunden bestätigt;2026-10-30 00:02;Lehrkraft_6;Englisch
+T1285;Stunden bestätigt;2026-10-30 00:28;Lehrkraft_8;Mathe
+T1287;Stunden bestätigt;2026-10-30 02:24;Lehrkraft_8;Deutsch
+T1257;Stunden bestätigt;2026-10-30 06:30;Lehrkraft_6;Physik
+T1283;Stunden bestätigt;2026-10-30 06:30;Lehrkraft_8;Mathe
+T1303;Termin gebucht;2026-10-30 09:00;Lehrkraft_1;Mathe
+T1312;Termin gebucht;2026-10-30 10:30;Lehrkraft_8;Deutsch
+T1310;Termin gebucht;2026-10-30 12:30;Lehrkraft_2;Mathe
+T1281;Stunden bestätigt;2026-10-30 13:20;Lehrkraft_5;Deutsch
+T1275;Stunden bestätigt;2026-10-30 13:32;Lehrkraft_3;Physik
+T1292;Eingecheckt;2026-10-30 15:01;Lehrkraft_3;Englisch
+T1294;Eingecheckt;2026-10-30 15:02;Lehrkraft_2;Deutsch
+T1323;Termin gebucht;2026-10-30 15:30;Lehrkraft_2;Englisch
+T1284;Stunden bestätigt;2026-10-30 15:32;Lehrkraft_5;Englisch
+T1291;Eingecheckt;2026-10-30 15:58;Lehrkraft_3;Englisch
+T1294;Ausgecheckt;2026-10-30 15:59;Lehrkraft_2;Deutsch
+T1292;Ausgecheckt;2026-10-30 16:04;Lehrkraft_3;Englisch
+T1290;Eingecheckt;2026-10-30 16:27;Lehrkraft_7;Physik
+T1289;Stunden bestätigt;2026-10-30 16:54;Lehrkraft_5;Deutsch
+T1291;Ausgecheckt;2026-10-30 17:28;Lehrkraft_3;Englisch
+T1290;Ausgecheckt;2026-10-30 17:32;Lehrkraft_7;Physik
+T1272;Stunden korrigiert;2026-10-30 17:56;Lehrkraft_4;Chemie
+T1293;Eingecheckt;2026-10-30 18:30;Lehrkraft_2;Chemie
+T1293;Ausgecheckt;2026-10-30 19:32;Lehrkraft_2;Chemie
+T1286;Stunden bestätigt;2026-10-30 21:03;Lehrkraft_6;Englisch
+T1293;Stunden bestätigt;2026-10-30 22:32;Lehrkraft_2;Chemie
+T1288;Stunden bestätigt;2026-10-31 00:04;Lehrkraft_8;Chemie
+T1282;Stunden bestätigt;2026-10-31 02:12;Lehrkraft_7;Chemie
+T1300;Termin gebucht;2026-10-31 09:30;Lehrkraft_6;Physik
+T1334;Termin gebucht;2026-10-31 10:00;Lehrkraft_7;Englisch
+T1322;Termin gebucht;2026-10-31 11:00;Lehrkraft_5;Mathe
+T1324;Termin gebucht;2026-10-31 11:30;Lehrkraft_1;Mathe
+T1327;Termin gebucht;2026-10-31 12:00;Lehrkraft_7;Chemie
+T1301;Termin gebucht;2026-10-31 12:30;Lehrkraft_3;Deutsch
+T1294;Stunden bestätigt;2026-11-01 03:59;Lehrkraft_2;Deutsch
+T1290;Stunden bestätigt;2026-11-01 04:32;Lehrkraft_7;Physik
+T1291;Stunden bestätigt;2026-11-01 07:28;Lehrkraft_3;Englisch
+T1299;Termin gebucht;2026-11-01 07:30;Lehrkraft_2;Deutsch
+T1155;Abgerechnet;2026-11-01 09:00;Lehrkraft_4;Chemie
+T1157;Abgerechnet;2026-11-01 09:00;Lehrkraft_2;Mathe
+T1224;Abgerechnet;2026-11-01 09:00;Lehrkraft_4;Mathe
+T1234;Abgerechnet;2026-11-01 09:00;Lehrkraft_5;Deutsch
+T1248;Abgerechnet;2026-11-01 09:04;Lehrkraft_3;Mathe
+T1288;Abgerechnet;2026-11-01 09:04;Lehrkraft_8;Chemie
+T1292;Stunden bestätigt;2026-11-01 09:04;Lehrkraft_3;Englisch
+T1187;Abgerechnet;2026-11-01 09:15;Lehrkraft_5;Physik
+T1138;Abgerechnet;2026-11-01 09:24;Lehrkraft_6;Physik
+T1235;Abgerechnet;2026-11-01 09:24;Lehrkraft_8;Englisch
+T1197;Abgerechnet;2026-11-01 09:25;Lehrkraft_2;Chemie
+T1216;Abgerechnet;2026-11-01 09:27;Lehrkraft_7;Physik
+T1276;Abgerechnet;2026-11-01 09:27;Lehrkraft_2;Deutsch
+T1173;Abgerechnet;2026-11-01 09:29;Lehrkraft_3;Englisch
+T1183;Abgerechnet;2026-11-01 09:29;Lehrkraft_7;Deutsch
+T1131;Abgerechnet;2026-11-01 09:30;Lehrkraft_3;Mathe
+T1158;Abgerechnet;2026-11-01 09:30;Lehrkraft_7;Physik
+T1186;Abgerechnet;2026-11-01 09:30;Lehrkraft_3;Deutsch
+T1218;Abgerechnet;2026-11-01 09:30;Lehrkraft_3;Englisch
+T1238;Abgerechnet;2026-11-01 09:30;Lehrkraft_3;Chemie
+T1257;Abgerechnet;2026-11-01 09:30;Lehrkraft_6;Physik
+T1275;Abgerechnet;2026-11-01 09:32;Lehrkraft_3;Physik
+T1293;Abgerechnet;2026-11-01 09:32;Lehrkraft_2;Chemie
+T1253;Abgerechnet;2026-11-01 09:33;Lehrkraft_3;Chemie
+T1229;Abgerechnet;2026-11-01 09:34;Lehrkraft_5;Physik
+T1198;Abgerechnet;2026-11-01 09:49;Lehrkraft_1;Deutsch
+T1266;Abgerechnet;2026-11-01 09:54;Lehrkraft_3;Deutsch
+T1265;Abgerechnet;2026-11-01 09:56;Lehrkraft_2;Englisch
+T1258;Abgerechnet;2026-11-01 09:57;Lehrkraft_4;Physik
+T1202;Abgerechnet;2026-11-01 09:59;Lehrkraft_2;Deutsch
+T1154;Abgerechnet;2026-11-01 10:00;Lehrkraft_4;Deutsch
+T1271;Abgerechnet;2026-11-01 10:01;Lehrkraft_4;Englisch
+T1150;Abgerechnet;2026-11-01 10:02;Lehrkraft_5;Chemie
+T1176;Abgerechnet;2026-11-01 10:03;Lehrkraft_1;Mathe
+T1145;Abgerechnet;2026-11-01 10:04;Lehrkraft_6;Englisch
+T1149;Abgerechnet;2026-11-01 10:06;Lehrkraft_3;Mathe
+T1223;Abgerechnet;2026-11-01 10:10;Lehrkraft_5;Deutsch
+T1195;Abgerechnet;2026-11-01 10:19;Lehrkraft_3;Chemie
+T1273;Abgerechnet;2026-11-01 10:26;Lehrkraft_6;Physik
+T1232;Abgerechnet;2026-11-01 10:28;Lehrkraft_2;Mathe
+T1262;Abgerechnet;2026-11-01 10:28;Lehrkraft_4;Englisch
+T1174;Abgerechnet;2026-11-01 10:30;Lehrkraft_3;Mathe
+T1222;Abgerechnet;2026-11-01 10:30;Lehrkraft_6;Mathe
+T1185;Abgerechnet;2026-11-01 10:32;Lehrkraft_5;Chemie
+T1220;Abgerechnet;2026-11-01 10:32;Lehrkraft_4;Deutsch
+T1233;Abgerechnet;2026-11-01 10:32;Lehrkraft_4;Deutsch
+T1256;Abgerechnet;2026-11-01 10:32;Lehrkraft_7;Chemie
+T1164;Abgerechnet;2026-11-01 10:37;Lehrkraft_8;Chemie
+T1289;Abgerechnet;2026-11-01 10:54;Lehrkraft_5;Deutsch
+T1143;Abgerechnet;2026-11-01 10:55;Lehrkraft_4;Deutsch
+T1230;Abgerechnet;2026-11-01 10:56;Lehrkraft_6;Englisch
+T1259;Abgerechnet;2026-11-01 10:57;Lehrkraft_1;Englisch
+T1318;Termin gebucht;2026-11-01 11:00;Lehrkraft_5;Physik
+T1264;Abgerechnet;2026-11-01 11:02;Lehrkraft_4;Chemie
+T1196;Abgerechnet;2026-11-01 11:18;Lehrkraft_8;Physik
+T1214;Abgerechnet;2026-11-01 11:19;Lehrkraft_4;Physik
+T1204;Abgerechnet;2026-11-01 11:22;Lehrkraft_2;Mathe
+T1146;Abgerechnet;2026-11-01 11:27;Lehrkraft_6;Englisch
+T1136;Abgerechnet;2026-11-01 11:30;Lehrkraft_4;Deutsch
+T1160;Abgerechnet;2026-11-01 11:30;Lehrkraft_4;Englisch
+T1213;Abgerechnet;2026-11-01 11:30;Lehrkraft_6;Physik
+T1163;Abgerechnet;2026-11-01 11:31;Lehrkraft_5;Mathe
+T1255;Abgerechnet;2026-11-01 11:36;Lehrkraft_3;Deutsch
+T1148;Abgerechnet;2026-11-01 11:55;Lehrkraft_2;Deutsch
+T1212;Abgerechnet;2026-11-01 11:57;Lehrkraft_5;Mathe
+T1225;Abgerechnet;2026-11-01 11:57;Lehrkraft_1;Englisch
+T1170;Abgerechnet;2026-11-01 11:58;Lehrkraft_5;Englisch
+T1156;Abgerechnet;2026-11-01 11:59;Lehrkraft_8;Chemie
+T1147;Abgerechnet;2026-11-01 12:00;Lehrkraft_3;Deutsch
+T1251;Abgerechnet;2026-11-01 12:02;Lehrkraft_6;Englisch
+T1139;Abgerechnet;2026-11-01 12:03;Lehrkraft_6;Deutsch
+T1211;Abgerechnet;2026-11-01 12:11;Lehrkraft_7;Chemie
+T1180;Abgerechnet;2026-11-01 12:14;Lehrkraft_7;Chemie
+T1188;Abgerechnet;2026-11-01 12:18;Lehrkraft_2;Chemie
+T1237;Abgerechnet;2026-11-01 12:23;Lehrkraft_1;Englisch
+T1203;Abgerechnet;2026-11-01 12:26;Lehrkraft_4;Physik
+T1205;Abgerechnet;2026-11-01 12:28;Lehrkraft_2;Physik
+T1285;Abgerechnet;2026-11-01 12:28;Lehrkraft_8;Mathe
+T1169;Abgerechnet;2026-11-01 12:30;Lehrkraft_8;Deutsch
+T1252;Abgerechnet;2026-11-01 12:30;Lehrkraft_7;Physik
+T1280;Abgerechnet;2026-11-01 12:30;Lehrkraft_7;Deutsch
+T1112;Abgerechnet;2026-11-01 12:35;Lehrkraft_6;Chemie
+T1171;Abgerechnet;2026-11-01 12:38;Lehrkraft_4;Physik
+T1181;Abgerechnet;2026-11-01 12:53;Lehrkraft_4;Physik
+T1278;Abgerechnet;2026-11-01 12:56;Lehrkraft_3;Deutsch
+T1277;Abgerechnet;2026-11-01 12:59;Lehrkraft_4;Deutsch
+T1207;Abgerechnet;2026-11-01 13:00;Lehrkraft_3;Deutsch
+T1242;Abgerechnet;2026-11-01 13:00;Lehrkraft_7;Englisch
+T1209;Abgerechnet;2026-11-01 13:04;Lehrkraft_3;Englisch
+T1175;Abgerechnet;2026-11-01 13:09;Lehrkraft_1;Chemie
+T1287;Abgerechnet;2026-11-01 13:24;Lehrkraft_8;Deutsch
+T1137;Abgerechnet;2026-11-01 13:27;Lehrkraft_2;Englisch
+T1244;Abgerechnet;2026-11-01 13:30;Lehrkraft_6;Mathe
+T1284;Abgerechnet;2026-11-01 13:32;Lehrkraft_5;Englisch
+T1125;Abgerechnet;2026-11-01 13:34;Lehrkraft_5;Englisch
+T1201;Abgerechnet;2026-11-01 13:52;Lehrkraft_5;Chemie
+T1152;Abgerechnet;2026-11-01 13:54;Lehrkraft_8;Mathe
+T1269;Abgerechnet;2026-11-01 13:55;Lehrkraft_8;Deutsch
+T1189;Abgerechnet;2026-11-01 14:00;Lehrkraft_3;Deutsch
+T1241;Abgerechnet;2026-11-01 14:00;Lehrkraft_7;Deutsch
+T1329;Termin gebucht;2026-11-01 14:00;Lehrkraft_3;Chemie
+T1236;Abgerechnet;2026-11-01 14:01;Lehrkraft_3;Physik
+T1141;Abgerechnet;2026-11-01 14:02;Lehrkraft_7;Mathe
+T1282;Abgerechnet;2026-11-01 14:12;Lehrkraft_7;Chemie
+T1172;Abgerechnet;2026-11-01 14:13;Lehrkraft_7;Physik
+T1281;Abgerechnet;2026-11-01 14:20;Lehrkraft_5;Deutsch
+T1206;Abgerechnet;2026-11-01 14:21;Lehrkraft_7;Chemie
+T1168;Abgerechnet;2026-11-01 14:25;Lehrkraft_3;Physik
+T1193;Abgerechnet;2026-11-01 14:26;Lehrkraft_4;Deutsch
+T1210;Abgerechnet;2026-11-01 14:29;Lehrkraft_2;Chemie
+T1219;Abgerechnet;2026-11-01 14:29;Lehrkraft_4;Physik
+T1228;Abgerechnet;2026-11-01 14:30;Lehrkraft_3;Chemie
+T1283;Abgerechnet;2026-11-01 14:30;Lehrkraft_8;Mathe
+T1300;Erinnerung gesendet;2026-11-01 14:30;Lehrkraft_6;Physik
+T1135;Abgerechnet;2026-11-01 14:33;Lehrkraft_1;Deutsch
+T1243;Abgerechnet;2026-11-01 14:34;Lehrkraft_1;Physik
+T1240;Abgerechnet;2026-11-01 14:35;Lehrkraft_2;Mathe
+T1190;Abgerechnet;2026-11-01 14:39;Lehrkraft_2;Englisch
+T1159;Abgerechnet;2026-11-01 14:43;Lehrkraft_6;Chemie
+T1166;Abgerechnet;2026-11-01 14:48;Lehrkraft_1;Englisch
+T1215;Abgerechnet;2026-11-01 14:53;Lehrkraft_5;Physik
+T1217;Abgerechnet;2026-11-01 14:57;Lehrkraft_4;Englisch
+T1221;Abgerechnet;2026-11-01 14:58;Lehrkraft_1;Physik
+T1261;Abgerechnet;2026-11-01 15:01;Lehrkraft_1;Englisch
+T1279;Abgerechnet;2026-11-01 15:03;Lehrkraft_7;Chemie
+T1286;Abgerechnet;2026-11-01 15:03;Lehrkraft_6;Englisch
+T1250;Abgerechnet;2026-11-01 15:04;Lehrkraft_2;Englisch
+T1260;Abgerechnet;2026-11-01 15:05;Lehrkraft_4;Chemie
+T1247;Abgerechnet;2026-11-01 15:06;Lehrkraft_6;Chemie
+T1121;Abgerechnet;2026-11-01 15:24;Lehrkraft_8;Deutsch
+T1191;Abgerechnet;2026-11-01 15:26;Lehrkraft_1;Chemie
+T1249;Abgerechnet;2026-11-01 15:26;Lehrkraft_5;Mathe
+T1151;Abgerechnet;2026-11-01 15:27;Lehrkraft_4;Chemie
+T1245;Abgerechnet;2026-11-01 15:29;Lehrkraft_4;Chemie
+T1118;Abgerechnet;2026-11-01 15:30;Lehrkraft_3;Englisch
+T1167;Abgerechnet;2026-11-01 15:30;Lehrkraft_3;Physik
+T1299;Erinnerung gesendet;2026-11-01 15:30;Lehrkraft_2;Deutsch
+T1304;Termin gebucht;2026-11-01 15:30;Lehrkraft_4;Englisch
+T1231;Abgerechnet;2026-11-01 15:31;Lehrkraft_3;Englisch
+T1165;Abgerechnet;2026-11-01 15:34;Lehrkraft_7;Chemie
+T1254;Abgerechnet;2026-11-01 15:54;Lehrkraft_8;Mathe
+T1134;Abgerechnet;2026-11-01 15:58;Lehrkraft_7;Englisch
+T1178;Abgerechnet;2026-11-01 15:58;Lehrkraft_8;Physik
+T1296;Erinnerung gesendet;2026-11-01 16:00;Lehrkraft_6;Mathe
+T1295;Erinnerung gesendet;2026-11-01 16:30;Lehrkraft_4;Deutsch
+T1302;Erinnerung gesendet;2026-11-01 16:30;Lehrkraft_1;Englisch
+T1336;Termin gebucht;2026-11-01 16:30;Lehrkraft_2;Chemie
+T1301;Erinnerung gesendet;2026-11-01 17:30;Lehrkraft_3;Deutsch
+T1272;Stunden bestätigt;2026-11-01 17:56;Lehrkraft_4;Chemie
+T1297;Erinnerung gesendet;2026-11-01 18:00;Lehrkraft_2;Physik
+T1298;Erinnerung gesendet;2026-11-01 18:00;Lehrkraft_4;Mathe
+T1274;Stunden korrigiert;2026-11-01 21:58;Lehrkraft_2;Mathe
+T1307;Termin gebucht;2026-11-02 08:30;Lehrkraft_5;Mathe
+T1348;Termin gebucht;2026-11-02 08:30;Lehrkraft_4;Chemie
+T1319;Termin gebucht;2026-11-02 10:00;Lehrkraft_1;Physik
+T1325;Termin gebucht;2026-11-02 11:00;Lehrkraft_2;Physik
+T1312;Termin abgesagt;2026-11-02 13:30;Lehrkraft_8;Deutsch
+T1306;Termin gebucht;2026-11-02 14:00;Lehrkraft_1;Englisch
+T1306;Erinnerung gesendet;2026-11-02 14:00;Lehrkraft_1;Englisch
+T1300;Nicht erschienen;2026-11-02 15:00;Lehrkraft_6;Physik
+T1299;Eingecheckt;2026-11-02 15:27;Lehrkraft_2;Deutsch
+T1307;Erinnerung gesendet;2026-11-02 15:30;Lehrkraft_5;Mathe
+T1296;Eingecheckt;2026-11-02 16:01;Lehrkraft_6;Mathe
+T1302;Eingecheckt;2026-11-02 16:27;Lehrkraft_1;Englisch
+T1295;Eingecheckt;2026-11-02 16:28;Lehrkraft_4;Deutsch
+T1304;Erinnerung gesendet;2026-11-02 16:30;Lehrkraft_4;Englisch
+T1299;Ausgecheckt;2026-11-02 16:59;Lehrkraft_2;Deutsch
+T1303;Erinnerung gesendet;2026-11-02 17:00;Lehrkraft_1;Mathe
+T1305;Erinnerung gesendet;2026-11-02 17:00;Lehrkraft_8;Englisch
+T1311;Termin gebucht;2026-11-02 17:00;Lehrkraft_7;Physik
+T1296;Ausgecheckt;2026-11-02 17:03;Lehrkraft_6;Mathe
+T1301;Eingecheckt;2026-11-02 17:27;Lehrkraft_3;Deutsch
+T1302;Ausgecheckt;2026-11-02 17:27;Lehrkraft_1;Englisch
+T1295;Ausgecheckt;2026-11-02 17:28;Lehrkraft_4;Deutsch
+T1268;Stunden bestätigt;2026-11-02 17:30;Lehrkraft_7;Englisch
+T1298;Eingecheckt;2026-11-02 17:59;Lehrkraft_4;Mathe
+T1297;Eingecheckt;2026-11-02 18:02;Lehrkraft_2;Physik
+T1297;Ausgecheckt;2026-11-02 19:00;Lehrkraft_2;Physik
+T1301;Ausgecheckt;2026-11-02 19:02;Lehrkraft_3;Deutsch
+T1270;Stunden bestätigt;2026-11-02 19:25;Lehrkraft_1;Chemie
+T1298;Ausgecheckt;2026-11-02 19:26;Lehrkraft_4;Mathe
+T1295;Stunden bestätigt;2026-11-03 06:28;Lehrkraft_4;Deutsch
+T1314;Termin gebucht;2026-11-03 07:30;Lehrkraft_6;Mathe
+T1320;Termin gebucht;2026-11-03 08:00;Lehrkraft_5;Deutsch
+T1308;Termin gebucht;2026-11-03 10:00;Lehrkraft_2;Chemie
+T1339;Termin gebucht;2026-11-03 11:30;Lehrkraft_4;Deutsch
+T1306;Eingecheckt;2026-11-03 13:58;Lehrkraft_1;Englisch
+T1299;Stunden bestätigt;2026-11-03 13:59;Lehrkraft_2;Deutsch
+T1309;Erinnerung gesendet;2026-11-03 14:00;Lehrkraft_8;Englisch
+T1306;Ausgecheckt;2026-11-03 15:03;Lehrkraft_1;Englisch
+T1307;Eingecheckt;2026-11-03 15:41;Lehrkraft_5;Mathe
+T1341;Termin gebucht;2026-11-03 16:00;Lehrkraft_6;Physik
+T1310;Erinnerung gesendet;2026-11-03 16:30;Lehrkraft_2;Mathe
+T1304;Eingecheckt;2026-11-03 16:44;Lehrkraft_4;Englisch
+T1307;Ausgecheckt;2026-11-03 16:46;Lehrkraft_5;Mathe
+T1303;Eingecheckt;2026-11-03 17:00;Lehrkraft_1;Mathe
+T1311;Erinnerung gesendet;2026-11-03 17:00;Lehrkraft_7;Physik
+T1317;Termin gebucht;2026-11-03 17:00;Lehrkraft_4;Deutsch
+T1305;Eingecheckt;2026-11-03 17:23;Lehrkraft_8;Englisch
+T1308;Erinnerung gesendet;2026-11-03 18:00;Lehrkraft_2;Chemie
+T1304;Ausgecheckt;2026-11-03 18:12;Lehrkraft_4;Englisch
+T1305;Ausgecheckt;2026-11-03 18:23;Lehrkraft_8;Englisch
+T1303;Ausgecheckt;2026-11-03 18:34;Lehrkraft_1;Mathe
+T1301;Stunden bestätigt;2026-11-03 21:02;Lehrkraft_3;Deutsch
+T1274;Stunden bestätigt;2026-11-03 21:58;Lehrkraft_2;Mathe
+T1297;Stunden bestätigt;2026-11-03 22:00;Lehrkraft_2;Physik
+T1296;Stunden bestätigt;2026-11-04 05:03;Lehrkraft_6;Mathe
+T1305;Stunden bestätigt;2026-11-04 10:23;Lehrkraft_8;Englisch
+T1316;Erinnerung gesendet;2026-11-04 14:00;Lehrkraft_5;Physik
+T1309;Eingecheckt;2026-11-04 14:24;Lehrkraft_8;Englisch
+T1307;Stunden bestätigt;2026-11-04 14:46;Lehrkraft_5;Mathe
+T1309;Ausgecheckt;2026-11-04 15:22;Lehrkraft_8;Englisch
+T1313;Erinnerung gesendet;2026-11-04 15:30;Lehrkraft_3;Physik
+T1314;Erinnerung gesendet;2026-11-04 15:30;Lehrkraft_6;Mathe
+T1310;Eingecheckt;2026-11-04 16:48;Lehrkraft_2;Mathe
+T1311;Eingecheckt;2026-11-04 16:55;Lehrkraft_7;Physik
+T1302;Stunden bestätigt;2026-11-04 17:27;Lehrkraft_1;Englisch
+T1310;Ausgecheckt;2026-11-04 17:46;Lehrkraft_2;Mathe
+T1308;Eingecheckt;2026-11-04 17:55;Lehrkraft_2;Chemie
+T1311;Ausgecheckt;2026-11-04 17:58;Lehrkraft_7;Physik
+T1315;Erinnerung gesendet;2026-11-04 18:00;Lehrkraft_3;Englisch
+T1317;Erinnerung gesendet;2026-11-04 18:00;Lehrkraft_4;Deutsch
+T1308;Ausgecheckt;2026-11-04 18:52;Lehrkraft_2;Chemie
+T1298;Stunden bestätigt;2026-11-04 19:26;Lehrkraft_4;Mathe
+T1311;Stunden bestätigt;2026-11-04 22:58;Lehrkraft_7;Physik
+T1310;Stunden bestätigt;2026-11-04 23:46;Lehrkraft_2;Mathe
+T1308;Stunden bestätigt;2026-11-05 07:52;Lehrkraft_2;Chemie
+T1304;Stunden bestätigt;2026-11-05 08:12;Lehrkraft_4;Englisch
+T1306;Stunden bestätigt;2026-11-05 09:03;Lehrkraft_1;Englisch
+T1326;Termin gebucht;2026-11-05 09:30;Lehrkraft_2;Chemie
+T1303;Stunden bestätigt;2026-11-05 12:34;Lehrkraft_1;Mathe
+T1332;Termin gebucht;2026-11-05 13:30;Lehrkraft_8;Englisch
+T1316;Eingecheckt;2026-11-05 13:59;Lehrkraft_5;Physik
+T1337;Termin gebucht;2026-11-05 14:00;Lehrkraft_5;Chemie
+T1324;Erinnerung gesendet;2026-11-05 14:30;Lehrkraft_1;Mathe
+T1318;Erinnerung gesendet;2026-11-05 15:00;Lehrkraft_5;Physik
+T1319;Erinnerung gesendet;2026-11-05 15:00;Lehrkraft_1;Physik
+T1320;Erinnerung gesendet;2026-11-05 15:00;Lehrkraft_5;Deutsch
+T1316;Ausgecheckt;2026-11-05 15:01;Lehrkraft_5;Physik
+T1323;Erinnerung gesendet;2026-11-05 15:30;Lehrkraft_2;Englisch
+T1313;Eingecheckt;2026-11-05 15:31;Lehrkraft_3;Physik
+T1314;Eingecheckt;2026-11-05 15:48;Lehrkraft_6;Mathe
+T1321;Erinnerung gesendet;2026-11-05 16:00;Lehrkraft_1;Physik
+T1322;Erinnerung gesendet;2026-11-05 16:00;Lehrkraft_5;Mathe
+T1325;Erinnerung gesendet;2026-11-05 17:00;Lehrkraft_2;Physik
+T1313;Ausgecheckt;2026-11-05 17:01;Lehrkraft_3;Physik
+T1314;Ausgecheckt;2026-11-05 17:20;Lehrkraft_6;Mathe
+T1317;Eingecheckt;2026-11-05 17:56;Lehrkraft_4;Deutsch
+T1315;Eingecheckt;2026-11-05 18:03;Lehrkraft_3;Englisch
+T1317;Ausgecheckt;2026-11-05 18:54;Lehrkraft_4;Deutsch
+T1315;Ausgecheckt;2026-11-05 19:03;Lehrkraft_3;Englisch
+T1314;Stunden bestätigt;2026-11-05 23:20;Lehrkraft_6;Mathe
+T1295;Stunden korrigiert;2026-11-06 06:28;Lehrkraft_4;Deutsch
+T1316;Stunden bestätigt;2026-11-06 09:01;Lehrkraft_5;Physik
+T1315;Stunden bestätigt;2026-11-06 10:03;Lehrkraft_3;Englisch
+T1360;Termin gebucht;2026-11-06 11:30;Lehrkraft_5;Deutsch
+T1299;Stunden korrigiert;2026-11-06 13:59;Lehrkraft_2;Deutsch
+T1324;Eingecheckt;2026-11-06 14:32;Lehrkraft_1;Mathe
+T1307;Stunden korrigiert;2026-11-06 14:46;Lehrkraft_5;Mathe
+T1319;Eingecheckt;2026-11-06 14:55;Lehrkraft_1;Physik
+T1318;Eingecheckt;2026-11-06 14:57;Lehrkraft_5;Physik
+T1309;Stunden bestätigt;2026-11-06 15:22;Lehrkraft_8;Englisch
+T1323;Eingecheckt;2026-11-06 15:28;Lehrkraft_2;Englisch
+T1320;Nicht erschienen;2026-11-06 15:30;Lehrkraft_5;Deutsch
+T1319;Ausgecheckt;2026-11-06 15:53;Lehrkraft_1;Physik
+T1322;Eingecheckt;2026-11-06 16:00;Lehrkraft_5;Mathe
+T1318;Ausgecheckt;2026-11-06 16:01;Lehrkraft_5;Physik
+T1324;Ausgecheckt;2026-11-06 16:07;Lehrkraft_1;Mathe
+T1321;Nicht erschienen;2026-11-06 16:30;Lehrkraft_1;Physik
+T1323;Ausgecheckt;2026-11-06 16:58;Lehrkraft_2;Englisch
+T1325;Eingecheckt;2026-11-06 17:10;Lehrkraft_2;Physik
+T1322;Ausgecheckt;2026-11-06 17:32;Lehrkraft_5;Mathe
+T1325;Ausgecheckt;2026-11-06 18:44;Lehrkraft_2;Physik
+T1317;Stunden bestätigt;2026-11-06 19:54;Lehrkraft_4;Deutsch
+T1319;Stunden bestätigt;2026-11-07 03:53;Lehrkraft_1;Physik
+T1313;Stunden bestätigt;2026-11-07 05:01;Lehrkraft_3;Physik
+T1356;Termin gebucht;2026-11-07 10:00;Lehrkraft_2;Mathe
+T1305;Stunden korrigiert;2026-11-07 10:23;Lehrkraft_8;Englisch
+T1333;Termin gebucht;2026-11-07 11:00;Lehrkraft_6;Englisch
+T1350;Termin gebucht;2026-11-07 11:30;Lehrkraft_3;Mathe
+T1325;Stunden bestätigt;2026-11-07 11:44;Lehrkraft_2;Physik
+T1299;Stunden bestätigt;2026-11-07 13:59;Lehrkraft_2;Deutsch
+T1328;Termin gebucht;2026-11-07 14:30;Lehrkraft_3;Mathe
+T1307;Stunden bestätigt;2026-11-07 14:46;Lehrkraft_5;Mathe
+T1318;Stunden bestätigt;2026-11-07 15:01;Lehrkraft_5;Physik
+T1346;Termin gebucht;2026-11-07 16:00;Lehrkraft_2;Mathe
+T1353;Termin gebucht;2026-11-07 16:30;Lehrkraft_8;Physik
+T1331;Termin gebucht;2026-11-07 17:00;Lehrkraft_4;Mathe
+T1347;Termin gebucht;2026-11-07 17:30;Lehrkraft_1;Englisch
+T1322;Stunden bestätigt;2026-11-07 18:32;Lehrkraft_5;Mathe
+T1310;Stunden korrigiert;2026-11-07 23:46;Lehrkraft_2;Mathe
+T1295;Stunden bestätigt;2026-11-08 06:28;Lehrkraft_4;Deutsch
+T1330;Termin gebucht;2026-11-08 08:00;Lehrkraft_1;Deutsch
+T1368;Termin gebucht;2026-11-08 09:00;Lehrkraft_3;Englisch
+T1305;Stunden bestätigt;2026-11-08 10:23;Lehrkraft_8;Englisch
+T1338;Termin gebucht;2026-11-08 10:30;Lehrkraft_1;Physik
+T1323;Stunden bestätigt;2026-11-08 11:58;Lehrkraft_2;Englisch
+T1368;Termin abgesagt;2026-11-08 12:00;Lehrkraft_3;Englisch
+T1357;Termin gebucht;2026-11-08 13:30;Lehrkraft_2;Mathe
+T1327;Erinnerung gesendet;2026-11-08 14:00;Lehrkraft_7;Chemie
+T1329;Erinnerung gesendet;2026-11-08 14:00;Lehrkraft_3;Chemie
+T1330;Erinnerung gesendet;2026-11-08 15:00;Lehrkraft_1;Deutsch
+T1324;Stunden bestätigt;2026-11-08 15:07;Lehrkraft_1;Mathe
+T1326;Erinnerung gesendet;2026-11-08 15:30;Lehrkraft_2;Chemie
+T1342;Termin gebucht;2026-11-08 15:30;Lehrkraft_4;Deutsch
+T1362;Termin gebucht;2026-11-08 16:00;Lehrkraft_6;Englisch
+T1335;Termin gebucht;2026-11-08 16:30;Lehrkraft_4;Englisch
+T1328;Erinnerung gesendet;2026-11-08 17:30;Lehrkraft_3;Mathe
+T1310;Stunden bestätigt;2026-11-08 23:46;Lehrkraft_2;Mathe
+T1369;Termin gebucht;2026-11-09 07:00;Lehrkraft_4;Chemie
+T1343;Termin gebucht;2026-11-09 11:00;Lehrkraft_1;Mathe
+T1327;Eingecheckt;2026-11-09 13:56;Lehrkraft_7;Chemie
+T1329;Eingecheckt;2026-11-09 14:02;Lehrkraft_3;Chemie
+T1333;Erinnerung gesendet;2026-11-09 15:00;Lehrkraft_6;Englisch
+T1334;Erinnerung gesendet;2026-11-09 15:00;Lehrkraft_7;Englisch
+T1329;Ausgecheckt;2026-11-09 15:04;Lehrkraft_3;Chemie
+T1330;Eingecheckt;2026-11-09 15:14;Lehrkraft_1;Deutsch
+T1326;Nicht erschienen;2026-11-09 16:00;Lehrkraft_2;Chemie
+T1332;Erinnerung gesendet;2026-11-09 16:30;Lehrkraft_8;Englisch
+T1335;Erinnerung gesendet;2026-11-09 16:30;Lehrkraft_4;Englisch
+T1330;Ausgecheckt;2026-11-09 16:48;Lehrkraft_1;Deutsch
+T1331;Erinnerung gesendet;2026-11-09 17:00;Lehrkraft_4;Mathe
+T1337;Erinnerung gesendet;2026-11-09 17:00;Lehrkraft_5;Chemie
+T1328;Eingecheckt;2026-11-09 17:26;Lehrkraft_3;Mathe
+T1336;Erinnerung gesendet;2026-11-09 17:30;Lehrkraft_2;Chemie
+T1317;Stunden korrigiert;2026-11-09 19:54;Lehrkraft_4;Deutsch
+T1317;Stunden bestätigt;2026-11-09 19:54;Lehrkraft_4;Deutsch
+T1329;Stunden bestätigt;2026-11-10 02:04;Lehrkraft_3;Chemie
+T1330;Stunden bestätigt;2026-11-10 02:48;Lehrkraft_1;Deutsch
+T1340;Termin gebucht;2026-11-10 08:00;Lehrkraft_4;Englisch
+T1345;Termin gebucht;2026-11-10 09:30;Lehrkraft_4;Englisch
+T1384;Termin gebucht;2026-11-10 12:00;Lehrkraft_1;Physik
+T1343;Termin abgesagt;2026-11-10 14:00;Lehrkraft_1;Mathe
+T1344;Termin gebucht;2026-11-10 14:00;Lehrkraft_3;Deutsch
+T1374;Termin gebucht;2026-11-10 14:30;Lehrkraft_8;Physik
+T1344;Erinnerung gesendet;2026-11-10 15:00;Lehrkraft_3;Deutsch
+T1333;Eingecheckt;2026-11-10 15:03;Lehrkraft_6;Englisch
+T1334;Eingecheckt;2026-11-10 15:15;Lehrkraft_7;Englisch
+T1340;Erinnerung gesendet;2026-11-10 16:00;Lehrkraft_4;Englisch
+T1341;Erinnerung gesendet;2026-11-10 16:00;Lehrkraft_6;Physik
+T1351;Termin gebucht;2026-11-10 16:00;Lehrkraft_1;Deutsch
+T1333;Ausgecheckt;2026-11-10 16:04;Lehrkraft_6;Englisch
+T1334;Ausgecheckt;2026-11-10 16:19;Lehrkraft_7;Englisch
+T1332;Eingecheckt;2026-11-10 16:25;Lehrkraft_8;Englisch
+T1335;Eingecheckt;2026-11-10 16:25;Lehrkraft_4;Englisch
+T1339;Erinnerung gesendet;2026-11-10 16:30;Lehrkraft_4;Deutsch
+T1342;Erinnerung gesendet;2026-11-10 16:30;Lehrkraft_4;Deutsch
+T1378;Termin gebucht;2026-11-10 16:30;Lehrkraft_8;Physik
+T1331;Eingecheckt;2026-11-10 16:56;Lehrkraft_4;Mathe
+T1337;Eingecheckt;2026-11-10 16:59;Lehrkraft_5;Chemie
+T1335;Ausgecheckt;2026-11-10 17:26;Lehrkraft_4;Englisch
+T1338;Erinnerung gesendet;2026-11-10 17:30;Lehrkraft_1;Physik
+T1336;Eingecheckt;2026-11-10 17:33;Lehrkraft_2;Chemie
+T1337;Ausgecheckt;2026-11-10 17:56;Lehrkraft_5;Chemie
+T1332;Ausgecheckt;2026-11-10 17:58;Lehrkraft_8;Englisch
+T1331;Ausgecheckt;2026-11-10 18:26;Lehrkraft_4;Mathe
+T1336;Ausgecheckt;2026-11-10 19:08;Lehrkraft_2;Chemie
+T1335;Stunden bestätigt;2026-11-11 06:26;Lehrkraft_4;Englisch
+T1333;Stunden bestätigt;2026-11-11 09:04;Lehrkraft_6;Englisch
+T1355;Termin gebucht;2026-11-11 09:30;Lehrkraft_8;Chemie
+T1349;Termin gebucht;2026-11-11 11:00;Lehrkraft_6;Mathe
+T1361;Termin gebucht;2026-11-11 11:00;Lehrkraft_4;Mathe
+T1370;Termin gebucht;2026-11-11 13:00;Lehrkraft_5;Chemie
+T1349;Erinnerung gesendet;2026-11-11 14:00;Lehrkraft_6;Mathe
+T1363;Termin gebucht;2026-11-11 14:00;Lehrkraft_4;Mathe
+T1348;Erinnerung gesendet;2026-11-11 14:30;Lehrkraft_4;Chemie
+T1344;Nicht erschienen;2026-11-11 15:30;Lehrkraft_3;Deutsch
+T1340;Eingecheckt;2026-11-11 16:01;Lehrkraft_4;Englisch
+T1341;Eingecheckt;2026-11-11 16:01;Lehrkraft_6;Physik
+T1342;Eingecheckt;2026-11-11 16:25;Lehrkraft_4;Deutsch
+T1339;Nicht erschienen;2026-11-11 17:00;Lehrkraft_4;Deutsch
+T1338;Eingecheckt;2026-11-11 17:28;Lehrkraft_1;Physik
+T1342;Ausgecheckt;2026-11-11 17:30;Lehrkraft_4;Deutsch
+T1345;Erinnerung gesendet;2026-11-11 17:30;Lehrkraft_4;Englisch
+T1347;Erinnerung gesendet;2026-11-11 17:30;Lehrkraft_1;Englisch
+T1352;Termin gebucht;2026-11-11 17:30;Lehrkraft_6;Physik
+T1340;Ausgecheckt;2026-11-11 17:35;Lehrkraft_4;Englisch
+T1341;Ausgecheckt;2026-11-11 17:36;Lehrkraft_6;Physik
+T1346;Erinnerung gesendet;2026-11-11 18:00;Lehrkraft_2;Mathe
+T1338;Ausgecheckt;2026-11-11 18:28;Lehrkraft_1;Physik
+T1334;Stunden bestätigt;2026-11-11 20:19;Lehrkraft_7;Englisch
+T1354;Termin gebucht;2026-11-12 08:00;Lehrkraft_8;Mathe
+T1336;Stunden bestätigt;2026-11-12 08:08;Lehrkraft_2;Chemie
+T1381;Termin gebucht;2026-11-12 09:00;Lehrkraft_3;Physik
+T1364;Termin gebucht;2026-11-12 10:30;Lehrkraft_7;Deutsch
+T1337;Stunden bestätigt;2026-11-12 10:56;Lehrkraft_5;Chemie
+T1331;Stunden bestätigt;2026-11-12 11:26;Lehrkraft_4;Mathe
+T1332;Stunden bestätigt;2026-11-12 13:58;Lehrkraft_8;Englisch
+T1349;Eingecheckt;2026-11-12 14:02;Lehrkraft_6;Mathe
+T1348;Eingecheckt;2026-11-12 14:28;Lehrkraft_4;Chemie
+T1355;Erinnerung gesendet;2026-11-12 14:30;Lehrkraft_8;Chemie
+T1358;Termin gebucht;2026-11-12 14:30;Lehrkraft_4;Physik
+T1349;Ausgecheckt;2026-11-12 15:02;Lehrkraft_6;Mathe
+T1350;Erinnerung gesendet;2026-11-12 15:30;Lehrkraft_3;Mathe
+T1348;Ausgecheckt;2026-11-12 15:58;Lehrkraft_4;Chemie
+T1327;Check-out nachgetragen;2026-11-12 16:00;Lehrkraft_7;Chemie
+T1354;Erinnerung gesendet;2026-11-12 16:00;Lehrkraft_8;Mathe
+T1353;Erinnerung gesendet;2026-11-12 16:30;Lehrkraft_8;Physik
+T1340;Stunden bestätigt;2026-11-12 16:35;Lehrkraft_4;Englisch
+T1345;Eingecheckt;2026-11-12 17:32;Lehrkraft_4;Englisch
+T1347;Eingecheckt;2026-11-12 17:32;Lehrkraft_1;Englisch
+T1346;Eingecheckt;2026-11-12 18:00;Lehrkraft_2;Mathe
+T1351;Erinnerung gesendet;2026-11-12 18:00;Lehrkraft_1;Deutsch
+T1352;Erinnerung gesendet;2026-11-12 18:30;Lehrkraft_6;Physik
+T1347;Ausgecheckt;2026-11-12 18:32;Lehrkraft_1;Englisch
+T1345;Ausgecheckt;2026-11-12 18:59;Lehrkraft_4;Englisch
+T1346;Ausgecheckt;2026-11-12 19:00;Lehrkraft_2;Mathe
+T1342;Stunden bestätigt;2026-11-12 21:30;Lehrkraft_4;Deutsch
+T1345;Stunden bestätigt;2026-11-13 01:59;Lehrkraft_4;Englisch
+T1338;Stunden bestätigt;2026-11-13 06:28;Lehrkraft_1;Physik
+T1348;Stunden bestätigt;2026-11-13 09:58;Lehrkraft_4;Chemie
+T1375;Termin gebucht;2026-11-13 11:30;Lehrkraft_7;Mathe
+T1349;Stunden bestätigt;2026-11-13 12:02;Lehrkraft_6;Mathe
+T1341;Stunden bestätigt;2026-11-13 12:36;Lehrkraft_6;Physik
+T1355;Eingecheckt;2026-11-13 14:50;Lehrkraft_8;Chemie
+T1350;Eingecheckt;2026-11-13 15:29;Lehrkraft_3;Mathe
+T1373;Termin gebucht;2026-11-13 15:30;Lehrkraft_6;Chemie
+T1355;Ausgecheckt;2026-11-13 15:47;Lehrkraft_8;Chemie
+T1377;Termin gebucht;2026-11-13 16:00;Lehrkraft_6;Chemie
+T1354;Nicht erschienen;2026-11-13 16:30;Lehrkraft_8;Mathe
+T1353;Nicht erschienen;2026-11-13 17:00;Lehrkraft_8;Physik
+T1351;Eingecheckt;2026-11-13 18:02;Lehrkraft_1;Deutsch
+T1352;Eingecheckt;2026-11-13 18:31;Lehrkraft_6;Physik
+T1328;Check-out nachgetragen;2026-11-13 19:30;Lehrkraft_3;Mathe
+T1352;Ausgecheckt;2026-11-13 20:06;Lehrkraft_6;Physik
+T1366;Termin gebucht;2026-11-14 09:00;Lehrkraft_1;Englisch
+T1367;Termin gebucht;2026-11-14 09:30;Lehrkraft_3;Physik
+T1346;Stunden bestätigt;2026-11-14 11:00;Lehrkraft_2;Mathe
+T1393;Termin gebucht;2026-11-14 11:00;Lehrkraft_5;Mathe
+T1355;Stunden bestätigt;2026-11-14 11:47;Lehrkraft_8;Chemie
+T1385;Termin gebucht;2026-11-14 12:00;Lehrkraft_1;Chemie
+T1352;Stunden bestätigt;2026-11-14 12:06;Lehrkraft_6;Physik
+T1391;Termin gebucht;2026-11-14 15:30;Lehrkraft_6;Physik
+T1371;Termin gebucht;2026-11-14 17:00;Lehrkraft_3;Englisch
+T1347;Stunden bestätigt;2026-11-14 17:32;Lehrkraft_1;Englisch
+T1372;Termin gebucht;2026-11-15 09:30;Lehrkraft_8;Mathe
+T1359;Termin gebucht;2026-11-15 14:00;Lehrkraft_6;Englisch
+T1386;Termin gebucht;2026-11-15 14:00;Lehrkraft_3;Deutsch
+T1358;Erinnerung gesendet;2026-11-15 14:30;Lehrkraft_4;Physik
+T1361;Erinnerung gesendet;2026-11-15 15:00;Lehrkraft_4;Mathe
+T1356;Erinnerung gesendet;2026-11-15 16:00;Lehrkraft_2;Mathe
+T1357;Erinnerung gesendet;2026-11-15 16:30;Lehrkraft_2;Mathe
+T1360;Erinnerung gesendet;2026-11-15 16:30;Lehrkraft_5;Deutsch
+T1359;Erinnerung gesendet;2026-11-15 17:00;Lehrkraft_6;Englisch
+T1387;Termin gebucht;2026-11-15 17:30;Lehrkraft_6;Englisch
+T1394;Termin gebucht;2026-11-16 10:00;Lehrkraft_6;Mathe
+T1376;Termin gebucht;2026-11-16 10:30;Lehrkraft_7;Physik
+T1388;Termin gebucht;2026-11-16 11:00;Lehrkraft_2;Chemie
+T1327;Stunden bestätigt;2026-11-16 14:00;Lehrkraft_7;Chemie
+T1363;Erinnerung gesendet;2026-11-16 14:00;Lehrkraft_4;Mathe
+T1358;Eingecheckt;2026-11-16 14:27;Lehrkraft_4;Physik
+T1365;Termin gebucht;2026-11-16 14:30;Lehrkraft_2;Physik
+T1403;Termin gebucht;2026-11-16 14:30;Lehrkraft_3;Deutsch
+T1397;Termin gebucht;2026-11-16 15:00;Lehrkraft_6;Mathe
+T1361;Eingecheckt;2026-11-16 15:01;Lehrkraft_4;Mathe
+T1358;Ausgecheckt;2026-11-16 15:59;Lehrkraft_4;Physik
+T1362;Erinnerung gesendet;2026-11-16 16:00;Lehrkraft_6;Englisch
+T1356;Eingecheckt;2026-11-16 16:01;Lehrkraft_2;Mathe
+T1361;Ausgecheckt;2026-11-16 16:01;Lehrkraft_4;Mathe
+T1360;Eingecheckt;2026-11-16 16:28;Lehrkraft_5;Deutsch
+T1357;Eingecheckt;2026-11-16 16:29;Lehrkraft_2;Mathe
+T1366;Erinnerung gesendet;2026-11-16 17:00;Lehrkraft_1;Englisch
+T1359;Eingecheckt;2026-11-16 17:16;Lehrkraft_6;Englisch
+T1356;Ausgecheckt;2026-11-16 17:29;Lehrkraft_2;Mathe
+T1328;Stunden bestätigt;2026-11-16 17:30;Lehrkraft_3;Mathe
+T1350;Check-out nachgetragen;2026-11-16 17:30;Lehrkraft_3;Mathe
+T1364;Erinnerung gesendet;2026-11-16 17:30;Lehrkraft_7;Deutsch
+T1365;Erinnerung gesendet;2026-11-16 17:30;Lehrkraft_2;Physik
+T1357;Ausgecheckt;2026-11-16 17:59;Lehrkraft_2;Mathe
+T1359;Ausgecheckt;2026-11-16 18:18;Lehrkraft_6;Englisch
+T1351;Check-out nachgetragen;2026-11-16 20:00;Lehrkraft_1;Deutsch
+T1358;Stunden bestätigt;2026-11-17 04:59;Lehrkraft_4;Physik
+T1415;Termin gebucht;2026-11-17 08:30;Lehrkraft_5;Chemie
+T1404;Termin gebucht;2026-11-17 09:30;Lehrkraft_2;Chemie
+T1359;Stunden bestätigt;2026-11-17 10:18;Lehrkraft_6;Englisch
+T1356;Stunden bestätigt;2026-11-17 10:29;Lehrkraft_2;Mathe
+T1379;Termin gebucht;2026-11-17 11:30;Lehrkraft_5;Mathe
+T1383;Termin gebucht;2026-11-17 12:00;Lehrkraft_4;Physik
+T1409;Termin gebucht;2026-11-17 13:00;Lehrkraft_2;Englisch
+T1382;Termin gebucht;2026-11-17 13:30;Lehrkraft_6;Englisch
+T1369;Erinnerung gesendet;2026-11-17 14:00;Lehrkraft_4;Chemie
+T1363;Eingecheckt;2026-11-17 14:19;Lehrkraft_4;Mathe
+T1367;Erinnerung gesendet;2026-11-17 14:30;Lehrkraft_3;Physik
+T1372;Erinnerung gesendet;2026-11-17 14:30;Lehrkraft_8;Mathe
+T1363;Ausgecheckt;2026-11-17 15:23;Lehrkraft_4;Mathe
+T1350;Stunden bestätigt;2026-11-17 15:30;Lehrkraft_3;Mathe
+T1370;Erinnerung gesendet;2026-11-17 16:00;Lehrkraft_5;Chemie
+T1362;Eingecheckt;2026-11-17 16:02;Lehrkraft_6;Englisch
+T1366;Eingecheckt;2026-11-17 17:00;Lehrkraft_1;Englisch
+T1364;Eingecheckt;2026-11-17 17:29;Lehrkraft_7;Deutsch
+T1365;Eingecheckt;2026-11-17 17:30;Lehrkraft_2;Physik
+T1373;Erinnerung gesendet;2026-11-17 17:30;Lehrkraft_6;Chemie
+T1362;Ausgecheckt;2026-11-17 17:36;Lehrkraft_6;Englisch
+T1351;Stunden bestätigt;2026-11-17 18:00;Lehrkraft_1;Deutsch
+T1366;Ausgecheckt;2026-11-17 18:00;Lehrkraft_1;Englisch
+T1371;Erinnerung gesendet;2026-11-17 18:00;Lehrkraft_3;Englisch
+T1365;Ausgecheckt;2026-11-17 18:27;Lehrkraft_2;Physik
+T1374;Erinnerung gesendet;2026-11-17 18:30;Lehrkraft_8;Physik
+T1364;Ausgecheckt;2026-11-17 18:57;Lehrkraft_7;Deutsch
+T1363;Stunden bestätigt;2026-11-17 20:23;Lehrkraft_4;Mathe
+T1361;Stunden bestätigt;2026-11-18 04:01;Lehrkraft_4;Mathe
+T1362;Stunden bestätigt;2026-11-18 08:36;Lehrkraft_6;Englisch
+T1369;Eingecheckt;2026-11-18 13:57;Lehrkraft_4;Chemie
+T1367;Eingecheckt;2026-11-18 14:27;Lehrkraft_3;Physik
+T1372;Eingecheckt;2026-11-18 14:33;Lehrkraft_8;Mathe
+T1396;Termin gebucht;2026-11-18 15:00;Lehrkraft_8;Chemie
+T1369;Ausgecheckt;2026-11-18 15:24;Lehrkraft_4;Chemie
+T1367;Ausgecheckt;2026-11-18 15:26;Lehrkraft_3;Physik
+T1372;Ausgecheckt;2026-11-18 15:33;Lehrkraft_8;Mathe
+T1370;Eingecheckt;2026-11-18 15:56;Lehrkraft_5;Chemie
+T1375;Erinnerung gesendet;2026-11-18 16:30;Lehrkraft_7;Mathe
+T1378;Erinnerung gesendet;2026-11-18 16:30;Lehrkraft_8;Physik
+T1379;Erinnerung gesendet;2026-11-18 16:30;Lehrkraft_5;Mathe
+T1370;Ausgecheckt;2026-11-18 17:25;Lehrkraft_5;Chemie
+T1373;Eingecheckt;2026-11-18 17:27;Lehrkraft_6;Chemie
+T1371;Eingecheckt;2026-11-18 17:58;Lehrkraft_3;Englisch
+T1357;Stunden bestätigt;2026-11-18 17:59;Lehrkraft_2;Mathe
+T1377;Erinnerung gesendet;2026-11-18 18:00;Lehrkraft_6;Chemie
+T1376;Erinnerung gesendet;2026-11-18 18:30;Lehrkraft_7;Physik
+T1374;Eingecheckt;2026-11-18 18:33;Lehrkraft_8;Physik
+T1373;Ausgecheckt;2026-11-18 18:55;Lehrkraft_6;Chemie
+T1366;Stunden bestätigt;2026-11-18 19:00;Lehrkraft_1;Englisch
+T1371;Ausgecheckt;2026-11-18 19:33;Lehrkraft_3;Englisch
+T1374;Ausgecheckt;2026-11-18 19:33;Lehrkraft_8;Physik
+T1371;Stunden bestätigt;2026-11-19 00:33;Lehrkraft_3;Englisch
+T1365;Stunden bestätigt;2026-11-19 01:27;Lehrkraft_2;Physik
+T1374;Stunden bestätigt;2026-11-19 01:33;Lehrkraft_8;Physik
+T1372;Stunden bestätigt;2026-11-19 07:33;Lehrkraft_8;Mathe
+T1411;Termin gebucht;2026-11-19 09:00;Lehrkraft_8;Englisch
+T1370;Stunden bestätigt;2026-11-19 10:25;Lehrkraft_5;Chemie
+T1364;Stunden bestätigt;2026-11-19 10:57;Lehrkraft_7;Deutsch
+T1398;Termin gebucht;2026-11-19 11:00;Lehrkraft_3;Deutsch
+T1395;Termin gebucht;2026-11-19 12:30;Lehrkraft_3;Physik
+T1380;Termin gebucht;2026-11-19 13:00;Lehrkraft_1;Mathe
+T1405;Termin gebucht;2026-11-19 13:30;Lehrkraft_2;Physik
+T1413;Termin gebucht;2026-11-19 13:30;Lehrkraft_7;Deutsch
+T1383;Erinnerung gesendet;2026-11-19 14:00;Lehrkraft_4;Physik
+T1382;Erinnerung gesendet;2026-11-19 14:30;Lehrkraft_6;Englisch
+T1380;Erinnerung gesendet;2026-11-19 15:00;Lehrkraft_1;Mathe
+T1381;Erinnerung gesendet;2026-11-19 15:00;Lehrkraft_3;Physik
+T1402;Termin gebucht;2026-11-19 15:30;Lehrkraft_5;Chemie
+T1379;Eingecheckt;2026-11-19 16:25;Lehrkraft_5;Mathe
+T1375;Eingecheckt;2026-11-19 16:27;Lehrkraft_7;Mathe
+T1378;Eingecheckt;2026-11-19 16:30;Lehrkraft_8;Physik
+T1389;Termin gebucht;2026-11-19 16:30;Lehrkraft_2;Mathe
+T1413;Termin abgesagt;2026-11-19 16:30;Lehrkraft_7;Deutsch
+T1384;Erinnerung gesendet;2026-11-19 17:00;Lehrkraft_1;Physik
+T1386;Erinnerung gesendet;2026-11-19 17:00;Lehrkraft_3;Deutsch
+T1375;Ausgecheckt;2026-11-19 17:24;Lehrkraft_7;Mathe
+T1379;Ausgecheckt;2026-11-19 17:56;Lehrkraft_5;Mathe
+T1377;Eingecheckt;2026-11-19 17:57;Lehrkraft_6;Chemie
+T1378;Ausgecheckt;2026-11-19 17:58;Lehrkraft_8;Physik
+T1385;Erinnerung gesendet;2026-11-19 18:00;Lehrkraft_1;Chemie
+T1376;Eingecheckt;2026-11-19 18:25;Lehrkraft_7;Physik
+T1387;Erinnerung gesendet;2026-11-19 18:30;Lehrkraft_6;Englisch
+T1377;Ausgecheckt;2026-11-19 18:54;Lehrkraft_6;Chemie
+T1376;Ausgecheckt;2026-11-19 19:27;Lehrkraft_7;Physik
+T1369;Stunden bestätigt;2026-11-19 20:24;Lehrkraft_4;Chemie
+T1373;Stunden bestätigt;2026-11-20 04:55;Lehrkraft_6;Chemie
+T1367;Stunden bestätigt;2026-11-20 07:26;Lehrkraft_3;Physik
+T1390;Termin gebucht;2026-11-20 10:00;Lehrkraft_7;Physik
+T1383;Eingecheckt;2026-11-20 13:55;Lehrkraft_4;Physik
+T1382;Eingecheckt;2026-11-20 14:28;Lehrkraft_6;Englisch
+T1380;Eingecheckt;2026-11-20 14:55;Lehrkraft_1;Mathe
+T1381;Eingecheckt;2026-11-20 14:57;Lehrkraft_3;Physik
+T1383;Ausgecheckt;2026-11-20 14:59;Lehrkraft_4;Physik
+T1392;Termin gebucht;2026-11-20 15:00;Lehrkraft_2;Deutsch
+T1380;Ausgecheckt;2026-11-20 15:53;Lehrkraft_1;Mathe
+T1382;Ausgecheckt;2026-11-20 16:00;Lehrkraft_6;Englisch
+T1381;Ausgecheckt;2026-11-20 16:24;Lehrkraft_3;Physik
+T1386;Eingecheckt;2026-11-20 16:55;Lehrkraft_3;Deutsch
+T1384;Eingecheckt;2026-11-20 16:57;Lehrkraft_1;Physik
+T1378;Stunden bestätigt;2026-11-20 16:58;Lehrkraft_8;Physik
+T1384;Ausgecheckt;2026-11-20 18:01;Lehrkraft_1;Physik
+T1385;Eingecheckt;2026-11-20 18:01;Lehrkraft_1;Chemie
+T1387;Eingecheckt;2026-11-20 18:25;Lehrkraft_6;Englisch
+T1386;Ausgecheckt;2026-11-20 18:27;Lehrkraft_3;Deutsch
+T1360;Check-out nachgetragen;2026-11-20 18:30;Lehrkraft_5;Deutsch
+T1387;Ausgecheckt;2026-11-20 19:28;Lehrkraft_6;Englisch
+T1385;Ausgecheckt;2026-11-20 19:33;Lehrkraft_1;Chemie
+T1381;Stunden bestätigt;2026-11-20 23:24;Lehrkraft_3;Physik
+T1380;Stunden bestätigt;2026-11-21 02:53;Lehrkraft_1;Mathe
+T1379;Stunden bestätigt;2026-11-21 02:56;Lehrkraft_5;Mathe
+T1384;Stunden bestätigt;2026-11-21 07:01;Lehrkraft_1;Physik
+T1377;Stunden bestätigt;2026-11-21 11:54;Lehrkraft_6;Chemie
+T1390;Termin abgesagt;2026-11-21 13:00;Lehrkraft_7;Physik
+T1387;Stunden bestätigt;2026-11-21 15:28;Lehrkraft_6;Englisch
+T1376;Stunden bestätigt;2026-11-21 16:27;Lehrkraft_7;Physik
+T1375;Stunden bestätigt;2026-11-21 17:24;Lehrkraft_7;Mathe
+T1382;Stunden bestätigt;2026-11-21 19:00;Lehrkraft_6;Englisch
+T1381;Stunden korrigiert;2026-11-21 23:24;Lehrkraft_3;Physik
+T1385;Stunden bestätigt;2026-11-22 03:33;Lehrkraft_1;Chemie
+T1383;Stunden bestätigt;2026-11-22 03:59;Lehrkraft_4;Physik
+T1424;Termin gebucht;2026-11-22 11:00;Lehrkraft_6;Chemie
+T1399;Termin gebucht;2026-11-22 11:30;Lehrkraft_2;Englisch
+T1386;Stunden bestätigt;2026-11-22 13:27;Lehrkraft_3;Deutsch
+T1408;Termin gebucht;2026-11-22 14:00;Lehrkraft_4;Chemie
+T1388;Erinnerung gesendet;2026-11-22 15:00;Lehrkraft_2;Chemie
+T1391;Erinnerung gesendet;2026-11-22 15:30;Lehrkraft_6;Physik
+T1419;Termin gebucht;2026-11-22 15:30;Lehrkraft_5;Englisch
+T1392;Erinnerung gesendet;2026-11-22 16:00;Lehrkraft_2;Deutsch
+T1389;Erinnerung gesendet;2026-11-22 17:30;Lehrkraft_2;Mathe
+T1416;Termin gebucht;2026-11-23 09:00;Lehrkraft_5;Chemie
+T1423;Termin gebucht;2026-11-23 10:00;Lehrkraft_2;Englisch
+T1401;Termin gebucht;2026-11-23 11:00;Lehrkraft_6;Physik
+T1399;Erinnerung gesendet;2026-11-23 14:30;Lehrkraft_2;Englisch
+T1407;Termin gebucht;2026-11-23 14:30;Lehrkraft_7;Deutsch
+T1393;Erinnerung gesendet;2026-11-23 15:00;Lehrkraft_5;Mathe
+T1398;Erinnerung gesendet;2026-11-23 15:00;Lehrkraft_3;Deutsch
+T1388;Eingecheckt;2026-11-23 15:01;Lehrkraft_2;Chemie
+T1391;Eingecheckt;2026-11-23 15:40;Lehrkraft_6;Physik
+T1392;Eingecheckt;2026-11-23 15:59;Lehrkraft_2;Deutsch
+T1396;Erinnerung gesendet;2026-11-23 16:00;Lehrkraft_8;Chemie
+T1397;Erinnerung gesendet;2026-11-23 16:00;Lehrkraft_6;Mathe
+T1388;Ausgecheckt;2026-11-23 16:29;Lehrkraft_2;Chemie
+T1417;Termin gebucht;2026-11-23 16:30;Lehrkraft_7;Chemie
+T1391;Ausgecheckt;2026-11-23 16:40;Lehrkraft_6;Physik
+T1392;Ausgecheckt;2026-11-23 16:59;Lehrkraft_2;Deutsch
+T1394;Erinnerung gesendet;2026-11-23 17:00;Lehrkraft_6;Mathe
+T1389;Eingecheckt;2026-11-23 17:30;Lehrkraft_2;Mathe
+T1395;Erinnerung gesendet;2026-11-23 17:30;Lehrkraft_3;Physik
+T1389;Ausgecheckt;2026-11-23 19:01;Lehrkraft_2;Mathe
+T1381;Stunden bestätigt;2026-11-23 23:24;Lehrkraft_3;Physik
+T1406;Termin gebucht;2026-11-24 09:30;Lehrkraft_2;Deutsch
+T1440;Termin gebucht;2026-11-24 10:30;Lehrkraft_8;Deutsch
+T1434;Termin gebucht;2026-11-24 13:00;Lehrkraft_4;Chemie
+T1399;Eingecheckt;2026-11-24 14:25;Lehrkraft_2;Englisch
+T1398;Eingecheckt;2026-11-24 14:56;Lehrkraft_3;Deutsch
+T1400;Termin gebucht;2026-11-24 15:00;Lehrkraft_7;Deutsch
+T1410;Termin gebucht;2026-11-24 15:00;Lehrkraft_7;Mathe
+T1393;Eingecheckt;2026-11-24 15:01;Lehrkraft_5;Mathe
+T1402;Erinnerung gesendet;2026-11-24 15:30;Lehrkraft_5;Chemie
+T1399;Ausgecheckt;2026-11-24 15:53;Lehrkraft_2;Englisch
+T1396;Eingecheckt;2026-11-24 15:57;Lehrkraft_8;Chemie
+T1397;Eingecheckt;2026-11-24 16:00;Lehrkraft_6;Mathe
+T1398;Ausgecheckt;2026-11-24 16:01;Lehrkraft_3;Deutsch
+T1360;Stunden bestätigt;2026-11-24 16:30;Lehrkraft_5;Deutsch
+T1403;Erinnerung gesendet;2026-11-24 16:30;Lehrkraft_3;Deutsch
+T1393;Ausgecheckt;2026-11-24 16:31;Lehrkraft_5;Mathe
+T1394;Eingecheckt;2026-11-24 16:59;Lehrkraft_6;Mathe
+T1401;Erinnerung gesendet;2026-11-24 17:00;Lehrkraft_6;Physik
+T1422;Termin gebucht;2026-11-24 17:00;Lehrkraft_1;Physik
+T1396;Ausgecheckt;2026-11-24 17:29;Lehrkraft_8;Chemie
+T1404;Erinnerung gesendet;2026-11-24 17:30;Lehrkraft_2;Chemie
+T1397;Ausgecheckt;2026-11-24 17:34;Lehrkraft_6;Mathe
+T1395;Nicht erschienen;2026-11-24 18:00;Lehrkraft_3;Physik
+T1400;Erinnerung gesendet;2026-11-24 18:00;Lehrkraft_7;Deutsch
+T1394;Ausgecheckt;2026-11-24 18:04;Lehrkraft_6;Mathe
+T1398;Stunden bestätigt;2026-11-24 22:01;Lehrkraft_3;Deutsch
+T1391;Stunden bestätigt;2026-11-24 23:40;Lehrkraft_6;Physik
+T1393;Stunden bestätigt;2026-11-25 00:31;Lehrkraft_5;Mathe
+T1392;Stunden bestätigt;2026-11-25 00:59;Lehrkraft_2;Deutsch
+T1389;Stunden bestätigt;2026-11-25 02:01;Lehrkraft_2;Mathe
+T1441;Termin gebucht;2026-11-25 09:30;Lehrkraft_7;Englisch
+T1418;Termin gebucht;2026-11-25 10:30;Lehrkraft_6;Englisch
+T1399;Stunden bestätigt;2026-11-25 10:53;Lehrkraft_2;Englisch
+T1420;Termin gebucht;2026-11-25 11:30;Lehrkraft_3;Deutsch
+T1406;Erinnerung gesendet;2026-11-25 14:30;Lehrkraft_2;Deutsch
+T1407;Erinnerung gesendet;2026-11-25 14:30;Lehrkraft_7;Deutsch
+T1414;Termin gebucht;2026-11-25 14:30;Lehrkraft_7;Englisch
+T1410;Erinnerung gesendet;2026-11-25 15:00;Lehrkraft_7;Mathe
+T1432;Termin gebucht;2026-11-25 15:30;Lehrkraft_1;Physik
+T1402;Eingecheckt;2026-11-25 15:31;Lehrkraft_5;Chemie
+T1394;Stunden bestätigt;2026-11-25 16:04;Lehrkraft_6;Mathe
+T1403;Eingecheckt;2026-11-25 16:26;Lehrkraft_3;Deutsch
+T1388;Stunden bestätigt;2026-11-25 16:29;Lehrkraft_2;Chemie
+T1425;Termin gebucht;2026-11-25 16:30;Lehrkraft_4;Physik
+T1402;Ausgecheckt;2026-11-25 17:00;Lehrkraft_5;Chemie
+T1408;Erinnerung gesendet;2026-11-25 17:00;Lehrkraft_4;Chemie
+T1409;Erinnerung gesendet;2026-11-25 17:00;Lehrkraft_2;Englisch
+T1412;Termin gebucht;2026-11-25 17:00;Lehrkraft_1;Englisch
+T1403;Ausgecheckt;2026-11-25 17:25;Lehrkraft_3;Deutsch
+T1404;Eingecheckt;2026-11-25 17:28;Lehrkraft_2;Chemie
+T1401;Nicht erschienen;2026-11-25 17:30;Lehrkraft_6;Physik
+T1400;Eingecheckt;2026-11-25 17:58;Lehrkraft_7;Deutsch
+T1404;Ausgecheckt;2026-11-25 18:25;Lehrkraft_2;Chemie
+T1405;Erinnerung gesendet;2026-11-25 18:30;Lehrkraft_2;Physik
+T1396;Stunden bestätigt;2026-11-25 19:29;Lehrkraft_8;Chemie
+T1445;Termin gebucht;2026-11-26 09:00;Lehrkraft_4;Englisch
+T1438;Termin gebucht;2026-11-26 10:00;Lehrkraft_8;Chemie
+T1404;Stunden bestätigt;2026-11-26 11:25;Lehrkraft_2;Chemie
+T1426;Termin gebucht;2026-11-26 11:30;Lehrkraft_1;Chemie
+T1397;Stunden bestätigt;2026-11-26 11:34;Lehrkraft_6;Mathe
+T1440;Termin abgesagt;2026-11-26 13:30;Lehrkraft_8;Deutsch
+T1403;Stunden bestätigt;2026-11-26 14:25;Lehrkraft_3;Deutsch
+T1407;Eingecheckt;2026-11-26 14:27;Lehrkraft_7;Deutsch
+T1406;Eingecheckt;2026-11-26 14:29;Lehrkraft_2;Deutsch
+T1410;Eingecheckt;2026-11-26 14:56;Lehrkraft_7;Mathe
+T1411;Erinnerung gesendet;2026-11-26 15:00;Lehrkraft_8;Englisch
+T1407;Ausgecheckt;2026-11-26 15:28;Lehrkraft_7;Deutsch
+T1414;Erinnerung gesendet;2026-11-26 15:30;Lehrkraft_7;Englisch
+T1406;Ausgecheckt;2026-11-26 15:59;Lehrkraft_2;Deutsch
+T1410;Ausgecheckt;2026-11-26 16:27;Lehrkraft_7;Mathe
+T1415;Erinnerung gesendet;2026-11-26 16:30;Lehrkraft_5;Chemie
+T1408;Eingecheckt;2026-11-26 16:56;Lehrkraft_4;Chemie
+T1409;Eingecheckt;2026-11-26 16:59;Lehrkraft_2;Englisch
+T1402;Stunden bestätigt;2026-11-26 18:00;Lehrkraft_5;Chemie
+T1412;Erinnerung gesendet;2026-11-26 18:00;Lehrkraft_1;Englisch
+T1408;Ausgecheckt;2026-11-26 18:23;Lehrkraft_4;Chemie
+T1409;Ausgecheckt;2026-11-26 18:29;Lehrkraft_2;Englisch
+T1405;Eingecheckt;2026-11-26 18:39;Lehrkraft_2;Physik
+T1405;Ausgecheckt;2026-11-26 19:36;Lehrkraft_2;Physik
+T1400;Check-out nachgetragen;2026-11-26 20:00;Lehrkraft_7;Deutsch
+T1409;Stunden bestätigt;2026-11-26 22:29;Lehrkraft_2;Englisch
+T1410;Stunden bestätigt;2026-11-27 06:27;Lehrkraft_7;Mathe
+T1433;Termin gebucht;2026-11-27 07:30;Lehrkraft_3;Chemie
+T1411;Nicht erschienen;2026-11-27 15:30;Lehrkraft_8;Englisch
+T1414;Eingecheckt;2026-11-27 15:45;Lehrkraft_7;Englisch
+T1415;Eingecheckt;2026-11-27 16:32;Lehrkraft_5;Chemie
+T1435;Termin gebucht;2026-11-27 17:00;Lehrkraft_1;Chemie
+T1415;Ausgecheckt;2026-11-27 17:34;Lehrkraft_5;Chemie
+T1412;Eingecheckt;2026-11-27 17:58;Lehrkraft_1;Englisch
+T1412;Ausgecheckt;2026-11-27 19:30;Lehrkraft_1;Englisch
+T1407;Stunden bestätigt;2026-11-28 01:28;Lehrkraft_7;Deutsch
+T1431;Termin gebucht;2026-11-28 06:00;Lehrkraft_4;Physik
+T1412;Stunden bestätigt;2026-11-28 07:30;Lehrkraft_1;Englisch
+T1428;Termin gebucht;2026-11-28 09:00;Lehrkraft_1;Mathe
+T1436;Termin gebucht;2026-11-28 10:00;Lehrkraft_8;Chemie
+T1446;Termin gebucht;2026-11-28 10:00;Lehrkraft_5;Chemie
+T1458;Termin gebucht;2026-11-28 10:30;Lehrkraft_1;Chemie
+T1405;Stunden bestätigt;2026-11-28 11:36;Lehrkraft_2;Physik
+T1451;Termin gebucht;2026-11-28 12:00;Lehrkraft_7;Physik
+T1406;Stunden bestätigt;2026-11-28 12:59;Lehrkraft_2;Deutsch
+T1442;Termin gebucht;2026-11-28 14:00;Lehrkraft_4;Deutsch
+T1444;Termin gebucht;2026-11-28 15:00;Lehrkraft_7;Englisch
+T1408;Stunden bestätigt;2026-11-28 16:23;Lehrkraft_4;Chemie
+T1427;Termin gebucht;2026-11-28 16:30;Lehrkraft_3;Chemie
+T1414;Check-out nachgetragen;2026-11-28 17:30;Lehrkraft_7;Englisch
+T1415;Stunden bestätigt;2026-11-28 17:34;Lehrkraft_5;Chemie
+T1407;Stunden korrigiert;2026-11-29 01:28;Lehrkraft_7;Deutsch
+T1410;Stunden korrigiert;2026-11-29 06:27;Lehrkraft_7;Mathe
+T1421;Termin gebucht;2026-11-29 08:00;Lehrkraft_4;Deutsch
+T1447;Termin gebucht;2026-11-29 08:00;Lehrkraft_2;Englisch
+T1459;Termin gebucht;2026-11-29 11:00;Lehrkraft_2;Mathe
+T1421;Erinnerung gesendet;2026-11-29 14:00;Lehrkraft_4;Deutsch
+T1463;Termin gebucht;2026-11-29 14:30;Lehrkraft_4;Physik
+T1416;Erinnerung gesendet;2026-11-29 15:00;Lehrkraft_5;Chemie
+T1418;Erinnerung gesendet;2026-11-29 15:30;Lehrkraft_6;Englisch
+T1429;Termin gebucht;2026-11-29 15:30;Lehrkraft_8;Deutsch
+T1417;Erinnerung gesendet;2026-11-29 16:30;Lehrkraft_7;Chemie
+T1419;Erinnerung gesendet;2026-11-29 16:30;Lehrkraft_5;Englisch
+T1420;Erinnerung gesendet;2026-11-29 17:30;Lehrkraft_3;Deutsch
+T1430;Termin gebucht;2026-11-30 09:30;Lehrkraft_5;Deutsch
+T1461;Termin gebucht;2026-11-30 11:30;Lehrkraft_2;Chemie
+T1466;Termin gebucht;2026-11-30 12:00;Lehrkraft_7;Englisch
+T1437;Termin gebucht;2026-11-30 13:30;Lehrkraft_3;Deutsch
+T1421;Eingecheckt;2026-11-30 14:00;Lehrkraft_4;Deutsch
+T1468;Termin gebucht;2026-11-30 14:00;Lehrkraft_4;Physik
+T1423;Erinnerung gesendet;2026-11-30 15:00;Lehrkraft_2;Englisch
+T1421;Ausgecheckt;2026-11-30 15:01;Lehrkraft_4;Deutsch
+T1416;Eingecheckt;2026-11-30 15:03;Lehrkraft_5;Chemie
+T1418;Eingecheckt;2026-11-30 15:25;Lehrkraft_6;Englisch
+T1416;Ausgecheckt;2026-11-30 16:07;Lehrkraft_5;Chemie
+T1419;Eingecheckt;2026-11-30 16:27;Lehrkraft_5;Englisch
+T1417;Eingecheckt;2026-11-30 16:28;Lehrkraft_7;Chemie
+T1425;Erinnerung gesendet;2026-11-30 16:30;Lehrkraft_4;Physik
+T1418;Ausgecheckt;2026-11-30 16:52;Lehrkraft_6;Englisch
+T1422;Erinnerung gesendet;2026-11-30 17:00;Lehrkraft_1;Physik
+T1420;Eingecheckt;2026-11-30 17:27;Lehrkraft_3;Deutsch
+T1427;Erinnerung gesendet;2026-11-30 17:30;Lehrkraft_3;Chemie
+T1419;Ausgecheckt;2026-11-30 17:57;Lehrkraft_5;Englisch
+T1417;Ausgecheckt;2026-11-30 17:59;Lehrkraft_7;Chemie
+T1424;Erinnerung gesendet;2026-11-30 18:00;Lehrkraft_6;Chemie
+T1426;Erinnerung gesendet;2026-11-30 18:30;Lehrkraft_1;Chemie
+T1420;Ausgecheckt;2026-11-30 18:58;Lehrkraft_3;Deutsch
+T1420;Stunden bestätigt;2026-11-30 23:58;Lehrkraft_3;Deutsch
+T1407;Stunden bestätigt;2026-12-01 01:28;Lehrkraft_7;Deutsch
+T1479;Termin gebucht;2026-12-01 08:30;Lehrkraft_1;Physik
+T1475;Termin gebucht;2026-12-01 09:00;Lehrkraft_7;Englisch
+T1316;Abgerechnet;2026-12-01 09:01;Lehrkraft_5;Physik
+T1315;Abgerechnet;2026-12-01 09:03;Lehrkraft_3;Englisch
+T1336;Abgerechnet;2026-12-01 09:08;Lehrkraft_2;Chemie
+T1304;Abgerechnet;2026-12-01 09:12;Lehrkraft_4;Englisch
+T1381;Abgerechnet;2026-12-01 09:24;Lehrkraft_3;Physik
+T1298;Abgerechnet;2026-12-01 09:26;Lehrkraft_4;Mathe
+T1268;Abgerechnet;2026-12-01 09:30;Lehrkraft_7;Englisch
+T1453;Termin gebucht;2026-12-01 09:30;Lehrkraft_5;Mathe
+T1371;Abgerechnet;2026-12-01 09:33;Lehrkraft_3;Englisch
+T1303;Abgerechnet;2026-12-01 09:34;Lehrkraft_1;Mathe
+T1307;Abgerechnet;2026-12-01 09:46;Lehrkraft_5;Mathe
+T1380;Abgerechnet;2026-12-01 09:53;Lehrkraft_1;Mathe
+T1272;Abgerechnet;2026-12-01 09:56;Lehrkraft_4;Chemie
+T1294;Abgerechnet;2026-12-01 09:59;Lehrkraft_2;Deutsch
+T1318;Abgerechnet;2026-12-01 10:01;Lehrkraft_5;Physik
+T1384;Abgerechnet;2026-12-01 10:01;Lehrkraft_1;Physik
+T1394;Abgerechnet;2026-12-01 10:04;Lehrkraft_6;Mathe
+T1370;Abgerechnet;2026-12-01 10:25;Lehrkraft_5;Chemie
+T1331;Abgerechnet;2026-12-01 10:26;Lehrkraft_4;Mathe
+T1338;Abgerechnet;2026-12-01 10:28;Lehrkraft_1;Physik
+T1396;Abgerechnet;2026-12-01 10:29;Lehrkraft_8;Chemie
+T1341;Abgerechnet;2026-12-01 10:36;Lehrkraft_6;Physik
+T1405;Abgerechnet;2026-12-01 10:36;Lehrkraft_2;Physik
+T1337;Abgerechnet;2026-12-01 10:56;Lehrkraft_5;Chemie
+T1392;Abgerechnet;2026-12-01 10:59;Lehrkraft_2;Deutsch
+T1389;Abgerechnet;2026-12-01 11:01;Lehrkraft_2;Mathe
+T1301;Abgerechnet;2026-12-01 11:02;Lehrkraft_3;Deutsch
+T1349;Abgerechnet;2026-12-01 11:02;Lehrkraft_6;Mathe
+T1296;Abgerechnet;2026-12-01 11:03;Lehrkraft_6;Mathe
+T1329;Abgerechnet;2026-12-01 11:04;Lehrkraft_3;Chemie
+T1333;Abgerechnet;2026-12-01 11:04;Lehrkraft_6;Englisch
+T1404;Abgerechnet;2026-12-01 11:25;Lehrkraft_2;Chemie
+T1386;Abgerechnet;2026-12-01 11:27;Lehrkraft_3;Deutsch
+T1388;Abgerechnet;2026-12-01 11:29;Lehrkraft_2;Chemie
+T1328;Abgerechnet;2026-12-01 11:30;Lehrkraft_3;Mathe
+T1342;Abgerechnet;2026-12-01 11:30;Lehrkraft_4;Deutsch
+T1350;Abgerechnet;2026-12-01 11:30;Lehrkraft_3;Mathe
+T1412;Abgerechnet;2026-12-01 11:30;Lehrkraft_1;Englisch
+T1290;Abgerechnet;2026-12-01 11:32;Lehrkraft_7;Physik
+T1340;Abgerechnet;2026-12-01 11:35;Lehrkraft_4;Englisch
+T1362;Abgerechnet;2026-12-01 11:36;Lehrkraft_6;Englisch
+T1330;Abgerechnet;2026-12-01 11:48;Lehrkraft_1;Deutsch
+T1311;Abgerechnet;2026-12-01 11:58;Lehrkraft_7;Physik
+T1323;Abgerechnet;2026-12-01 11:58;Lehrkraft_2;Englisch
+T1345;Abgerechnet;2026-12-01 11:59;Lehrkraft_4;Englisch
+T1406;Abgerechnet;2026-12-01 11:59;Lehrkraft_2;Deutsch
+T1327;Abgerechnet;2026-12-01 12:00;Lehrkraft_7;Chemie
+T1382;Abgerechnet;2026-12-01 12:00;Lehrkraft_6;Englisch
+T1428;Termin abgesagt;2026-12-01 12:00;Lehrkraft_1;Mathe
+T1306;Abgerechnet;2026-12-01 12:03;Lehrkraft_1;Englisch
+T1324;Abgerechnet;2026-12-01 12:07;Lehrkraft_1;Mathe
+T1314;Abgerechnet;2026-12-01 12:20;Lehrkraft_6;Mathe
+T1363;Abgerechnet;2026-12-01 12:23;Lehrkraft_4;Mathe
+T1408;Abgerechnet;2026-12-01 12:23;Lehrkraft_4;Chemie
+T1335;Abgerechnet;2026-12-01 12:26;Lehrkraft_4;Englisch
+T1302;Abgerechnet;2026-12-01 12:27;Lehrkraft_1;Englisch
+T1365;Abgerechnet;2026-12-01 12:27;Lehrkraft_2;Physik
+T1295;Abgerechnet;2026-12-01 12:28;Lehrkraft_4;Deutsch
+T1387;Abgerechnet;2026-12-01 12:28;Lehrkraft_6;Englisch
+T1448;Termin gebucht;2026-12-01 12:30;Lehrkraft_5;Mathe
+T1393;Abgerechnet;2026-12-01 12:31;Lehrkraft_5;Mathe
+T1347;Abgerechnet;2026-12-01 12:32;Lehrkraft_1;Englisch
+T1372;Abgerechnet;2026-12-01 12:33;Lehrkraft_8;Mathe
+T1374;Abgerechnet;2026-12-01 12:33;Lehrkraft_8;Physik
+T1377;Abgerechnet;2026-12-01 12:54;Lehrkraft_6;Chemie
+T1373;Abgerechnet;2026-12-01 12:55;Lehrkraft_6;Chemie
+T1419;Stunden bestätigt;2026-12-01 12:57;Lehrkraft_5;Englisch
+T1346;Abgerechnet;2026-12-01 13:00;Lehrkraft_2;Mathe
+T1402;Abgerechnet;2026-12-01 13:00;Lehrkraft_5;Chemie
+T1398;Abgerechnet;2026-12-01 13:01;Lehrkraft_3;Deutsch
+T1334;Abgerechnet;2026-12-01 13:19;Lehrkraft_7;Englisch
+T1375;Abgerechnet;2026-12-01 13:24;Lehrkraft_7;Mathe
+T1403;Abgerechnet;2026-12-01 13:25;Lehrkraft_3;Deutsch
+T1356;Abgerechnet;2026-12-01 13:29;Lehrkraft_2;Mathe
+T1385;Abgerechnet;2026-12-01 13:33;Lehrkraft_1;Chemie
+T1415;Abgerechnet;2026-12-01 13:34;Lehrkraft_5;Chemie
+T1325;Abgerechnet;2026-12-01 13:44;Lehrkraft_2;Physik
+T1310;Abgerechnet;2026-12-01 13:46;Lehrkraft_2;Mathe
+T1399;Abgerechnet;2026-12-01 13:53;Lehrkraft_2;Englisch
+T1274;Abgerechnet;2026-12-01 13:58;Lehrkraft_2;Mathe
+T1332;Abgerechnet;2026-12-01 13:58;Lehrkraft_8;Englisch
+T1348;Abgerechnet;2026-12-01 13:58;Lehrkraft_4;Chemie
+T1378;Abgerechnet;2026-12-01 13:58;Lehrkraft_8;Physik
+T1383;Abgerechnet;2026-12-01 13:59;Lehrkraft_4;Physik
+T1366;Abgerechnet;2026-12-01 14:00;Lehrkraft_1;Englisch
+T1431;Erinnerung gesendet;2026-12-01 14:00;Lehrkraft_4;Physik
+T1443;Termin gebucht;2026-12-01 14:00;Lehrkraft_5;Englisch
+T1361;Abgerechnet;2026-12-01 14:01;Lehrkraft_4;Mathe
+T1292;Abgerechnet;2026-12-01 14:04;Lehrkraft_3;Englisch
+T1305;Abgerechnet;2026-12-01 14:23;Lehrkraft_8;Englisch
+T1369;Abgerechnet;2026-12-01 14:24;Lehrkraft_4;Chemie
+T1409;Abgerechnet;2026-12-01 14:29;Lehrkraft_2;Englisch
+T1430;Erinnerung gesendet;2026-12-01 14:30;Lehrkraft_5;Deutsch
+T1322;Abgerechnet;2026-12-01 14:32;Lehrkraft_5;Mathe
+T1391;Abgerechnet;2026-12-01 14:40;Lehrkraft_6;Physik
+T1355;Abgerechnet;2026-12-01 14:47;Lehrkraft_8;Chemie
+T1319;Abgerechnet;2026-12-01 14:53;Lehrkraft_1;Physik
+T1317;Abgerechnet;2026-12-01 14:54;Lehrkraft_4;Deutsch
+T1379;Abgerechnet;2026-12-01 14:56;Lehrkraft_5;Mathe
+T1299;Abgerechnet;2026-12-01 14:59;Lehrkraft_2;Deutsch
+T1357;Abgerechnet;2026-12-01 14:59;Lehrkraft_2;Mathe
+T1297;Abgerechnet;2026-12-01 15:00;Lehrkraft_2;Physik
+T1351;Abgerechnet;2026-12-01 15:00;Lehrkraft_1;Deutsch
+T1436;Erinnerung gesendet;2026-12-01 15:00;Lehrkraft_8;Chemie
+T1313;Abgerechnet;2026-12-01 15:01;Lehrkraft_3;Physik
+T1352;Abgerechnet;2026-12-01 15:06;Lehrkraft_6;Physik
+T1359;Abgerechnet;2026-12-01 15:18;Lehrkraft_6;Englisch
+T1309;Abgerechnet;2026-12-01 15:22;Lehrkraft_8;Englisch
+T1270;Abgerechnet;2026-12-01 15:25;Lehrkraft_1;Chemie
+T1367;Abgerechnet;2026-12-01 15:26;Lehrkraft_3;Physik
+T1376;Abgerechnet;2026-12-01 15:27;Lehrkraft_7;Physik
+T1291;Abgerechnet;2026-12-01 15:28;Lehrkraft_3;Englisch
+T1360;Abgerechnet;2026-12-01 15:30;Lehrkraft_5;Deutsch
+T1423;Nicht erschienen;2026-12-01 15:30;Lehrkraft_2;Englisch
+T1432;Erinnerung gesendet;2026-12-01 15:30;Lehrkraft_1;Physik
+T1433;Erinnerung gesendet;2026-12-01 15:30;Lehrkraft_3;Chemie
+T1469;Termin gebucht;2026-12-01 15:30;Lehrkraft_1;Physik
+T1397;Abgerechnet;2026-12-01 15:34;Lehrkraft_6;Mathe
+T1308;Abgerechnet;2026-12-01 15:52;Lehrkraft_2;Chemie
+T1364;Abgerechnet;2026-12-01 15:57;Lehrkraft_7;Deutsch
+T1420;Abgerechnet;2026-12-01 15:58;Lehrkraft_3;Deutsch
+T1358;Abgerechnet;2026-12-01 15:59;Lehrkraft_4;Physik
+T1429;Erinnerung gesendet;2026-12-01 16:30;Lehrkraft_8;Deutsch
+T1437;Erinnerung gesendet;2026-12-01 16:30;Lehrkraft_3;Deutsch
+T1425;Eingecheckt;2026-12-01 16:50;Lehrkraft_4;Physik
+T1416;Stunden bestätigt;2026-12-01 17:07;Lehrkraft_5;Chemie
+T1422;Eingecheckt;2026-12-01 17:18;Lehrkraft_1;Physik
+T1427;Eingecheckt;2026-12-01 17:32;Lehrkraft_3;Chemie
+T1400;Stunden bestätigt;2026-12-01 18:00;Lehrkraft_7;Deutsch
+T1434;Erinnerung gesendet;2026-12-01 18:00;Lehrkraft_4;Chemie
+T1435;Erinnerung gesendet;2026-12-01 18:00;Lehrkraft_1;Chemie
+T1422;Ausgecheckt;2026-12-01 18:18;Lehrkraft_1;Physik
+T1425;Ausgecheckt;2026-12-01 18:20;Lehrkraft_4;Physik
+T1426;Eingecheckt;2026-12-01 18:25;Lehrkraft_1;Chemie
+T1424;Nicht erschienen;2026-12-01 18:30;Lehrkraft_6;Chemie
+T1427;Ausgecheckt;2026-12-01 18:33;Lehrkraft_3;Chemie
+T1421;Stunden bestätigt;2026-12-01 21:01;Lehrkraft_4;Deutsch
+T1418;Stunden bestätigt;2026-12-01 21:52;Lehrkraft_6;Englisch
+T1417;Stunden bestätigt;2026-12-02 00:59;Lehrkraft_7;Chemie
+T1422;Stunden bestätigt;2026-12-02 09:18;Lehrkraft_1;Physik
+T1465;Termin gebucht;2026-12-02 09:30;Lehrkraft_7;Mathe
+T1464;Termin gebucht;2026-12-02 11:00;Lehrkraft_6;Deutsch
+T1449;Termin gebucht;2026-12-02 12:30;Lehrkraft_4;Deutsch
+T1439;Termin gebucht;2026-12-02 13:30;Lehrkraft_4;Englisch
+T1431;Eingecheckt;2026-12-02 13:58;Lehrkraft_4;Physik
+T1430;Eingecheckt;2026-12-02 14:30;Lehrkraft_5;Deutsch
+T1436;Eingecheckt;2026-12-02 14:55;Lehrkraft_8;Chemie
+T1433;Eingecheckt;2026-12-02 15:26;Lehrkraft_3;Chemie
+T1431;Ausgecheckt;2026-12-02 15:27;Lehrkraft_4;Physik
+T1432;Eingecheckt;2026-12-02 15:28;Lehrkraft_1;Physik
+T1441;Erinnerung gesendet;2026-12-02 15:30;Lehrkraft_7;Englisch
+T1462;Termin gebucht;2026-12-02 15:30;Lehrkraft_2;Mathe
+T1430;Ausgecheckt;2026-12-02 15:32;Lehrkraft_5;Deutsch
+T1436;Ausgecheckt;2026-12-02 16:23;Lehrkraft_8;Chemie
+T1432;Ausgecheckt;2026-12-02 16:27;Lehrkraft_1;Physik
+T1437;Eingecheckt;2026-12-02 16:29;Lehrkraft_3;Deutsch
+T1429;Eingecheckt;2026-12-02 16:30;Lehrkraft_8;Deutsch
+T1439;Erinnerung gesendet;2026-12-02 16:30;Lehrkraft_4;Englisch
+T1425;Stunden bestätigt;2026-12-02 17:20;Lehrkraft_4;Physik
+T1437;Ausgecheckt;2026-12-02 17:26;Lehrkraft_3;Deutsch
+T1429;Ausgecheckt;2026-12-02 17:30;Lehrkraft_8;Deutsch
+T1434;Eingecheckt;2026-12-02 18:00;Lehrkraft_4;Chemie
+T1438;Erinnerung gesendet;2026-12-02 18:00;Lehrkraft_8;Chemie
+T1442;Erinnerung gesendet;2026-12-02 18:00;Lehrkraft_4;Deutsch
+T1460;Termin gebucht;2026-12-02 18:00;Lehrkraft_8;Deutsch
+T1435;Eingecheckt;2026-12-02 18:03;Lehrkraft_1;Chemie
+T1434;Ausgecheckt;2026-12-02 18:57;Lehrkraft_4;Chemie
+T1436;Stunden bestätigt;2026-12-02 22:23;Lehrkraft_8;Chemie
+T1427;Stunden bestätigt;2026-12-03 01:33;Lehrkraft_3;Chemie
+T1430;Stunden bestätigt;2026-12-03 03:32;Lehrkraft_5;Deutsch
+T1410;Stunden bestätigt;2026-12-03 06:27;Lehrkraft_7;Mathe
+T1467;Termin gebucht;2026-12-03 13:30;Lehrkraft_6;Deutsch
+T1450;Termin gebucht;2026-12-03 14:30;Lehrkraft_7;Physik
+T1446;Erinnerung gesendet;2026-12-03 15:00;Lehrkraft_5;Chemie
+T1414;Stunden bestätigt;2026-12-03 15:30;Lehrkraft_7;Englisch
+T1449;Erinnerung gesendet;2026-12-03 15:30;Lehrkraft_4;Deutsch
+T1441;Eingecheckt;2026-12-03 15:31;Lehrkraft_7;Englisch
+T1447;Erinnerung gesendet;2026-12-03 16:00;Lehrkraft_2;Englisch
+T1431;Stunden bestätigt;2026-12-03 16:27;Lehrkraft_4;Physik
+T1439;Nicht erschienen;2026-12-03 17:00;Lehrkraft_4;Englisch
+T1445;Erinnerung gesendet;2026-12-03 17:00;Lehrkraft_4;Englisch
+T1441;Ausgecheckt;2026-12-03 17:06;Lehrkraft_7;Englisch
+T1443;Erinnerung gesendet;2026-12-03 18:00;Lehrkraft_5;Englisch
+T1444;Erinnerung gesendet;2026-12-03 18:00;Lehrkraft_7;Englisch
+T1438;Eingecheckt;2026-12-03 18:02;Lehrkraft_8;Chemie
+T1442;Eingecheckt;2026-12-03 18:17;Lehrkraft_4;Deutsch
+T1438;Ausgecheckt;2026-12-03 19:03;Lehrkraft_8;Chemie
+T1442;Ausgecheckt;2026-12-03 19:19;Lehrkraft_4;Deutsch
+T1429;Stunden bestätigt;2026-12-03 19:30;Lehrkraft_8;Deutsch
+T1441;Stunden bestätigt;2026-12-04 08:06;Lehrkraft_7;Englisch
+T1472;Termin gebucht;2026-12-04 10:00;Lehrkraft_6;Chemie
+T1480;Termin gebucht;2026-12-04 11:00;Lehrkraft_7;Physik
+T1452;Termin gebucht;2026-12-04 13:30;Lehrkraft_1;Mathe
+T1434;Stunden bestätigt;2026-12-04 13:57;Lehrkraft_4;Chemie
+T1438;Stunden bestätigt;2026-12-04 14:03;Lehrkraft_8;Chemie
+T1432;Stunden bestätigt;2026-12-04 14:27;Lehrkraft_1;Physik
+T1446;Nicht erschienen;2026-12-04 15:30;Lehrkraft_5;Chemie
+T1448;Termin abgesagt;2026-12-04 15:30;Lehrkraft_5;Mathe
+T1449;Eingecheckt;2026-12-04 15:41;Lehrkraft_4;Deutsch
+T1447;Eingecheckt;2026-12-04 15:55;Lehrkraft_2;Englisch
+T1478;Termin gebucht;2026-12-04 16:00;Lehrkraft_7;Mathe
+T1447;Ausgecheckt;2026-12-04 16:55;Lehrkraft_2;Englisch
+T1449;Ausgecheckt;2026-12-04 17:08;Lehrkraft_4;Deutsch
+T1445;Eingecheckt;2026-12-04 17:14;Lehrkraft_4;Englisch
+T1437;Stunden bestätigt;2026-12-04 17:26;Lehrkraft_3;Deutsch
+T1444;Eingecheckt;2026-12-04 17:59;Lehrkraft_7;Englisch
+T1445;Ausgecheckt;2026-12-04 18:19;Lehrkraft_4;Englisch
+T1443;Eingecheckt;2026-12-04 18:21;Lehrkraft_5;Englisch
+T1443;Ausgecheckt;2026-12-04 19:54;Lehrkraft_5;Englisch
+T1435;Check-out nachgetragen;2026-12-04 20:00;Lehrkraft_1;Chemie
+T1442;Stunden bestätigt;2026-12-05 00:19;Lehrkraft_4;Deutsch
+T1455;Termin gebucht;2026-12-05 09:00;Lehrkraft_7;Chemie
+T1449;Stunden bestätigt;2026-12-05 09:08;Lehrkraft_4;Deutsch
+T1422;Stunden korrigiert;2026-12-05 09:18;Lehrkraft_1;Physik
+T1443;Stunden bestätigt;2026-12-05 09:54;Lehrkraft_5;Englisch
+T1447;Stunden bestätigt;2026-12-05 09:55;Lehrkraft_2;Englisch
+T1471;Termin gebucht;2026-12-05 10:30;Lehrkraft_3;Physik
+T1483;Termin gebucht;2026-12-05 13:30;Lehrkraft_2;Englisch
+T1477;Termin gebucht;2026-12-05 16:30;Lehrkraft_1;Physik
+T1454;Termin gebucht;2026-12-05 17:00;Lehrkraft_5;Deutsch
+T1433;Check-out nachgetragen;2026-12-05 17:30;Lehrkraft_3;Chemie
+T1456;Termin gebucht;2026-12-05 17:30;Lehrkraft_8;Physik
+T1426;Check-out nachgetragen;2026-12-05 20:30;Lehrkraft_1;Chemie
+T1436;Stunden korrigiert;2026-12-05 22:23;Lehrkraft_8;Chemie
+T1436;Stunden bestätigt;2026-12-05 22:23;Lehrkraft_8;Chemie
+T1445;Stunden bestätigt;2026-12-05 23:19;Lehrkraft_4;Englisch
+T1501;Termin gebucht;2026-12-06 06:00;Lehrkraft_7;Mathe
+T1457;Termin gebucht;2026-12-06 08:00;Lehrkraft_7;Englisch
+T1422;Stunden bestätigt;2026-12-06 09:18;Lehrkraft_1;Physik
+T1457;Termin abgesagt;2026-12-06 11:00;Lehrkraft_7;Englisch
+T1470;Termin gebucht;2026-12-06 11:00;Lehrkraft_8;Physik
+T1451;Erinnerung gesendet;2026-12-06 15:00;Lehrkraft_7;Physik
+T1452;Erinnerung gesendet;2026-12-06 16:30;Lehrkraft_1;Mathe
+T1455;Erinnerung gesendet;2026-12-06 17:00;Lehrkraft_7;Chemie
+T1453;Erinnerung gesendet;2026-12-06 17:30;Lehrkraft_5;Mathe
+T1456;Erinnerung gesendet;2026-12-06 17:30;Lehrkraft_8;Physik
+T1454;Erinnerung gesendet;2026-12-06 18:00;Lehrkraft_5;Deutsch
+T1450;Erinnerung gesendet;2026-12-06 18:30;Lehrkraft_7;Physik
+T1444;Check-out nachgetragen;2026-12-06 20:00;Lehrkraft_7;Englisch
+T1497;Termin gebucht;2026-12-07 13:00;Lehrkraft_4;Mathe
+T1459;Erinnerung gesendet;2026-12-07 14:00;Lehrkraft_2;Mathe
+T1451;Eingecheckt;2026-12-07 14:58;Lehrkraft_7;Physik
+T1461;Erinnerung gesendet;2026-12-07 15:30;Lehrkraft_2;Chemie
+T1451;Ausgecheckt;2026-12-07 15:56;Lehrkraft_7;Physik
+T1452;Eingecheckt;2026-12-07 16:47;Lehrkraft_1;Mathe
+T1455;Eingecheckt;2026-12-07 17:02;Lehrkraft_7;Chemie
+T1453;Eingecheckt;2026-12-07 17:27;Lehrkraft_5;Mathe
+T1456;Eingecheckt;2026-12-07 17:28;Lehrkraft_8;Physik
+T1458;Erinnerung gesendet;2026-12-07 17:30;Lehrkraft_1;Chemie
+T1452;Ausgecheckt;2026-12-07 17:46;Lehrkraft_1;Mathe
+T1460;Erinnerung gesendet;2026-12-07 18:00;Lehrkraft_8;Deutsch
+T1454;Eingecheckt;2026-12-07 18:17;Lehrkraft_5;Deutsch
+T1462;Erinnerung gesendet;2026-12-07 18:30;Lehrkraft_2;Mathe
+T1455;Ausgecheckt;2026-12-07 18:32;Lehrkraft_7;Chemie
+T1450;Eingecheckt;2026-12-07 18:33;Lehrkraft_7;Physik
+T1456;Ausgecheckt;2026-12-07 18:59;Lehrkraft_8;Physik
+T1450;Ausgecheckt;2026-12-07 20:08;Lehrkraft_7;Physik
+T1504;Termin gebucht;2026-12-08 10:30;Lehrkraft_3;Mathe
+T1510;Termin gebucht;2026-12-08 11:00;Lehrkraft_7;Englisch
+T1513;Termin gebucht;2026-12-08 12:00;Lehrkraft_4;Mathe
+T1485;Termin gebucht;2026-12-08 13:30;Lehrkraft_6;Englisch
+T1459;Eingecheckt;2026-12-08 14:03;Lehrkraft_2;Mathe
+T1473;Termin gebucht;2026-12-08 15:00;Lehrkraft_6;Mathe
+T1459;Ausgecheckt;2026-12-08 15:02;Lehrkraft_2;Mathe
+T1461;Eingecheckt;2026-12-08 15:29;Lehrkraft_2;Chemie
+T1433;Stunden bestätigt;2026-12-08 15:30;Lehrkraft_3;Chemie
+T1465;Erinnerung gesendet;2026-12-08 15:30;Lehrkraft_7;Mathe
+T1469;Erinnerung gesendet;2026-12-08 15:30;Lehrkraft_1;Physik
+T1502;Termin gebucht;2026-12-08 15:30;Lehrkraft_1;Physik
+T1507;Termin gebucht;2026-12-08 15:30;Lehrkraft_1;Deutsch
+T1468;Erinnerung gesendet;2026-12-08 16:00;Lehrkraft_4;Physik
+T1491;Termin gebucht;2026-12-08 16:00;Lehrkraft_7;Mathe
+T1492;Termin gebucht;2026-12-08 16:00;Lehrkraft_3;Englisch
+T1461;Ausgecheckt;2026-12-08 17:00;Lehrkraft_2;Chemie
+T1466;Erinnerung gesendet;2026-12-08 17:00;Lehrkraft_7;Englisch
+T1463;Erinnerung gesendet;2026-12-08 17:30;Lehrkraft_4;Physik
+T1467;Erinnerung gesendet;2026-12-08 17:30;Lehrkraft_6;Deutsch
+T1458;Eingecheckt;2026-12-08 17:41;Lehrkraft_1;Chemie
+T1464;Erinnerung gesendet;2026-12-08 18:00;Lehrkraft_6;Deutsch
+T1460;Eingecheckt;2026-12-08 18:03;Lehrkraft_8;Deutsch
+T1426;Stunden bestätigt;2026-12-08 18:30;Lehrkraft_1;Chemie
+T1462;Eingecheckt;2026-12-08 18:33;Lehrkraft_2;Mathe
+T1458;Ausgecheckt;2026-12-08 18:44;Lehrkraft_1;Chemie
+T1453;Check-out nachgetragen;2026-12-08 19:30;Lehrkraft_5;Mathe
+T1460;Ausgecheckt;2026-12-08 19:34;Lehrkraft_8;Deutsch
+T1456;Stunden bestätigt;2026-12-08 19:59;Lehrkraft_8;Physik
+T1462;Ausgecheckt;2026-12-08 20:05;Lehrkraft_2;Mathe
+T1455;Stunden bestätigt;2026-12-08 20:32;Lehrkraft_7;Chemie
+T1450;Stunden bestätigt;2026-12-09 04:08;Lehrkraft_7;Physik
+T1489;Termin gebucht;2026-12-09 08:30;Lehrkraft_5;Mathe
+T1481;Termin gebucht;2026-12-09 11:00;Lehrkraft_1;Englisch
+T1517;Termin gebucht;2026-12-09 11:00;Lehrkraft_6;Chemie
+T1459;Stunden bestätigt;2026-12-09 11:02;Lehrkraft_2;Mathe
+T1474;Termin gebucht;2026-12-09 12:00;Lehrkraft_8;Physik
+T1452;Stunden bestätigt;2026-12-09 12:46;Lehrkraft_1;Mathe
+T1451;Stunden bestätigt;2026-12-09 12:56;Lehrkraft_7;Physik
+T1462;Stunden bestätigt;2026-12-09 13:05;Lehrkraft_2;Mathe
+T1472;Erinnerung gesendet;2026-12-09 14:00;Lehrkraft_6;Chemie
+T1474;Erinnerung gesendet;2026-12-09 14:00;Lehrkraft_8;Physik
+T1469;Eingecheckt;2026-12-09 15:25;Lehrkraft_1;Physik
+T1471;Erinnerung gesendet;2026-12-09 15:30;Lehrkraft_3;Physik
+T1465;Eingecheckt;2026-12-09 15:33;Lehrkraft_7;Mathe
+T1468;Eingecheckt;2026-12-09 16:00;Lehrkraft_4;Physik
+T1469;Ausgecheckt;2026-12-09 16:28;Lehrkraft_1;Physik
+T1466;Eingecheckt;2026-12-09 16:56;Lehrkraft_7;Englisch
+T1465;Ausgecheckt;2026-12-09 17:06;Lehrkraft_7;Mathe
+T1463;Eingecheckt;2026-12-09 17:27;Lehrkraft_4;Physik
+T1467;Eingecheckt;2026-12-09 17:27;Lehrkraft_6;Deutsch
+T1468;Ausgecheckt;2026-12-09 17:31;Lehrkraft_4;Physik
+T1464;Eingecheckt;2026-12-09 17:59;Lehrkraft_6;Deutsch
+T1435;Stunden bestätigt;2026-12-09 18:00;Lehrkraft_1;Chemie
+T1470;Erinnerung gesendet;2026-12-09 18:00;Lehrkraft_8;Physik
+T1473;Erinnerung gesendet;2026-12-09 18:00;Lehrkraft_6;Mathe
+T1463;Ausgecheckt;2026-12-09 18:25;Lehrkraft_4;Physik
+T1467;Ausgecheckt;2026-12-09 18:26;Lehrkraft_6;Deutsch
+T1464;Ausgecheckt;2026-12-09 18:58;Lehrkraft_6;Deutsch
+T1458;Stunden bestätigt;2026-12-09 19:44;Lehrkraft_1;Chemie
+T1468;Stunden bestätigt;2026-12-10 00:31;Lehrkraft_4;Physik
+T1467;Stunden bestätigt;2026-12-10 01:26;Lehrkraft_6;Deutsch
+T1461;Stunden bestätigt;2026-12-10 06:00;Lehrkraft_2;Chemie
+T1493;Termin gebucht;2026-12-10 08:00;Lehrkraft_4;Mathe
+T1469;Stunden bestätigt;2026-12-10 10:28;Lehrkraft_1;Physik
+T1494;Termin gebucht;2026-12-10 11:30;Lehrkraft_2;Chemie
+T1460;Stunden bestätigt;2026-12-10 11:34;Lehrkraft_8;Deutsch
+T1463;Stunden bestätigt;2026-12-10 12:25;Lehrkraft_4;Physik
+T1516;Termin gebucht;2026-12-10 13:30;Lehrkraft_1;Physik
+T1472;Eingecheckt;2026-12-10 13:59;Lehrkraft_6;Chemie
+T1486;Termin gebucht;2026-12-10 14:00;Lehrkraft_4;Mathe
+T1474;Eingecheckt;2026-12-10 14:08;Lehrkraft_8;Physik
+T1475;Erinnerung gesendet;2026-12-10 15:00;Lehrkraft_7;Englisch
+T1511;Termin gebucht;2026-12-10 15:00;Lehrkraft_4;Englisch
+T1471;Eingecheckt;2026-12-10 15:30;Lehrkraft_3;Physik
+T1476;Termin gebucht;2026-12-10 15:30;Lehrkraft_7;Englisch
+T1476;Erinnerung gesendet;2026-12-10 15:30;Lehrkraft_7;Englisch
+T1479;Erinnerung gesendet;2026-12-10 15:30;Lehrkraft_1;Physik
+T1472;Ausgecheckt;2026-12-10 15:34;Lehrkraft_6;Chemie
+T1471;Ausgecheckt;2026-12-10 16:31;Lehrkraft_3;Physik
+T1478;Erinnerung gesendet;2026-12-10 17:00;Lehrkraft_7;Mathe
+T1477;Erinnerung gesendet;2026-12-10 17:30;Lehrkraft_1;Physik
+T1473;Eingecheckt;2026-12-10 17:57;Lehrkraft_6;Mathe
+T1470;Eingecheckt;2026-12-10 18:00;Lehrkraft_8;Physik
+T1470;Ausgecheckt;2026-12-10 18:58;Lehrkraft_8;Physik
+T1466;Check-out nachgetragen;2026-12-10 19:00;Lehrkraft_7;Englisch
+T1473;Ausgecheckt;2026-12-10 19:01;Lehrkraft_6;Mathe
+T1454;Check-out nachgetragen;2026-12-10 20:00;Lehrkraft_5;Deutsch
+T1464;Stunden bestätigt;2026-12-11 02:58;Lehrkraft_6;Deutsch
+T1482;Termin gebucht;2026-12-11 07:30;Lehrkraft_7;Deutsch
+T1496;Termin gebucht;2026-12-11 08:30;Lehrkraft_2;Englisch
+T1490;Termin gebucht;2026-12-11 09:00;Lehrkraft_8;Deutsch
+T1499;Termin gebucht;2026-12-11 09:00;Lehrkraft_7;Chemie
+T1484;Termin gebucht;2026-12-11 10:00;Lehrkraft_3;Physik
+T1488;Termin gebucht;2026-12-11 10:00;Lehrkraft_1;Physik
+T1500;Termin gebucht;2026-12-11 10:30;Lehrkraft_1;Physik
+T1460;Stunden korrigiert;2026-12-11 11:34;Lehrkraft_8;Deutsch
+T1505;Termin gebucht;2026-12-11 13:00;Lehrkraft_1;Englisch
+T1465;Stunden bestätigt;2026-12-11 13:06;Lehrkraft_7;Mathe
+T1487;Termin gebucht;2026-12-11 14:00;Lehrkraft_6;Physik
+T1513;Termin abgesagt;2026-12-11 15:00;Lehrkraft_4;Mathe
+T1475;Eingecheckt;2026-12-11 15:02;Lehrkraft_7;Englisch
+T1479;Eingecheckt;2026-12-11 15:25;Lehrkraft_1;Physik
+T1476;Nicht erschienen;2026-12-11 16:00;Lehrkraft_7;Englisch
+T1475;Ausgecheckt;2026-12-11 16:07;Lehrkraft_7;Englisch
+T1479;Ausgecheckt;2026-12-11 16:28;Lehrkraft_1;Physik
+T1478;Eingecheckt;2026-12-11 17:03;Lehrkraft_7;Mathe
+T1477;Eingecheckt;2026-12-11 17:25;Lehrkraft_1;Physik
+T1475;Stunden bestätigt;2026-12-11 18:07;Lehrkraft_7;Englisch
+T1478;Ausgecheckt;2026-12-11 18:07;Lehrkraft_7;Mathe
+T1477;Ausgecheckt;2026-12-11 18:58;Lehrkraft_1;Physik
+T1472;Stunden bestätigt;2026-12-11 21:34;Lehrkraft_6;Chemie
+T1471;Stunden bestätigt;2026-12-12 06:31;Lehrkraft_3;Physik
+T1470;Stunden bestätigt;2026-12-12 09:58;Lehrkraft_8;Physik
+T1498;Termin gebucht;2026-12-12 12:30;Lehrkraft_7;Deutsch
+T1512;Termin gebucht;2026-12-12 13:30;Lehrkraft_7;Physik
+T1473;Stunden bestätigt;2026-12-12 15:01;Lehrkraft_6;Mathe
+T1478;Stunden bestätigt;2026-12-12 15:07;Lehrkraft_7;Mathe
+T1515;Termin gebucht;2026-12-12 17:30;Lehrkraft_5;Englisch
+T1444;Stunden bestätigt;2026-12-12 18:00;Lehrkraft_7;Englisch
+T1454;Stunden bestätigt;2026-12-12 18:00;Lehrkraft_5;Deutsch
+T1479;Stunden bestätigt;2026-12-13 06:28;Lehrkraft_1;Physik
+T1460;Stunden bestätigt;2026-12-13 11:34;Lehrkraft_8;Deutsch
+T1477;Stunden bestätigt;2026-12-13 11:58;Lehrkraft_1;Physik
+T1481;Erinnerung gesendet;2026-12-13 14:00;Lehrkraft_1;Englisch
+T1484;Erinnerung gesendet;2026-12-13 14:00;Lehrkraft_3;Physik
+T1483;Erinnerung gesendet;2026-12-13 14:30;Lehrkraft_2;Englisch
+T1482;Erinnerung gesendet;2026-12-13 15:30;Lehrkraft_7;Deutsch
+T1453;Stunden bestätigt;2026-12-13 17:30;Lehrkraft_5;Mathe
+T1480;Erinnerung gesendet;2026-12-13 18:00;Lehrkraft_7;Physik
+T1508;Termin gebucht;2026-12-14 10:00;Lehrkraft_1;Englisch
+T1486;Erinnerung gesendet;2026-12-14 14:00;Lehrkraft_4;Mathe
+T1493;Erinnerung gesendet;2026-12-14 14:00;Lehrkraft_4;Mathe
+T1481;Eingecheckt;2026-12-14 14:03;Lehrkraft_1;Englisch
+T1484;Eingecheckt;2026-12-14 14:16;Lehrkraft_3;Physik
+T1483;Eingecheckt;2026-12-14 14:50;Lehrkraft_2;Englisch
+T1487;Erinnerung gesendet;2026-12-14 15:00;Lehrkraft_6;Physik
+T1478;Stunden korrigiert;2026-12-14 15:07;Lehrkraft_7;Mathe
+T1482;Eingecheckt;2026-12-14 15:30;Lehrkraft_7;Deutsch
+T1485;Erinnerung gesendet;2026-12-14 15:30;Lehrkraft_6;Englisch
+T1489;Erinnerung gesendet;2026-12-14 15:30;Lehrkraft_5;Mathe
+T1481;Ausgecheckt;2026-12-14 15:32;Lehrkraft_1;Englisch
+T1474;Check-out nachgetragen;2026-12-14 16:00;Lehrkraft_8;Physik
+T1488;Erinnerung gesendet;2026-12-14 16:00;Lehrkraft_1;Physik
+T1492;Erinnerung gesendet;2026-12-14 16:00;Lehrkraft_3;Englisch
+T1483;Ausgecheckt;2026-12-14 16:25;Lehrkraft_2;Englisch
+T1490;Erinnerung gesendet;2026-12-14 17:00;Lehrkraft_8;Deutsch
+T1480;Eingecheckt;2026-12-14 17:55;Lehrkraft_7;Physik
+T1491;Erinnerung gesendet;2026-12-14 18:00;Lehrkraft_7;Mathe
+T1480;Ausgecheckt;2026-12-14 18:54;Lehrkraft_7;Physik
+T1481;Stunden bestätigt;2026-12-14 23:32;Lehrkraft_1;Englisch
+T1470;Stunden korrigiert;2026-12-15 09:58;Lehrkraft_8;Physik
+T1506;Termin gebucht;2026-12-15 10:30;Lehrkraft_5;Englisch
+T1499;Erinnerung gesendet;2026-12-15 14:00;Lehrkraft_7;Chemie
+T1501;Erinnerung gesendet;2026-12-15 14:00;Lehrkraft_7;Mathe
+T1493;Eingecheckt;2026-12-15 14:02;Lehrkraft_4;Mathe
+T1486;Eingecheckt;2026-12-15 14:17;Lehrkraft_4;Mathe
+T1495;Termin gebucht;2026-12-15 15:00;Lehrkraft_8;Mathe
+T1487;Eingecheckt;2026-12-15 15:20;Lehrkraft_6;Physik
+T1485;Eingecheckt;2026-12-15 15:29;Lehrkraft_6;Englisch
+T1496;Erinnerung gesendet;2026-12-15 15:30;Lehrkraft_2;Englisch
+T1502;Erinnerung gesendet;2026-12-15 15:30;Lehrkraft_1;Physik
+T1489;Eingecheckt;2026-12-15 15:32;Lehrkraft_5;Mathe
+T1493;Ausgecheckt;2026-12-15 15:35;Lehrkraft_4;Mathe
+T1486;Ausgecheckt;2026-12-15 15:52;Lehrkraft_4;Mathe
+T1492;Eingecheckt;2026-12-15 16:02;Lehrkraft_3;Englisch
+T1488;Eingecheckt;2026-12-15 16:03;Lehrkraft_1;Physik
+T1487;Ausgecheckt;2026-12-15 16:24;Lehrkraft_6;Physik
+T1485;Ausgecheckt;2026-12-15 16:28;Lehrkraft_6;Englisch
+T1489;Ausgecheckt;2026-12-15 16:30;Lehrkraft_5;Mathe
+T1498;Erinnerung gesendet;2026-12-15 16:30;Lehrkraft_7;Deutsch
+T1480;Stunden bestätigt;2026-12-15 16:54;Lehrkraft_7;Physik
+T1497;Erinnerung gesendet;2026-12-15 17:00;Lehrkraft_4;Mathe
+T1490;Eingecheckt;2026-12-15 17:03;Lehrkraft_8;Deutsch
+T1492;Ausgecheckt;2026-12-15 17:05;Lehrkraft_3;Englisch
+T1488;Ausgecheckt;2026-12-15 17:06;Lehrkraft_1;Physik
+T1494;Erinnerung gesendet;2026-12-15 17:30;Lehrkraft_2;Chemie
+T1500;Erinnerung gesendet;2026-12-15 17:30;Lehrkraft_1;Physik
+T1491;Eingecheckt;2026-12-15 17:59;Lehrkraft_7;Mathe
+T1490;Ausgecheckt;2026-12-15 18:07;Lehrkraft_8;Deutsch
+T1491;Ausgecheckt;2026-12-15 19:30;Lehrkraft_7;Mathe
+T1492;Stunden bestätigt;2026-12-15 20:05;Lehrkraft_3;Englisch
+T1488;Stunden bestätigt;2026-12-15 23:06;Lehrkraft_1;Physik
+T1493;Stunden bestätigt;2026-12-15 23:35;Lehrkraft_4;Mathe
+T1486;Stunden bestätigt;2026-12-16 03:52;Lehrkraft_4;Mathe
+T1499;Eingecheckt;2026-12-16 13:56;Lehrkraft_7;Chemie
+T1501;Eingecheckt;2026-12-16 14:00;Lehrkraft_7;Mathe
+T1483;Stunden bestätigt;2026-12-16 14:25;Lehrkraft_2;Englisch
+T1496;Eingecheckt;2026-12-16 15:26;Lehrkraft_2;Englisch
+T1499;Ausgecheckt;2026-12-16 15:26;Lehrkraft_7;Chemie
+T1502;Eingecheckt;2026-12-16 15:27;Lehrkraft_1;Physik
+T1506;Erinnerung gesendet;2026-12-16 15:30;Lehrkraft_5;Englisch
+T1501;Ausgecheckt;2026-12-16 15:35;Lehrkraft_7;Mathe
+T1484;Check-out nachgetragen;2026-12-16 16:00;Lehrkraft_3;Physik
+T1505;Erinnerung gesendet;2026-12-16 16:00;Lehrkraft_1;Englisch
+T1503;Termin gebucht;2026-12-16 16:30;Lehrkraft_4;Deutsch
+T1504;Erinnerung gesendet;2026-12-16 16:30;Lehrkraft_3;Mathe
+T1498;Eingecheckt;2026-12-16 16:32;Lehrkraft_7;Deutsch
+T1502;Ausgecheckt;2026-12-16 16:57;Lehrkraft_1;Physik
+T1497;Eingecheckt;2026-12-16 17:18;Lehrkraft_4;Mathe
+T1500;Eingecheckt;2026-12-16 17:29;Lehrkraft_1;Physik
+T1503;Erinnerung gesendet;2026-12-16 17:30;Lehrkraft_4;Deutsch
+T1507;Erinnerung gesendet;2026-12-16 17:30;Lehrkraft_1;Deutsch
+T1494;Eingecheckt;2026-12-16 17:33;Lehrkraft_2;Chemie
+T1508;Erinnerung gesendet;2026-12-16 18:00;Lehrkraft_1;Englisch
+T1498;Ausgecheckt;2026-12-16 18:01;Lehrkraft_7;Deutsch
+T1497;Ausgecheckt;2026-12-16 18:16;Lehrkraft_4;Mathe
+T1500;Ausgecheckt;2026-12-16 19:04;Lehrkraft_1;Physik
+T1494;Ausgecheckt;2026-12-16 19:05;Lehrkraft_2;Chemie
+T1490;Stunden bestätigt;2026-12-16 20:07;Lehrkraft_8;Deutsch
+T1497;Stunden bestätigt;2026-12-16 22:16;Lehrkraft_4;Mathe
+T1489;Stunden bestätigt;2026-12-16 22:30;Lehrkraft_5;Mathe
+T1485;Stunden bestätigt;2026-12-17 09:28;Lehrkraft_6;Englisch
+T1491;Stunden bestätigt;2026-12-17 10:30;Lehrkraft_7;Mathe
+T1514;Termin gebucht;2026-12-17 10:30;Lehrkraft_8;Chemie
+T1487;Stunden bestätigt;2026-12-17 12:24;Lehrkraft_6;Physik
+T1502;Stunden bestätigt;2026-12-17 12:57;Lehrkraft_1;Physik
+T1494;Stunden bestätigt;2026-12-17 13:05;Lehrkraft_2;Chemie
+T1509;Termin gebucht;2026-12-17 13:30;Lehrkraft_8;Englisch
+T1474;Stunden bestätigt;2026-12-17 14:00;Lehrkraft_8;Physik
+T1517;Erinnerung gesendet;2026-12-17 14:00;Lehrkraft_6;Chemie
+T1483;Stunden korrigiert;2026-12-17 14:25;Lehrkraft_2;Englisch
+T1509;Erinnerung gesendet;2026-12-17 14:30;Lehrkraft_8;Englisch
+T1478;Stunden bestätigt;2026-12-17 15:07;Lehrkraft_7;Mathe
+T1516;Erinnerung gesendet;2026-12-17 15:30;Lehrkraft_1;Physik
+T1506;Eingecheckt;2026-12-17 15:31;Lehrkraft_5;Englisch
+T1505;Eingecheckt;2026-12-17 16:00;Lehrkraft_1;Englisch
+T1510;Erinnerung gesendet;2026-12-17 16:00;Lehrkraft_7;Englisch
+T1504;Eingecheckt;2026-12-17 16:29;Lehrkraft_3;Mathe
+T1514;Erinnerung gesendet;2026-12-17 16:30;Lehrkraft_8;Chemie
+T1466;Stunden bestätigt;2026-12-17 17:00;Lehrkraft_7;Englisch
+T1506;Ausgecheckt;2026-12-17 17:05;Lehrkraft_5;Englisch
+T1507;Eingecheckt;2026-12-17 17:27;Lehrkraft_1;Deutsch
+T1503;Eingecheckt;2026-12-17 17:28;Lehrkraft_4;Deutsch
+T1482;Check-out nachgetragen;2026-12-17 17:30;Lehrkraft_7;Deutsch
+T1496;Check-out nachgetragen;2026-12-17 17:30;Lehrkraft_2;Englisch
+T1512;Erinnerung gesendet;2026-12-17 17:30;Lehrkraft_7;Physik
+T1515;Erinnerung gesendet;2026-12-17 17:30;Lehrkraft_5;Englisch
+T1495;Termin abgesagt;2026-12-17 18:00;Lehrkraft_8;Mathe
+T1504;Ausgecheckt;2026-12-17 18:00;Lehrkraft_3;Mathe
+T1511;Erinnerung gesendet;2026-12-17 18:00;Lehrkraft_4;Englisch
+T1508;Eingecheckt;2026-12-17 18:02;Lehrkraft_1;Englisch
+T1503;Ausgecheckt;2026-12-17 18:31;Lehrkraft_4;Deutsch
+T1507;Ausgecheckt;2026-12-17 18:55;Lehrkraft_1;Deutsch
+T1508;Ausgecheckt;2026-12-17 19:02;Lehrkraft_1;Englisch
+T1500;Stunden bestätigt;2026-12-18 03:04;Lehrkraft_1;Physik
+T1501;Stunden bestätigt;2026-12-18 07:35;Lehrkraft_7;Mathe
+T1499;Stunden bestätigt;2026-12-18 08:26;Lehrkraft_7;Chemie
+T1470;Stunden bestätigt;2026-12-18 09:58;Lehrkraft_8;Physik
+T1498;Stunden bestätigt;2026-12-18 10:01;Lehrkraft_7;Deutsch
+T1507;Stunden bestätigt;2026-12-18 11:55;Lehrkraft_1;Deutsch
+T1506;Stunden bestätigt;2026-12-18 14:05;Lehrkraft_5;Englisch
+T1517;Eingecheckt;2026-12-18 14:15;Lehrkraft_6;Chemie
+T1509;Eingecheckt;2026-12-18 14:42;Lehrkraft_8;Englisch
+T1517;Ausgecheckt;2026-12-18 15:12;Lehrkraft_6;Chemie
+T1516;Eingecheckt;2026-12-18 15:27;Lehrkraft_1;Physik
+T1509;Ausgecheckt;2026-12-18 15:40;Lehrkraft_8;Englisch
+T1510;Eingecheckt;2026-12-18 16:00;Lehrkraft_7;Englisch
+T1514;Eingecheckt;2026-12-18 16:25;Lehrkraft_8;Chemie
+T1516;Ausgecheckt;2026-12-18 16:58;Lehrkraft_1;Physik
+T1510;Ausgecheckt;2026-12-18 17:02;Lehrkraft_7;Englisch
+T1512;Eingecheckt;2026-12-18 17:28;Lehrkraft_7;Physik
+T1515;Eingecheckt;2026-12-18 17:33;Lehrkraft_5;Englisch
+T1514;Ausgecheckt;2026-12-18 17:55;Lehrkraft_8;Chemie
+T1511;Eingecheckt;2026-12-18 18:12;Lehrkraft_4;Englisch
+T1512;Ausgecheckt;2026-12-18 18:28;Lehrkraft_7;Physik
+T1515;Ausgecheckt;2026-12-18 18:37;Lehrkraft_5;Englisch
+T1511;Ausgecheckt;2026-12-18 19:44;Lehrkraft_4;Englisch
+T1510;Stunden bestätigt;2026-12-18 20:02;Lehrkraft_7;Englisch
+T1497;Stunden korrigiert;2026-12-18 22:16;Lehrkraft_4;Mathe
+T1489;Stunden korrigiert;2026-12-18 22:30;Lehrkraft_5;Mathe
+T1514;Stunden bestätigt;2026-12-19 08:55;Lehrkraft_8;Chemie
+T1516;Stunden bestätigt;2026-12-19 11:58;Lehrkraft_1;Physik
+T1487;Stunden korrigiert;2026-12-19 12:24;Lehrkraft_6;Physik
+T1504;Stunden bestätigt;2026-12-19 14:00;Lehrkraft_3;Mathe
+T1508;Stunden bestätigt;2026-12-19 15:02;Lehrkraft_1;Englisch
+T1512;Stunden bestätigt;2026-12-19 18:28;Lehrkraft_7;Physik
+T1503;Stunden bestätigt;2026-12-19 18:31;Lehrkraft_4;Deutsch
+T1517;Stunden bestätigt;2026-12-19 19:12;Lehrkraft_6;Chemie
+T1497;Stunden bestätigt;2026-12-19 22:16;Lehrkraft_4;Mathe
+T1509;Stunden bestätigt;2026-12-20 02:40;Lehrkraft_8;Englisch
+T1515;Stunden bestätigt;2026-12-20 09:37;Lehrkraft_5;Englisch
+T1516;Stunden korrigiert;2026-12-20 11:58;Lehrkraft_1;Physik
+T1511;Stunden bestätigt;2026-12-20 16:44;Lehrkraft_4;Englisch
+T1505;Check-out nachgetragen;2026-12-20 18:00;Lehrkraft_1;Englisch
+T1484;Stunden bestätigt;2026-12-21 14:00;Lehrkraft_3;Physik
+T1482;Stunden bestätigt;2026-12-21 15:30;Lehrkraft_7;Deutsch
+T1496;Stunden bestätigt;2026-12-21 15:30;Lehrkraft_2;Englisch
+T1511;Stunden korrigiert;2026-12-21 16:44;Lehrkraft_4;Englisch
+T1483;Stunden bestätigt;2026-12-22 14:25;Lehrkraft_2;Englisch
+T1489;Stunden bestätigt;2026-12-22 22:30;Lehrkraft_5;Mathe
+T1487;Stunden bestätigt;2026-12-23 12:24;Lehrkraft_6;Physik
+T1505;Stunden bestätigt;2026-12-23 16:00;Lehrkraft_1;Englisch
+T1511;Stunden bestätigt;2026-12-23 16:44;Lehrkraft_4;Englisch
+T1516;Stunden bestätigt;2026-12-25 11:58;Lehrkraft_1;Physik
+T1435;Abgerechnet;2027-01-01 09:00;Lehrkraft_1;Chemie
+T1505;Abgerechnet;2027-01-01 09:00;Lehrkraft_1;Englisch
+T1449;Abgerechnet;2027-01-01 09:08;Lehrkraft_4;Deutsch
+T1517;Abgerechnet;2027-01-01 09:12;Lehrkraft_6;Chemie
+T1436;Abgerechnet;2027-01-01 09:23;Lehrkraft_8;Chemie
+T1487;Abgerechnet;2027-01-01 09:24;Lehrkraft_6;Physik
+T1499;Abgerechnet;2027-01-01 09:26;Lehrkraft_7;Chemie
+T1431;Abgerechnet;2027-01-01 09:27;Lehrkraft_4;Physik
+T1414;Abgerechnet;2027-01-01 09:30;Lehrkraft_7;Englisch
+T1453;Abgerechnet;2027-01-01 09:30;Lehrkraft_5;Mathe
+T1482;Abgerechnet;2027-01-01 09:30;Lehrkraft_7;Deutsch
+T1471;Abgerechnet;2027-01-01 09:31;Lehrkraft_3;Physik
+T1452;Abgerechnet;2027-01-01 09:46;Lehrkraft_1;Mathe
+T1486;Abgerechnet;2027-01-01 09:52;Lehrkraft_4;Mathe
+T1514;Abgerechnet;2027-01-01 09:55;Lehrkraft_8;Chemie
+T1419;Abgerechnet;2027-01-01 09:57;Lehrkraft_5;Englisch
+T1434;Abgerechnet;2027-01-01 09:57;Lehrkraft_4;Chemie
+T1466;Abgerechnet;2027-01-01 10:00;Lehrkraft_7;Englisch
+T1441;Abgerechnet;2027-01-01 10:06;Lehrkraft_7;Englisch
+T1416;Abgerechnet;2027-01-01 10:07;Lehrkraft_5;Chemie
+T1463;Abgerechnet;2027-01-01 10:25;Lehrkraft_4;Physik
+T1485;Abgerechnet;2027-01-01 10:28;Lehrkraft_6;Englisch
+T1426;Abgerechnet;2027-01-01 10:30;Lehrkraft_1;Chemie
+T1443;Abgerechnet;2027-01-01 10:54;Lehrkraft_5;Englisch
+T1507;Abgerechnet;2027-01-01 10:55;Lehrkraft_1;Deutsch
+T1473;Abgerechnet;2027-01-01 11:01;Lehrkraft_6;Mathe
+T1488;Abgerechnet;2027-01-01 11:06;Lehrkraft_1;Physik
+T1490;Abgerechnet;2027-01-01 11:07;Lehrkraft_8;Deutsch
+T1422;Abgerechnet;2027-01-01 11:18;Lehrkraft_1;Physik
+T1437;Abgerechnet;2027-01-01 11:26;Lehrkraft_3;Deutsch
+T1410;Abgerechnet;2027-01-01 11:27;Lehrkraft_7;Mathe
+T1429;Abgerechnet;2027-01-01 11:30;Lehrkraft_8;Deutsch
+T1489;Abgerechnet;2027-01-01 11:30;Lehrkraft_5;Mathe
+T1503;Abgerechnet;2027-01-01 11:31;Lehrkraft_4;Deutsch
+T1430;Abgerechnet;2027-01-01 11:32;Lehrkraft_5;Deutsch
+T1455;Abgerechnet;2027-01-01 11:32;Lehrkraft_7;Chemie
+T1493;Abgerechnet;2027-01-01 11:35;Lehrkraft_4;Mathe
+T1511;Abgerechnet;2027-01-01 11:44;Lehrkraft_4;Englisch
+T1447;Abgerechnet;2027-01-01 11:55;Lehrkraft_2;Englisch
+T1459;Abgerechnet;2027-01-01 12:02;Lehrkraft_2;Mathe
+T1508;Abgerechnet;2027-01-01 12:02;Lehrkraft_1;Englisch
+T1510;Abgerechnet;2027-01-01 12:02;Lehrkraft_7;Englisch
+T1492;Abgerechnet;2027-01-01 12:05;Lehrkraft_3;Englisch
+T1494;Abgerechnet;2027-01-01 12:05;Lehrkraft_2;Chemie
+T1425;Abgerechnet;2027-01-01 12:20;Lehrkraft_4;Physik
+T1512;Abgerechnet;2027-01-01 12:28;Lehrkraft_7;Physik
+T1468;Abgerechnet;2027-01-01 12:31;Lehrkraft_4;Physik
+T1460;Abgerechnet;2027-01-01 12:34;Lehrkraft_8;Deutsch
+T1472;Abgerechnet;2027-01-01 12:34;Lehrkraft_6;Chemie
+T1501;Abgerechnet;2027-01-01 12:35;Lehrkraft_7;Mathe
+T1458;Abgerechnet;2027-01-01 12:44;Lehrkraft_1;Chemie
+T1451;Abgerechnet;2027-01-01 12:56;Lehrkraft_7;Physik
+T1477;Abgerechnet;2027-01-01 12:58;Lehrkraft_1;Physik
+T1400;Abgerechnet;2027-01-01 13:00;Lehrkraft_7;Deutsch
+T1454;Abgerechnet;2027-01-01 13:00;Lehrkraft_5;Deutsch
+T1474;Abgerechnet;2027-01-01 13:00;Lehrkraft_8;Physik
+T1421;Abgerechnet;2027-01-01 13:01;Lehrkraft_4;Deutsch
+T1462;Abgerechnet;2027-01-01 13:05;Lehrkraft_2;Mathe
+T1506;Abgerechnet;2027-01-01 13:05;Lehrkraft_5;Englisch
+T1465;Abgerechnet;2027-01-01 13:06;Lehrkraft_7;Mathe
+T1475;Abgerechnet;2027-01-01 13:07;Lehrkraft_7;Englisch
+T1483;Abgerechnet;2027-01-01 13:25;Lehrkraft_2;Englisch
+T1467;Abgerechnet;2027-01-01 13:26;Lehrkraft_6;Deutsch
+T1407;Abgerechnet;2027-01-01 13:28;Lehrkraft_7;Deutsch
+T1469;Abgerechnet;2027-01-01 13:28;Lehrkraft_1;Physik
+T1491;Abgerechnet;2027-01-01 13:30;Lehrkraft_7;Mathe
+T1481;Abgerechnet;2027-01-01 13:32;Lehrkraft_1;Englisch
+T1418;Abgerechnet;2027-01-01 13:52;Lehrkraft_6;Englisch
+T1502;Abgerechnet;2027-01-01 13:57;Lehrkraft_1;Physik
+T1464;Abgerechnet;2027-01-01 13:58;Lehrkraft_6;Deutsch
+T1470;Abgerechnet;2027-01-01 13:58;Lehrkraft_8;Physik
+T1456;Abgerechnet;2027-01-01 13:59;Lehrkraft_8;Physik
+T1461;Abgerechnet;2027-01-01 14:00;Lehrkraft_2;Chemie
+T1484;Abgerechnet;2027-01-01 14:00;Lehrkraft_3;Physik
+T1504;Abgerechnet;2027-01-01 14:00;Lehrkraft_3;Mathe
+T1478;Abgerechnet;2027-01-01 14:07;Lehrkraft_7;Mathe
+T1479;Abgerechnet;2027-01-01 14:28;Lehrkraft_1;Physik
+T1433;Abgerechnet;2027-01-01 14:30;Lehrkraft_3;Chemie
+T1496;Abgerechnet;2027-01-01 14:30;Lehrkraft_2;Englisch
+T1427;Abgerechnet;2027-01-01 14:33;Lehrkraft_3;Chemie
+T1515;Abgerechnet;2027-01-01 14:37;Lehrkraft_5;Englisch
+T1480;Abgerechnet;2027-01-01 14:54;Lehrkraft_7;Physik
+T1516;Abgerechnet;2027-01-01 14:58;Lehrkraft_1;Physik
+T1444;Abgerechnet;2027-01-01 15:00;Lehrkraft_7;Englisch
+T1498;Abgerechnet;2027-01-01 15:01;Lehrkraft_7;Deutsch
+T1438;Abgerechnet;2027-01-01 15:03;Lehrkraft_8;Chemie
+T1500;Abgerechnet;2027-01-01 15:04;Lehrkraft_1;Physik
+T1450;Abgerechnet;2027-01-01 15:08;Lehrkraft_7;Physik
+T1497;Abgerechnet;2027-01-01 15:16;Lehrkraft_4;Mathe
+T1442;Abgerechnet;2027-01-01 15:19;Lehrkraft_4;Deutsch
+T1445;Abgerechnet;2027-01-01 15:19;Lehrkraft_4;Englisch
+T1432;Abgerechnet;2027-01-01 15:27;Lehrkraft_1;Physik
+T1509;Abgerechnet;2027-01-01 15:40;Lehrkraft_8;Englisch
+T1417;Abgerechnet;2027-01-01 15:59;Lehrkraft_7;Chemie
