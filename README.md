@@ -189,4 +189,4 @@ Python, pandas, PM4Py, SQL/SQLAlchemy, Streamlit, Altair, Jupyter, pytest, Git
 _Ausführliche Analyse und Empfehlungen folgen._
 
 ## Autorin
-Dania Ajeti – Wirtschaftsinformatik, TU Darmstadt
+Dania Danina Ajeti – Wirtschaftsinformatik, TU Darmstadt
